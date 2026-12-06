@@ -1,7 +1,7 @@
 'use client';
 import { useState, useMemo } from 'react';
 import { useRouter } from 'next/navigation';
-import { calcular, jogadoresDoClube, CATS, TIPOS, ESC, hfmt, key } from '@/lib/ranking';
+import { calcular, jogadoresDoClube, CATS, TIPOS, ESC, CONTA_TIPO, hfmt, key } from '@/lib/ranking';
 import { parseClassificacao, parseInscritos, juntarHcp } from '@/lib/parse';
 import Board from '../ui/Board';
 import Torneios from '../ui/Torneios';
@@ -102,7 +102,9 @@ function Params({ P, upd }) {
       </div>
       <h3 style={{ margin: '22px 0 12px' }}>Pontos por posição e ranking</h3>
       <div className="form">
-        <Num label="Lugares que pontuam (%)" value={P.paid} onChange={s('paid')} min={5} max={100} step={5} />
+        <Num label="Lugares que pontuam num field padrão" hint="multiplicado pelo fator de força" value={P.lugares} onChange={s('lugares')} min={1} max={100} />
+        <Num label="Mínimo de lugares que pontuam" value={P.minLug} onChange={s('minLug')} min={1} max={20} />
+        <Num label="Máximo de lugares (% do field)" value={P.maxPct} onChange={s('maxPct')} min={10} max={100} step={5} />
         <Num label="Inclinação da curva" hint="1 = reta; maior = mais prémio ao topo" value={P.ex} onChange={s('ex')} step={0.1} min={0.5} max={4} />
         <Num label="Melhores resultados que contam" value={P.best} onChange={s('best')} min={1} max={50} />
         <div>
@@ -126,12 +128,13 @@ function Jogadores({ data, upd }) {
         <h3>{jog.length} jogadores do clube</h3>
         <input type="text" aria-label="Procurar jogador" placeholder="Procurar…" value={q} onChange={(e) => setQ(e.target.value)} />
       </div>
-      <p className="note">O escalão define em que rankings o jogador entra: Sénior entra nos três, Mid entra em Mid e Interclubes. "Deduzido" quer dizer que ainda ninguém o confirmou (foi tirado dos torneios jogados).</p>
+      <p className="note">Por agora as equipas são masculinas: jogadoras marcadas com F ficam fora dos rankings. Só entram jogadores cujo clube na classificação é a Aroeira (home club). O escalão define em que rankings o jogador entra: Sénior entra nos três, Mid entra em Mid e Interclubes. "Deduzido" quer dizer que ainda ninguém o confirmou (foi tirado dos torneios jogados).</p>
       <div className="scroll"><table>
-        <thead><tr><th className="l">Jogador</th><th>HCP</th><th>Torneios</th><th className="l">Escalão</th><th className="l">Ano de nasc.</th></tr></thead>
+        <thead><tr><th className="l">Jogador</th><th>HCP</th><th>Torneios</th><th className="l">Sexo</th><th className="l">Escalão</th><th className="l">Ano de nasc.</th></tr></thead>
         <tbody>{jog.map((o) => (
           <tr key={o.k}>
             <td className="l nm">{o.nome}</td><td>{hfmt(o.hcp)}</td><td>{o.torneios.length}</td>
+            <td className="l"><select aria-label={'Sexo de ' + o.nome} value={o.sexo} onChange={(e) => upd((d) => { d.jogadores ||= {}; d.jogadores[o.k] = { ...(d.jogadores[o.k] || {}), sexo: e.target.value }; })}><option value="M">M</option><option value="F">F</option></select></td>
             <td className="l">
               <select aria-label={'Escalão de ' + o.nome} value={o.esc} onChange={(e) => upd((d) => { d.jogadores ||= {}; d.jogadores[o.k] = { ...(d.jogadores[o.k] || {}), esc: e.target.value }; })}>
                 {Object.entries(ESC).map(([k, v]) => <option key={k} value={k}>{v}</option>)}
@@ -169,7 +172,7 @@ function ListaTorneios({ data, upd }) {
                 </label>))}
             </div>
           </div>
-          <p className="note" style={{ padding: '8px 0' }}>{t.field.length} no field · {t.field.filter((r) => r[3]).length} classificados · {t.field.filter((r) => r[2] == null).length} sem handicap (não contam para a força)</p>
+          <p className="note" style={{ padding: '8px 0' }}>{t.fieldSen ? `Tem classificação sénior (${t.fieldSen.filter((r) => r[3]).length} classificados), usada no ranking Sénior · ` : ''}{t.field.length} no field · {t.field.filter((r) => r[3]).length} classificados · {t.field.filter((r) => r[2] == null).length} sem handicap (não contam para a força)</p>
           <details><summary style={{ cursor: 'pointer' }}>Ver e corrigir handicaps do field</summary>
             <div className="scroll" style={{ maxHeight: 360, overflowY: 'auto' }}><table>
               <thead><tr><th>Pos</th><th className="l">Nome</th><th className="l">Clube</th><th>HCP</th></tr></thead>
@@ -187,17 +190,23 @@ function ListaTorneios({ data, upd }) {
 }
 
 function Novo({ data, upd, done }) {
-  const [m, setM] = useState({ nome: '', campo: '', data: '', tipo: 'om', voltas: 1, conta: ['geral', 'mid', 'sen'], formato: 'stableford', clas: '', insc: '' });
+  const [m, setM] = useState({ nome: '', campo: '', data: '', tipo: 'om', voltas: 1, conta: ['geral', 'mid', 'sen'], formato: 'stableford', clas: '', insc: '', sen: '' });
   const field = useMemo(() => {
     const f = parseClassificacao(m.clas, m.formato);
     return m.insc.trim() ? juntarHcp(f, parseInscritos(m.insc)) : f;
   }, [m.clas, m.insc, m.formato]);
+  const fieldSen = useMemo(() => {
+    if (!m.sen.trim()) return null;
+    const f = parseClassificacao(m.sen, m.formato);
+    const mapa = { ...Object.fromEntries(field.filter((r) => r[2] != null).map((r) => [key(r[0]), r[2]])), ...(m.insc.trim() ? parseInscritos(m.insc) : {}) };
+    return juntarHcp(f, mapa);
+  }, [m.sen, m.insc, m.formato, field]);
   const semH = field.filter((r) => r[2] == null).length;
   const set = (k) => (e) => setM({ ...m, [k]: e.target.value });
   function adicionar() {
     const id = (key(m.nome).replace(/[^a-z0-9]+/g, '-').slice(0, 40) || 't') + '-' + Date.now().toString(36);
     upd((d) => d.torneios.push({ id, nome: m.nome, campo: m.campo, data: m.data, tipo: m.tipo, voltas: +m.voltas,
-      formato: m.formato === 'stableford' ? 'Stableford gross' : 'Stroke play', conta: m.conta, field }));
+      formato: m.formato === 'stableford' ? 'Stableford gross' : 'Stroke play', conta: m.conta, field, ...(fieldSen?.length ? { fieldSen } : {}) }));
     done();
   }
   return (
@@ -206,7 +215,7 @@ function Novo({ data, upd, done }) {
         <div><label htmlFor="nn">Nome do torneio</label><input id="nn" type="text" value={m.nome} onChange={set('nome')} /></div>
         <div><label htmlFor="nc">Campo</label><input id="nc" type="text" value={m.campo} onChange={set('campo')} /></div>
         <div><label htmlFor="nd">Data</label><input id="nd" type="date" value={m.data} onChange={set('data')} /></div>
-        <div><label htmlFor="nt">Tipo</label><select id="nt" value={m.tipo} onChange={set('tipo')}>{Object.entries(TIPOS).map(([k, v]) => <option key={k} value={k}>{v}</option>)}</select></div>
+        <div><label htmlFor="nt">Tipo</label><select id="nt" value={m.tipo} onChange={(e) => setM({ ...m, tipo: e.target.value, conta: CONTA_TIPO[e.target.value] })}>{Object.entries(TIPOS).map(([k, v]) => <option key={k} value={k}>{v}</option>)}</select></div>
         <div><label htmlFor="nv">Voltas</label><select id="nv" value={m.voltas} onChange={set('voltas')}><option value={1}>1 volta</option><option value={2}>2 voltas ou mais</option></select></div>
         <div><label htmlFor="nf">Formato da classificação</label><select id="nf" value={m.formato} onChange={set('formato')}><option value="stableford">Stableford (Pos, Nome, Clube, HCP, Total)</option><option value="stroke">Stroke play (Pos, Nome, Clube, Par, Total…)</option></select></div>
       </div>
@@ -220,8 +229,10 @@ function Novo({ data, upd, done }) {
           <textarea id="ncl" value={m.clas} onChange={set('clas')} placeholder={'1\tSérgio Pereira\tAroeira\t2\t30\n2\tJoao Neto Santos\tTróia\t5\t25'} /></div>
         <div><label htmlFor="nin">Inscritos com handicap <span className="hint">· opcional, necessário em stroke play (a classificação não traz HCP)</span></label>
           <textarea id="nin" value={m.insc} onChange={set('insc')} placeholder={'1\t26526\tAndré Nunes\tQuinta do Peru\t0.8\t71.6\t2026/06/25'} /></div>
+        <div><label htmlFor="nse">Classificação sénior <span className="hint">· opcional, quando o torneio tem classificação sénior à parte (o ranking Sénior usa esta)</span></label>
+          <textarea id="nse" value={m.sen} onChange={set('sen')} /></div>
       </div>
-      <p className="note" style={{ padding: '10px 0' }}>Li {field.length} jogadores, {field.filter((r) => r[3]).length} classificados, {semH} sem handicap.{semH > 0 && ' Os que não têm handicap não entram na força do field; podes corrigi-los depois em Torneios.'}</p>
+      <p className="note" style={{ padding: '10px 0' }}>{fieldSen ? `Classificação sénior: ${fieldSen.length} jogadores. ` : ''}Li {field.length} jogadores, {field.filter((r) => r[3]).length} classificados, {semH} sem handicap.{semH > 0 && ' Os que não têm handicap não entram na força do field; podes corrigi-los depois em Torneios.'}</p>
       {field.length > 0 && <div className="scroll" style={{ maxHeight: 300, overflowY: 'auto' }}><table>
         <thead><tr><th>Pos</th><th className="l">Nome</th><th className="l">Clube</th><th>HCP</th></tr></thead>
         <tbody>{field.slice(0, 200).map((r, i) => <tr key={i}><td>{r[3] ?? r[4]}</td><td className="l">{r[0]}</td><td className="l">{r[1]}</td><td>{hfmt(r[2])}</td></tr>)}</tbody>

@@ -7,20 +7,22 @@
 "ref": 1500,
 "base": 100,
 "r1": 0.85,
-"paid": 50,
 "ex": 1.5,
 "best": 4,
 "equipa": {
 "geral": 6,
 "mid": 6,
-"sen": 6
+"sen": 4
 },
 "fixos": {
 "nacional": 200,
 "midsen": 150,
 "om": 100,
 "omsen": 75
-}
+},
+"lugares": 12,
+"minLug": 3,
+"maxPct": 60
 },
 "jogadores": {
 "sergio pereira": {
@@ -34,6 +36,30 @@
 },
 "marcelo guedes": {
 "esc": "mid"
+},
+"teresa dekoster": {
+"sexo": "F"
+},
+"teresa moreira": {
+"sexo": "F"
+},
+"leonor barros": {
+"sexo": "F"
+},
+"maria gomes": {
+"sexo": "F"
+},
+"maria de lurdes moita pereira": {
+"sexo": "F"
+},
+"isabelle richebois": {
+"sexo": "F"
+},
+"barbara polzot": {
+"sexo": "F"
+},
+"ursula zenker": {
+"sexo": "F"
 }
 },
 "torneios": [
@@ -683,6 +709,120 @@ null,
 null,
 "NS"
 ]
+],
+"fieldSen": [
+[
+"Scott Blackshear",
+"Palmares",
+0.3,
+1,
+""
+],
+[
+"Serafim Sousa Carvalho",
+"Pinheiros",
+2.6,
+2,
+""
+],
+[
+"Sérgio Pereira",
+"Aroeira",
+2.5,
+3,
+""
+],
+[
+"Rui Martins",
+"Ponte de Lima",
+3.1,
+3,
+""
+],
+[
+"Gonçalo Mota Carmo",
+"Vale de Janelas",
+6.8,
+5,
+""
+],
+[
+"Paulo A. Azevedo",
+"Amendoeira",
+9.1,
+6,
+""
+],
+[
+"Paulo Peixoto",
+"Citynorte",
+8.5,
+7,
+""
+],
+[
+"Emmanuel Delaubert",
+"Vilamoura, C. G",
+11.1,
+8,
+""
+],
+[
+"Paulo Mendes",
+"Arquitectos",
+14.2,
+9,
+""
+],
+[
+"Vitor Mateus",
+"ACP Golfe",
+11.6,
+10,
+""
+],
+[
+"Carlos Bruno Pereira",
+"CGD",
+12.4,
+11,
+""
+],
+[
+"António Costa",
+"Aroeira",
+16.7,
+11,
+""
+],
+[
+"João Conduto Semedo",
+"Aroeira",
+19.9,
+13,
+""
+],
+[
+"Thierry Von Kanel",
+"Vilamoura, C. G",
+15.2,
+14,
+""
+],
+[
+"Vitor Esteves",
+"ACP Golfe",
+14.1,
+15,
+""
+],
+[
+"Gonçalo Xavier",
+"Lisbon SC",
+5.0,
+null,
+"NS"
+]
 ]
 },
 {
@@ -1144,7 +1284,7 @@ null,
 },
 {
 "id": "sencca",
-"nome": "9ª prova Circuito Sénior CCA",
+"nome": "9ª prova Circuito Sénior Aroeira (CCA)",
 "campo": "PGA Aroeira No.1",
 "data": "2026-10-28",
 "tipo": "omsen",
@@ -1668,5 +1808,6 @@ null,
 ]
 }
 ],
-"atualizado": "2026-12-06"
+"atualizado": "2026-12-06",
+"versao": 2
 }

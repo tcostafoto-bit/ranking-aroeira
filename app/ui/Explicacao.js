@@ -11,17 +11,10 @@ export default function Explicacao({ r, params: P }) {
   const [id, setId] = useState(ts[0]?.id);
   const t = ts.find((z) => z.id === id) || ts[0];
   if (!t) return null;
-  const bars = Array.from({ length: t.X }, (_, i) => Math.max(0, (t.X - i) / t.X) ** P.ex * t.p1.sof);
-  // jogadores do clube neste torneio, para destacar na curva
-  const doClube = [];
-  for (const c of ['geral', 'sen']) {
-    const R = r.rankings[c];
-    const j = R.torneios.indexOf(t.id);
-    if (j < 0) continue;
-    for (const row of R.rows) if (row.res[j] && !doClube.find((d) => d.nome === row.nome)) doClube.push({ nome: row.nome, pos: row.res[j].pos, pts: row.res[j].pts });
-  }
+  const bars = t.tabela.sof;
+  const doClube = t.clube.map((c) => ({ ...c, pts: bars[c.pos - 1] || 0 }));
   doClube.sort((a, b) => a.pos - b.pos);
-  const ex = doClube[0];
+  const ex = doClube.find((c) => c.pts > 0) || doClube[0];
   const mx = Math.max(...bars, 1);
   return (
     <>
@@ -58,13 +51,15 @@ export default function Explicacao({ r, params: P }) {
           <span className="n">2</span>
           <h3>O field define os pontos em jogo</h3>
           <p>Convertemos handicaps em rating (HCP 0 = 2000, cada pancada vale 50). Este field tem SOF <b>{t.sof.toFixed(0)}</b>.</p>
-          <div className="f">1.º lugar = {P.base} × 2<sup>({t.sof.toFixed(0)} − {P.ref}) / {P.dbl}</sup>{t.voltas < 2 ? ` × ${P.r1}` : ''} = <b>{t.p1.sof.toFixed(0)} pts</b></div>
-          <p>A cada {P.dbl} de SOF a mais (cerca de {Math.round(P.dbl / 50)} pancadas de handicap médio), os pontos duplicam.{t.voltas < 2 ? ' Torneios de 1 volta levam um desconto.' : ''}</p>
+          <div className="f">Fator = 2<sup>({t.sof.toFixed(0)} − {P.ref}) / {P.dbl}</sup> = <b>×{t.fator.sof.toFixed(2).replace('.', ',')}</b></div>
+          <div className="f">1.º lugar = {P.base} × {t.fator.sof.toFixed(2).replace('.', ',')}{t.voltas < 2 ? ` × ${P.r1}` : ''} = <b>{t.p1.sof.toFixed(0)} pts</b></div>
+          <div className="f">Lugares = {P.lugares} × {t.fator.sof.toFixed(2).replace('.', ',')} = <b>{t.X.sof} lugares</b></div>
+          <p>Um field padrão (HCP equivalente 10) tem fator ×1: {P.base} pontos ao 1.º e {P.lugares} lugares a pontuar. A cada {Math.round(P.dbl / 50)} pancadas de força a mais, os dois duplicam; a cada {Math.round(P.dbl / 50)} a menos, ficam a metade.{t.voltas < 2 ? ' Torneios de 1 volta levam um desconto nos pontos.' : ''}</p>
         </div>
         <div className="step">
           <span className="n">3</span>
           <h3>A posição divide os pontos</h3>
-          <p>Pontuam os primeiros {t.X} de {t.N} ({P.paid}%). A curva desce depressa para premiar o topo.</p>
+          <p>Só pontuam os primeiros {t.X.sof} de {t.N}. Do {t.X.sof + 1}º para baixo: zero pontos. A curva desce depressa para premiar o topo.</p>
           <div className="curve" aria-label="Pontos por posição">
             {bars.map((v, i) => <div key={i} className={doClube.some((d) => d.pos === i + 1) ? 'hl' : ''} style={{ height: (v / mx) * 100 + '%' }} title={i + 1 + 'º: ' + v.toFixed(0) + ' pts'} />)}
           </div>
@@ -73,9 +68,9 @@ export default function Explicacao({ r, params: P }) {
         <div className="step">
           <span className="n">4</span>
           <h3>Soma-se no ranking</h3>
-          {ex ? <p><b>{ex.nome}</b> ficou em {ex.pos}º neste torneio e levou <b>{ex.pts.toFixed(0)} pontos</b>.</p> : <p>Nenhum jogador da Aroeira pontuou aqui.</p>}
+          {ex ? <p><b>{ex.nome}</b> ficou em {ex.pos}º neste torneio e levou <b>{ex.pts.toFixed(0)} pontos</b>.{doClube.some((c) => c.pts === 0) ? ` ${doClube.filter((c) => c.pts === 0).length} jogadores da Aroeira ficaram abaixo do ${t.X.sof}º e não pontuaram.` : ''}</p> : <p>Nenhum jogador da Aroeira pontuou aqui.</p>}
           <p>Cada jogador soma os seus {P.best} melhores resultados da época. Os primeiros de cada categoria formam a equipa.</p>
-          <p style={{ fontSize: 14, color: 'var(--mute)' }}>Assim, um 10º lugar num nacional forte pode valer tanto como ganhar uma prova de clube.</p>
+          <p style={{ fontSize: 14, color: 'var(--mute)' }}>Assim, um 10º lugar num nacional forte pode valer mais do que ganhar uma prova de clube, e um 30º num torneio fraco não vale nada.</p>
         </div>
       </div>
     </>

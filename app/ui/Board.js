@@ -36,7 +36,7 @@ export default function Board({ r, compare }) {
                     <td className="pos">{x.rank}</td>
                     <td className="l nm">{x.nome}<em>HCP {hfmt(x.hcp)}</em></td>
                     {x.res.map((s, j) => (
-                      <td key={j} className={s && !s.conta ? 'off' : ''}>{s ? <>{s.pts.toFixed(0)}<small>{s.tied ? 'T' : ''}{s.pos}º</small></> : ''}</td>
+                      <td key={j} className={s && s.pts > 0 && !s.conta ? 'off' : s && s.pts === 0 ? 'zero' : ''}>{s ? <>{s.pts > 0 ? s.pts.toFixed(0) : '0'}<small>{s.tied ? 'T' : ''}{s.pos}º{s.sen ? ' sén' : ''}</small></> : ''}</td>
                     ))}
                     <td className="tot">{x.total.toFixed(0)}</td>
                     {other && <td style={{ color: d > 0 ? 'var(--green2)' : d < 0 ? 'var(--red)' : '' }}>{other[x.k] ? (d > 0 ? '▲' + d : d < 0 ? '▼' + -d : '=') : ''}</td>}
@@ -44,7 +44,7 @@ export default function Board({ r, compare }) {
                   {open === x.k && (
                     <tr><td colSpan={ts.length + 3 + (other ? 1 : 0)} className="l" style={{ whiteSpace: 'normal', background: 'var(--tint)' }}>
                       {x.res.map((s, j) => s && (
-                        <div key={j}>{ts[j].nome}: {s.tied ? 'empatado em ' : ''}{s.pos}º lugar num field de força {hfmt(ts[j].heq)} → <b>{s.pts.toFixed(1)} pontos</b>{s.conta ? '' : ' (não conta, fora dos melhores resultados)'}</div>
+                        <div key={j}>{ts[j].nome}{s.sen ? ' (classificação sénior)' : ''}: {s.tied ? 'empatado em ' : ''}{s.pos}º lugar num field de força HCP {hfmt(s.sen ? ts[j].sen.heq : ts[j].heq)} → <b>{s.pts > 0 ? s.pts.toFixed(1) + ' pontos' : '0 pontos (abaixo dos lugares que pontuam)'}</b>{s.pts > 0 && !s.conta ? ' (não conta, fora dos melhores resultados)' : ''}</div>
                       ))}
                     </td></tr>
                   )}

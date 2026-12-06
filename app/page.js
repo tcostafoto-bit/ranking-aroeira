@@ -32,8 +32,8 @@ export default async function Home() {
         <Board r={r} />
       </div></section>
       <section className="band alt" id="torneios"><div className="wrap">
-        <h2>Força de cada torneio</h2>
-        <p style={{ maxWidth: '70ch', marginTop: 0 }}>A barra mostra a força do field (SOF) convertida em handicap: quanto mais à direita, mais forte. Por baixo, os pontos que o vencedor levou e cada bolinha é um jogador do field.</p>
+        <h2>Quantos pontos dá cada torneio</h2>
+        <p style={{ maxWidth: '70ch', marginTop: 0 }}>Cada torneio tem uma força (SOF), medida pelos handicaps de quem jogou e lida como um handicap médio. Essa força decide quantos pontos ganha o 1.º e até que lugar se pontua. Os lugares a vermelho são de jogadores da Aroeira.</p>
         <Torneios r={r} />
       </div></section>
       <section className="band" id="como"><div className="wrap">

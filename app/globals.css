@@ -39,7 +39,7 @@ td.tot{font:700 20px var(--f-disp),sans-serif;color:var(--red)}
 td small{color:var(--mute);font-size:13px;margin-left:3px}
 td.off{opacity:.45;text-decoration:line-through}
 td.nm{white-space:normal;min-width:9em;font-weight:600}
-td.nm em{font-style:normal;font-weight:400;color:var(--mute);font-size:13px;margin-left:4px}
+td.nm em{font-style:normal;white-space:normal;font-weight:400;color:var(--mute);font-size:13px;margin-left:4px}
 .cutlbl td{border:0;color:var(--red);font-size:13px;text-align:left;padding:4px 8px}
 .note{font-size:14px;color:var(--mute);padding:10px 14px;margin:0}
 .grid2{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:24px;align-items:start}
@@ -92,3 +92,10 @@ textarea{width:100%;min-height:160px;font:13px/1.4 ui-monospace,monospace}
 .tabs{display:flex;flex-wrap:wrap;gap:6px;margin:16px 0}
 footer{color:var(--mute);font-size:14px}
 @media(max-width:600px){table{font-size:13px}th,td{padding:6px 4px}td.pos{font-size:18px}}
+.chips{display:grid;grid-template-columns:repeat(auto-fill,minmax(4.4em,1fr));gap:4px;margin-top:8px}
+.chips span{display:flex;flex-direction:column;align-items:center;padding:4px 2px;border-radius:4px;background:var(--tint);font:700 17px/1.1 var(--f-disp),sans-serif;font-variant-numeric:tabular-nums}
+.chips span small{font:500 12px var(--f-text),sans-serif;color:var(--mute)}
+.chips span.hl{background:var(--red);color:#fff}
+.chips span.hl small{color:#ffe1e5}
+.chips span.zero{grid-column:span 2;background:transparent;border:1px dashed var(--rule);color:var(--mute)}
+td.zero{color:var(--mute)}
