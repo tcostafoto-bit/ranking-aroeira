@@ -65,7 +65,7 @@ export default function Board({ r, compare, conv }) {
                 <Fragment key={x.k}>
                   <tr className={(x.rank <= R.equipa ? 'in' : '') + (i === R.equipa - 1 ? ' cut' : '')} onClick={() => setOpen(open === x.k ? null : x.k)} style={{ cursor: 'pointer' }}>
                     <td className="pos">{x.rank}</td>
-                    <td className="l nm">{x.nome}<em>HCP {hfmt(x.hcp)}</em>{conv?.[cat]?.indisp.includes(x.k) && <span className="tag">indisponível</span>}{conv?.[cat]?.vagas.some((v) => v.tipo === 'wildcard' && v.k === x.k) && <span className="tag wc">wildcard</span>}</td>
+                    <td className="l nm">{x.nome}{conv?.[cat]?.indisp.includes(x.k) && <span className="tag">indisponível</span>}{conv?.[cat]?.vagas.some((v) => v.tipo === 'wildcard' && v.k === x.k) && <span className="tag wc">wildcard</span>}</td>
                     {x.res.map((s, j) => (
                       <td key={j} className={s && s.pts > 0 && !s.conta ? 'off' : s && s.pts === 0 ? 'zero' : ''}>{s ? <>{s.pts > 0 ? s.pts.toFixed(0) : '0'}<small>{s.tied ? 'T' : ''}{s.pos}º{s.sen ? ' sén' : ''}</small></> : ''}</td>
                     ))}
@@ -89,7 +89,7 @@ export default function Board({ r, compare, conv }) {
           </tbody>
         </table>
       </div>
-      <p className="note">Clica num jogador para ver de onde vêm os pontos. "T" = empatado. Valores riscados ficam fora dos melhores resultados que contam.{other ? ' ▲ / ▼ = lugares que o jogador ganharia ou perderia com o outro método.' : ''}</p>
+      <p className="note">Os pontos dependem só do lugar em cada torneio e da força desse torneio; o handicap do jogador não dá nem tira pontos. Clica num jogador para ver de onde vêm os pontos. "T" = empatado (mesmo resultado reparte os pontos). Valores riscados ficam fora dos melhores resultados que contam.{other ? ' ▲ / ▼ = lugares que o jogador ganharia ou perderia com o outro método.' : ''}</p>
     </div>
   );
 }
