@@ -7,7 +7,7 @@
 "ref": 1500,
 "base": 100,
 "r1": 0.85,
-"ex": 1.5,
+"ex": 2,
 "best": 4,
 "equipa": {
 "geral": 6,
@@ -20,13 +20,18 @@
 "om": 100,
 "omsen": 75
 },
-"lugares": 12,
+"lugares": 10,
 "minLug": 3,
-"maxPct": 60
+"maxPct": 50
 },
 "jogadores": {
 "sergio pereira": {
-"esc": "sen"
+"esc": "sen",
+"idade": 61,
+"sexo": "M",
+"hcpAtual": 4.3,
+"fed": "11607",
+"lista": true
 },
 "antonio costa": {
 "esc": "sen"
@@ -35,7 +40,12 @@
 "esc": "sen"
 },
 "marcelo guedes": {
-"esc": "mid"
+"esc": "mid",
+"idade": 39,
+"sexo": "M",
+"hcpAtual": -0.8,
+"fed": "57075",
+"lista": true
 },
 "teresa dekoster": {
 "sexo": "F"
@@ -59,7 +69,388 @@
 "sexo": "F"
 },
 "ursula zenker": {
-"sexo": "F"
+"sexo": "F",
+"esc": "sen",
+"idade": 64,
+"hcpAtual": 12.0,
+"fed": "58524",
+"lista": true
+},
+"joao miguel pereira": {
+"esc": "geral",
+"idade": 22,
+"sexo": "M",
+"hcpAtual": -4.2,
+"fed": "38580",
+"lista": true
+},
+"afonso rui oliveira": {
+"esc": "geral",
+"idade": 19,
+"sexo": "M",
+"hcpAtual": -2.7,
+"fed": "40452",
+"lista": true
+},
+"joao teixeira e costa": {
+"esc": "geral",
+"idade": 22,
+"sexo": "M",
+"hcpAtual": -1.8,
+"fed": "36864",
+"lista": true
+},
+"tiago costa": {
+"esc": "mid",
+"idade": 39,
+"sexo": "M",
+"hcpAtual": 0.4,
+"fed": "5451",
+"lista": true
+},
+"antonio teixeira e costa": {
+"esc": "geral",
+"idade": 19,
+"sexo": "M",
+"hcpAtual": 1.1,
+"fed": "37680",
+"lista": true
+},
+"bruno rosendo": {
+"esc": "mid",
+"idade": 42,
+"sexo": "M",
+"hcpAtual": 2.3,
+"fed": "26227",
+"lista": true
+},
+"henrique jardim": {
+"esc": "mid",
+"idade": 45,
+"sexo": "M",
+"hcpAtual": 3.7,
+"fed": "30997",
+"lista": true
+},
+"christophe becker": {
+"esc": "mid",
+"idade": 34,
+"sexo": "M",
+"hcpAtual": 3.9,
+"fed": "18019",
+"lista": true
+},
+"joao henrique almeida": {
+"esc": "mid",
+"idade": 49,
+"sexo": "M",
+"hcpAtual": 4.1,
+"fed": "5388",
+"lista": true
+},
+"gabriel fantasia leite": {
+"esc": "geral",
+"idade": 20,
+"sexo": "M",
+"hcpAtual": 4.5,
+"fed": "33811",
+"lista": true
+},
+"mark simon richards": {
+"esc": "mid",
+"idade": 42,
+"sexo": "M",
+"hcpAtual": 4.9,
+"fed": "52746",
+"lista": true
+},
+"vasco patricio": {
+"esc": "mid",
+"idade": 49,
+"sexo": "M",
+"hcpAtual": 5.8,
+"fed": "21429",
+"lista": true
+},
+"philippe schifferling": {
+"esc": "sen",
+"idade": 65,
+"sexo": "M",
+"hcpAtual": 6.0,
+"fed": "21629",
+"lista": true
+},
+"jose afonso lopes": {
+"esc": "sen",
+"idade": 60,
+"sexo": "M",
+"hcpAtual": 7.2,
+"fed": "18758",
+"lista": true
+},
+"marco robert machtelinckx": {
+"esc": "mid",
+"idade": 37,
+"sexo": "M",
+"hcpAtual": 7.7,
+"fed": "53293",
+"lista": true
+},
+"tomas trigo pereira": {
+"esc": "geral",
+"idade": 18,
+"sexo": "M",
+"hcpAtual": 8.1,
+"fed": "38722",
+"lista": true
+},
+"ricardo floreano": {
+"esc": "mid",
+"idade": 47,
+"sexo": "M",
+"hcpAtual": 8.3,
+"fed": "13929",
+"lista": true
+},
+"henrique madeira": {
+"esc": "mid",
+"idade": 30,
+"sexo": "M",
+"hcpAtual": 8.5,
+"fed": "37155",
+"lista": true
+},
+"tomas bogalho": {
+"esc": "mid",
+"idade": 28,
+"sexo": "M",
+"hcpAtual": 8.8,
+"fed": "27862",
+"lista": true
+},
+"antonio rebelo campos": {
+"esc": "sen",
+"idade": 57,
+"sexo": "M",
+"hcpAtual": 8.9,
+"fed": "31516",
+"lista": true
+},
+"pedro jeronimo": {
+"esc": "sen",
+"idade": 50,
+"sexo": "M",
+"hcpAtual": 9.1,
+"fed": "5150",
+"lista": true
+},
+"byron porter": {
+"esc": "mid",
+"idade": 43,
+"sexo": "M",
+"hcpAtual": 9.3,
+"fed": "54890",
+"lista": true
+},
+"daniel coutinho": {
+"esc": "sen",
+"idade": 75,
+"sexo": "M",
+"hcpAtual": 9.4,
+"fed": "29725",
+"lista": true
+},
+"eoghan gilbert": {
+"esc": "mid",
+"idade": 42,
+"sexo": "M",
+"hcpAtual": 9.7,
+"fed": "52445",
+"lista": true
+},
+"bernardo l s f figueiredo": {
+"esc": "mid",
+"idade": 33,
+"sexo": "M",
+"hcpAtual": 9.8,
+"fed": "58090",
+"lista": true
+},
+"tomas freire": {
+"esc": "mid",
+"idade": 27,
+"sexo": "M",
+"hcpAtual": 9.9,
+"fed": "43064",
+"lista": true
+},
+"antonio orlando matos": {
+"esc": "sen",
+"idade": 61,
+"sexo": "M",
+"hcpAtual": 10.1,
+"fed": "22821",
+"lista": true
+},
+"rodrigo januario": {
+"esc": "sen",
+"idade": 70,
+"sexo": "M",
+"hcpAtual": 10.1,
+"fed": "20666",
+"lista": true
+},
+"sergio garcia leanizbarrutia": {
+"esc": "sen",
+"idade": 61,
+"sexo": "M",
+"hcpAtual": 10.1,
+"fed": "5240",
+"lista": true
+},
+"joao filipe silva": {
+"esc": "sen",
+"idade": 67,
+"sexo": "M",
+"hcpAtual": 10.2,
+"fed": "8601",
+"lista": true
+},
+"joao nogueira da rocha": {
+"esc": "sen",
+"idade": 62,
+"sexo": "M",
+"hcpAtual": 10.3,
+"fed": "11111",
+"lista": true
+},
+"jose barros": {
+"esc": "sen",
+"idade": 71,
+"sexo": "M",
+"hcpAtual": 10.4,
+"fed": "5219",
+"lista": true
+},
+"mark hinschberger": {
+"esc": "mid",
+"idade": 39,
+"sexo": "M",
+"hcpAtual": 10.5,
+"fed": "52841",
+"lista": true
+},
+"phil bradshaw": {
+"esc": "sen",
+"idade": 62,
+"sexo": "M",
+"hcpAtual": 10.8,
+"fed": "7853",
+"lista": true
+},
+"carlos vicente fonseca": {
+"esc": "sen",
+"idade": 55,
+"sexo": "M",
+"hcpAtual": 11.1,
+"fed": "5183",
+"lista": true
+},
+"vasco folque": {
+"esc": "sen",
+"idade": 52,
+"sexo": "M",
+"hcpAtual": 11.1,
+"fed": "33552",
+"lista": true
+},
+"antonio nelson matias": {
+"esc": "sen",
+"idade": 66,
+"sexo": "M",
+"hcpAtual": 11.4,
+"fed": "57729",
+"lista": true
+},
+"david carvalho morais": {
+"esc": "sen",
+"idade": 59,
+"sexo": "M",
+"hcpAtual": 11.4,
+"fed": "58821",
+"lista": true
+},
+"vince duysters": {
+"esc": "mid",
+"idade": 36,
+"sexo": "M",
+"hcpAtual": 11.5,
+"fed": "56038",
+"lista": true
+},
+"antonio barreira": {
+"esc": "sen",
+"idade": 67,
+"sexo": "M",
+"hcpAtual": 11.7,
+"fed": "11170",
+"lista": true
+},
+"manuel nobre": {
+"esc": "sen",
+"idade": 68,
+"sexo": "M",
+"hcpAtual": 11.7,
+"fed": "21911",
+"lista": true
+},
+"daryl williams": {
+"esc": "mid",
+"idade": 36,
+"sexo": "M",
+"hcpAtual": 12.0,
+"fed": "57550",
+"lista": true
+},
+"rui carreira": {
+"esc": "mid",
+"idade": 49,
+"sexo": "M",
+"hcpAtual": 12.1,
+"fed": "31000",
+"lista": true
+},
+"zhou xueyong": {
+"esc": "mid",
+"idade": 43,
+"sexo": "M",
+"hcpAtual": 12.2,
+"fed": "54822",
+"lista": true
+},
+"gregorio cabo": {
+"esc": "sen",
+"idade": 67,
+"sexo": "M",
+"hcpAtual": 12.3,
+"fed": "24171",
+"lista": true
+},
+"patrick allen": {
+"esc": "sen",
+"idade": 65,
+"sexo": "M",
+"hcpAtual": 12.8,
+"fed": "51262",
+"lista": true
+},
+"luis marques": {
+"esc": "sen",
+"idade": 64,
+"sexo": "M",
+"hcpAtual": 12.9,
+"fed": "38457",
+"lista": true
 }
 },
 "torneios": [
@@ -1809,5 +2200,5 @@ null,
 }
 ],
 "atualizado": "2026-12-06",
-"versao": 2
+"versao": 3
 }

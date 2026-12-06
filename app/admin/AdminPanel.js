@@ -1,7 +1,7 @@
 'use client';
 import { useState, useMemo } from 'react';
 import { useRouter } from 'next/navigation';
-import { calcular, jogadoresDoClube, CATS, TIPOS, ESC, CONTA_TIPO, hfmt, key } from '@/lib/ranking';
+import { calcular, jogadoresDoClube, CATS, TIPOS, ESC, CONTA_TIPO, hfmt, key, parseListaJogadores, escPorIdade } from '@/lib/ranking';
 import { parseClassificacao, parseInscritos, juntarHcp } from '@/lib/parse';
 import Board from '../ui/Board';
 import Torneios from '../ui/Torneios';
@@ -119,6 +119,21 @@ function Params({ P, upd }) {
   );
 }
 
+function Importar({ upd }) {
+  const [txt, setTxt] = useState('');
+  const [res, setRes] = useState(null);
+  const lista = useMemo(() => parseListaJogadores(txt), [txt]);
+  return (
+    <details style={{ padding: '0 14px 14px' }}>
+      <summary style={{ cursor: 'pointer', fontWeight: 600, minHeight: 32 }}>Importar lista de jogadores (CSV com Nome;Federado;HCP;Escalao;Idade;Sexo)</summary>
+      <textarea aria-label="Lista de jogadores" value={txt} onChange={(e) => { setTxt(e.target.value); setRes(null); }} placeholder={'"Nome";"Federado";"HCP";"Escalao";"Idade";"Sexo"\n"Tiago Costa";"5451";"0,4";"MidAmateur";"39";"M"'} />
+      <p className="note" style={{ padding: '6px 0' }}>{lista.length} jogadores lidos. O escalão é calculado pela idade: 50+ Sénior, 25+ Mid, abaixo Geral. O HCP da lista passa a ser o HCP mostrado.</p>
+      <button className="btn" disabled={!lista.length} onClick={() => { upd((d) => { d.jogadores ||= {}; for (const j of lista) d.jogadores[j.k] = { ...(d.jogadores[j.k] || {}), idade: j.idade, sexo: j.sexo, hcpAtual: j.hcpAtual, fed: j.fed, lista: true, ...(escPorIdade(j.idade) ? { esc: escPorIdade(j.idade) } : {}) }; }); setRes(lista.length); setTxt(''); }}>Aplicar lista</button>
+      {res != null && <p className="msg">Lista aplicada a {res} jogadores. Carrega em "Gravar e publicar".</p>}
+    </details>
+  );
+}
+
 function Jogadores({ data, upd }) {
   const [q, setQ] = useState('');
   const jog = Object.values(jogadoresDoClube(data)).filter((o) => key(o.nome).includes(key(q))).sort((a, b) => a.nome.localeCompare(b.nome));
@@ -128,9 +143,10 @@ function Jogadores({ data, upd }) {
         <h3>{jog.length} jogadores do clube</h3>
         <input type="text" aria-label="Procurar jogador" placeholder="Procurar…" value={q} onChange={(e) => setQ(e.target.value)} />
       </div>
+      <Importar upd={upd} />
       <p className="note">Por agora as equipas são masculinas: jogadoras marcadas com F ficam fora dos rankings. Só entram jogadores cujo clube na classificação é a Aroeira (home club). O escalão define em que rankings o jogador entra: Sénior entra nos três, Mid entra em Mid e Interclubes. "Deduzido" quer dizer que ainda ninguém o confirmou (foi tirado dos torneios jogados).</p>
       <div className="scroll"><table>
-        <thead><tr><th className="l">Jogador</th><th>HCP</th><th>Torneios</th><th className="l">Sexo</th><th className="l">Escalão</th><th className="l">Ano de nasc.</th></tr></thead>
+        <thead><tr><th className="l">Jogador</th><th>HCP</th><th>Torneios</th><th className="l">Sexo</th><th className="l">Escalão</th><th className="l">Idade</th></tr></thead>
         <tbody>{jog.map((o) => (
           <tr key={o.k}>
             <td className="l nm">{o.nome}</td><td>{hfmt(o.hcp)}</td><td>{o.torneios.length}</td>
@@ -140,11 +156,10 @@ function Jogadores({ data, upd }) {
                 {Object.entries(ESC).map(([k, v]) => <option key={k} value={k}>{v}</option>)}
               </select>{o.escDeduzido && <small style={{ color: 'var(--mute)', marginLeft: 6 }}>deduzido</small>}
             </td>
-            <td className="l"><input type="number" aria-label={'Ano de nascimento de ' + o.nome} style={{ width: '6.5em' }} value={data.jogadores?.[o.k]?.ano ?? ''} placeholder="ano"
+            <td className="l"><input type="number" aria-label={'Idade de ' + o.nome} style={{ width: '5.5em' }} value={data.jogadores?.[o.k]?.idade ?? ''} placeholder="idade"
               onChange={(e) => upd((d) => {
-                d.jogadores ||= {}; const ano = e.target.value ? +e.target.value : undefined; const cur = d.jogadores[o.k] || {};
-                const idade = ano ? new Date().getFullYear() - ano : null;
-                d.jogadores[o.k] = { ...cur, ano, ...(idade != null && cur.esc !== 'fora' && e.target.value.length === 4 ? { esc: idade >= 50 ? 'sen' : idade >= 25 ? 'mid' : 'geral' } : {}) };
+                d.jogadores ||= {}; const idade = e.target.value ? +e.target.value : undefined; const cur = d.jogadores[o.k] || {};
+                d.jogadores[o.k] = { ...cur, idade, ...(idade && idade >= 10 && cur.esc !== 'fora' ? { esc: escPorIdade(idade) } : {}) };
               })} /></td>
           </tr>))}</tbody>
       </table></div>
