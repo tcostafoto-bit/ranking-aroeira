@@ -4,7 +4,37 @@ import { CATS, hfmt } from '@/lib/ranking';
 
 const curto = (n) => n.replace(/^\d+[ºª]\s*(prova\s*)?/i, '').replace('Circuito ', '').replace('Torneio do ', '');
 
-export default function Board({ r, compare }) {
+export function Equipa({ cv, equipa }) {
+  if (!cv) return null;
+  const abertas = cv.vagas.filter((v) => v.tipo === 'wildcard' && !v.k).length;
+  return (
+    <div className="equipa">
+      <div className="eq-h">
+        <h3>{cv.prova}{cv.data ? ' · ' + cv.data.split('-').reverse().join('/') : ''}</h3>
+        <span>{equipa} lugares · {cv.vagas.filter((v) => v.tipo === 'ranking').length} pelo ranking{cv.nWild ? ` · ${cv.nWild} wildcard` : ''}</span>
+      </div>
+      <div className="slots">
+        {cv.vagas.map((v, i) => (
+          <div key={i} className={'slot ' + (v.tipo === 'wildcard' ? (v.k ? 'wc' : 'wc open') : '')}>
+            <small>{v.tipo === 'ranking' ? `${v.rank}º do ranking` : 'Wildcard'}</small>
+            <b>{v.k ? v.nome : 'Por escolher'}</b>
+            {v.tipo === 'wildcard' && v.k && <small>escolha da equipa técnica{v.rank ? ` · ${v.rank}º do ranking` : ''}</small>}
+          </div>
+        ))}
+      </div>
+      {cv.indisp.length > 0 && (
+        <p className="note" style={{ padding: '8px 0 0' }}>
+          Indisponíveis: {cv.top.filter((x) => cv.indisp.includes(x.k)).map((x) => `${x.nome} (${x.rank}º)`).join(', ') || cv.indisp.length + ' jogador(es)'}. A vaga de quem não pode jogar não passa ao seguinte do ranking: fica wildcard.
+        </p>
+      )}
+      {abertas > 0 && cv.sugestoes.length > 0 && (
+        <p className="note" style={{ padding: '4px 0 0' }}>Sugestões pela ordem do ranking (não automáticas): {cv.sugestoes.map((x) => `${x.nome} (${x.rank}º)`).join(', ')}.</p>
+      )}
+    </div>
+  );
+}
+
+export default function Board({ r, compare, conv }) {
   const [cat, setCat] = useState('geral');
   const [open, setOpen] = useState(null);
   const R = r.rankings[cat];
@@ -20,6 +50,7 @@ export default function Board({ r, compare }) {
           ))}
         </div>
       </div>
+      <Equipa cv={conv?.[cat]} equipa={R.equipa} />
       <div className="scroll">
         <table>
           <thead><tr>
@@ -34,7 +65,7 @@ export default function Board({ r, compare }) {
                 <Fragment key={x.k}>
                   <tr className={(x.rank <= R.equipa ? 'in' : '') + (i === R.equipa - 1 ? ' cut' : '')} onClick={() => setOpen(open === x.k ? null : x.k)} style={{ cursor: 'pointer' }}>
                     <td className="pos">{x.rank}</td>
-                    <td className="l nm">{x.nome}<em>HCP {hfmt(x.hcp)}</em></td>
+                    <td className="l nm">{x.nome}<em>HCP {hfmt(x.hcp)}</em>{conv?.[cat]?.indisp.includes(x.k) && <span className="tag">indisponível</span>}{conv?.[cat]?.vagas.some((v) => v.tipo === 'wildcard' && v.k === x.k) && <span className="tag wc">wildcard</span>}</td>
                     {x.res.map((s, j) => (
                       <td key={j} className={s && s.pts > 0 && !s.conta ? 'off' : s && s.pts === 0 ? 'zero' : ''}>{s ? <>{s.pts > 0 ? s.pts.toFixed(0) : '0'}<small>{s.tied ? 'T' : ''}{s.pos}º{s.sen ? ' sén' : ''}</small></> : ''}</td>
                     ))}

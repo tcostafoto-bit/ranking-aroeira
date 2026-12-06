@@ -1,23 +1,24 @@
 'use client';
 import { useState, useMemo } from 'react';
 import { useRouter } from 'next/navigation';
-import { calcular, jogadoresDoClube, CATS, TIPOS, ESC, CONTA_TIPO, hfmt, key, parseListaJogadores, escPorIdade } from '@/lib/ranking';
+import { calcular, jogadoresDoClube, CATS, TIPOS, ESC, CONTA_TIPO, hfmt, key, parseListaJogadores, escPorIdade, convocatoria, PROVAS } from '@/lib/ranking';
 import { parseClassificacao, parseInscritos, juntarHcp } from '@/lib/parse';
-import Board from '../ui/Board';
+import Board, { Equipa } from '../ui/Board';
 import Torneios from '../ui/Torneios';
 import { gravar, logout } from './actions';
 
-const TABS = { prev: 'Pré-visualizar', par: 'Parâmetros', jog: 'Jogadores', tor: 'Torneios', novo: 'Adicionar torneio' };
+const TABS = { conv: 'Convocatórias', prev: 'Pré-visualizar', par: 'Parâmetros', jog: 'Jogadores', tor: 'Torneios', novo: 'Adicionar torneio' };
 
 export default function AdminPanel({ inicial, blob }) {
   const router = useRouter();
   const [data, setData] = useState(inicial);
-  const [tab, setTab] = useState('prev');
+  const [tab, setTab] = useState('conv');
   const [sujo, setSujo] = useState(false);
   const [msg, setMsg] = useState(null);
   const [busy, setBusy] = useState(false);
   const upd = (fn) => { setData((d) => { const n = structuredClone(d); fn(n); return n; }); setSujo(true); setMsg(null); };
   const r = useMemo(() => calcular(data), [data]);
+  const conv = useMemo(() => Object.fromEntries(Object.keys(CATS).map((c) => [c, convocatoria(data, r, c)])), [data, r]);
   const rOutro = useMemo(() => calcular(data, data.params.metodo === 'sof' ? 'fix' : 'sof'), [data]);
 
   async function onGravar() {
@@ -44,7 +45,8 @@ export default function AdminPanel({ inicial, blob }) {
       <div className="seg tabs" role="tablist">
         {Object.entries(TABS).map(([k, v]) => <button key={k} aria-pressed={tab === k} onClick={() => setTab(k)}>{v}</button>)}
       </div>
-      {tab === 'prev' && <Prev data={data} r={r} rOutro={rOutro} upd={upd} />}
+      {tab === 'conv' && <Convocatorias data={data} r={r} conv={conv} upd={upd} />}
+      {tab === 'prev' && <Prev data={data} r={r} rOutro={rOutro} upd={upd} conv={conv} />}
       {tab === 'par' && <Params P={data.params} upd={upd} />}
       {tab === 'jog' && <Jogadores data={data} upd={upd} />}
       {tab === 'tor' && <ListaTorneios data={data} upd={upd} r={r} />}
@@ -53,7 +55,7 @@ export default function AdminPanel({ inicial, blob }) {
   );
 }
 
-function Prev({ data, r, rOutro, upd }) {
+function Prev({ data, r, rOutro, upd, conv }) {
   return (
     <>
       <div className="ctl" style={{ marginBottom: 14 }}>
@@ -65,9 +67,58 @@ function Prev({ data, r, rOutro, upd }) {
         </div>
       </div>
       <div className="grid2">
-        <Board r={r} compare={rOutro} />
+        <Board r={r} compare={rOutro} conv={conv} />
         <Torneios r={r} />
       </div>
+    </>
+  );
+}
+
+function Convocatorias({ data, r, conv, upd }) {
+  const pv = (c, fn) => upd((d) => { d.provas ||= {}; d.provas[c] ||= { nome: PROVAS[c], data: '', indisp: [], wild: [] }; fn(d.provas[c]); });
+  return (
+    <>
+      <p style={{ maxWidth: '75ch', marginTop: 0 }}>Os primeiros do ranking de cada categoria jogam a prova. Se um deles não puder jogar, marca-o como indisponível: a vaga dele <b>não passa ao seguinte</b>, fica uma vaga wildcard que escolhes aqui. As sugestões seguem a ordem do ranking.</p>
+      {Object.entries(CATS).map(([c, nome]) => {
+        const cv = conv[c]; const P = data.provas?.[c] || {};
+        const lista = r.rankings[c].rows.slice(0, r.rankings[c].equipa + 4);
+        return (
+          <div className="panel" key={c} style={{ marginBottom: 20 }}>
+            <div className="bar"><h3>{nome}</h3><span className="note" style={{ padding: 0 }}>{r.rankings[c].equipa} lugares (muda em Parâmetros)</span></div>
+            <div style={{ padding: 14 }}>
+              <div className="form">
+                <div><label htmlFor={'pn' + c}>Nome da prova</label><input id={'pn' + c} type="text" value={P.nome ?? PROVAS[c]} onChange={(e) => pv(c, (x) => (x.nome = e.target.value))} /></div>
+                <div><label htmlFor={'pd' + c}>Data</label><input id={'pd' + c} type="date" value={P.data || ''} onChange={(e) => pv(c, (x) => (x.data = e.target.value))} /></div>
+              </div>
+              <div className="scroll" style={{ marginTop: 12 }}><table>
+                <thead><tr><th>Pos</th><th className="l">Jogador</th><th>Pontos</th><th className="l">Pode jogar?</th></tr></thead>
+                <tbody>{lista.map((x, i) => (
+                  <tr key={x.k} className={i === r.rankings[c].equipa - 1 ? 'cut' : ''}>
+                    <td>{x.rank}</td><td className="l nm">{x.nome}</td><td>{x.total.toFixed(0)}</td>
+                    <td className="l"><label style={{ display: 'inline-flex', gap: 6, alignItems: 'center' }}>
+                      <input type="checkbox" checked={!(P.indisp || []).includes(x.k)} onChange={(e) => pv(c, (p) => { p.indisp = (p.indisp || []).filter((k) => k !== x.k); if (!e.target.checked) p.indisp.push(x.k); })} />
+                      {(P.indisp || []).includes(x.k) ? 'Indisponível' : 'Disponível'}</label></td>
+                  </tr>))}</tbody>
+              </table></div>
+              {cv.nWild > 0 && (
+                <div style={{ marginTop: 14 }}>
+                  <b>Wildcards ({cv.nWild})</b>
+                  {cv.sugestoes.length > 0 && <p className="note" style={{ padding: '4px 0' }}>Sugestões pelo ranking: {cv.sugestoes.map((x) => `${x.nome} (${x.rank}º)`).join(', ')}</p>}
+                  <div className="form" style={{ marginTop: 6 }}>
+                    {Array.from({ length: cv.nWild }, (_, i) => (
+                      <div key={i}><label htmlFor={'w' + c + i}>Wildcard {i + 1}</label>
+                        <select id={'w' + c + i} value={(P.wild || [])[i] || ''} onChange={(e) => pv(c, (p) => { p.wild = [...(p.wild || [])]; p.wild[i] = e.target.value; })}>
+                          <option value="">Por escolher</option>
+                          {cv.candidatos.filter((o) => !cv.vagas.some((v) => v.tipo === 'ranking' && v.k === o.k)).map((o) => <option key={o.k} value={o.k}>{o.nome}{o.rank ? ` (${o.rank}º)` : ''}</option>)}
+                        </select></div>))}
+                  </div>
+                </div>
+              )}
+            </div>
+            <Equipa cv={cv} equipa={r.rankings[c].equipa} />
+          </div>
+        );
+      })}
     </>
   );
 }

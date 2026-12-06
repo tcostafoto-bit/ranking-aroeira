@@ -1,5 +1,5 @@
 import { lerDados } from '@/lib/store';
-import { calcular, hfmt } from '@/lib/ranking';
+import { calcular, hfmt, convocatoria, CATS } from '@/lib/ranking';
 import Board from './ui/Board';
 import Torneios from './ui/Torneios';
 import Explicacao from './ui/Explicacao';
@@ -9,6 +9,7 @@ export const dynamic = 'force-dynamic';
 export default async function Home() {
   const data = await lerDados();
   const r = calcular(data);
+  const conv = Object.fromEntries(Object.keys(CATS).map((c) => [c, convocatoria(data, r, c)]));
   const ts = [...r.torneios].sort((a, b) => b.sof - a.sof);
   const nJog = Object.keys(r.jogadores).length;
   const upd = new Date(data.atualizado || Date.now()).toLocaleDateString('pt-PT', { day: 'numeric', month: 'long', year: 'numeric' });
@@ -29,7 +30,7 @@ export default async function Home() {
         </div>
       </div></header>
       <section className="band" id="ranking"><div className="wrap">
-        <Board r={r} />
+        <Board r={r} conv={conv} />
       </div></section>
       <section className="band alt" id="torneios"><div className="wrap">
         <h2>Quantos pontos dá cada torneio</h2>

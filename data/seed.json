@@ -2200,5 +2200,25 @@ null,
 }
 ],
 "atualizado": "2026-12-06",
-"versao": 3
+"versao": 4,
+"provas": {
+"geral": {
+"nome": "Interclubes Nacional",
+"data": "",
+"indisp": [],
+"wild": []
+},
+"mid": {
+"nome": "Interclubes Mid-Amador",
+"data": "",
+"indisp": [],
+"wild": []
+},
+"sen": {
+"nome": "Interclubes Sénior",
+"data": "",
+"indisp": [],
+"wild": []
+}
+}
 }
