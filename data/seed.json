@@ -1,0 +1,1672 @@
+{
+"params": {
+"metodo": "sof",
+"clube": "Aroeira",
+"w": 50,
+"dbl": 300,
+"ref": 1500,
+"base": 100,
+"r1": 0.85,
+"paid": 50,
+"ex": 1.5,
+"best": 4,
+"equipa": {
+"geral": 6,
+"mid": 6,
+"sen": 6
+},
+"fixos": {
+"nacional": 200,
+"midsen": 150,
+"om": 100,
+"omsen": 75
+}
+},
+"jogadores": {
+"sergio pereira": {
+"esc": "sen"
+},
+"antonio costa": {
+"esc": "sen"
+},
+"joao conduto semedo": {
+"esc": "sen"
+},
+"marcelo guedes": {
+"esc": "mid"
+}
+},
+"torneios": [
+{
+"id": "aqua",
+"nome": "6º Circuito Aquapor",
+"campo": "Belas",
+"data": "2026-11-14",
+"tipo": "nacional",
+"formato": "Stroke play 36 buracos",
+"voltas": 2,
+"conta": [
+"geral",
+"mid",
+"sen"
+],
+"field": [
+[
+"José Miguel Franco de Sousa",
+"Estoril",
+-1.7,
+1,
+"145"
+],
+[
+"Afonso Rui Oliveira",
+"Aroeira",
+-2.8,
+2,
+"150"
+],
+[
+"Pedro Ferreira",
+"Oporto",
+-0.5,
+3,
+"152"
+],
+[
+"Francisco Reis",
+"Vilamoura, C. G",
+0.2,
+3,
+"152"
+],
+[
+"António Mendes",
+"Quinta do Peru",
+1.8,
+5,
+"153"
+],
+[
+"Diogo Silva Pinto Rocha",
+"Oporto",
+-2.4,
+5,
+"153"
+],
+[
+"Rodrigo Faria Constantino",
+"Belas",
+3.1,
+7,
+"155"
+],
+[
+"Duarte Soares Franco",
+"Estoril",
+4.1,
+8,
+"157"
+],
+[
+"Eva Silva",
+"Oporto",
+null,
+9,
+"159"
+],
+[
+"Gabriel Sardo",
+"Quinta do Peru",
+-2.5,
+9,
+"159"
+],
+[
+"Laura Santos",
+"PXO Clube",
+null,
+11,
+"159"
+],
+[
+"Henrique Jardim",
+"Aroeira",
+3.7,
+12,
+"160"
+],
+[
+"Sebastião Cadete",
+"Belas",
+3.2,
+12,
+"160"
+],
+[
+"Angelina Gao",
+"Quinta do Peru",
+null,
+12,
+"160"
+],
+[
+"João Araújo",
+"Citynorte",
+3.0,
+15,
+"161"
+],
+[
+"Martim Sousa de Morais",
+"Belas",
+3.5,
+15,
+"161"
+],
+[
+"Diogo Sequeira",
+"Quinta do Peru",
+4.8,
+17,
+"162"
+],
+[
+"Maria Cunha",
+"Palheiro",
+null,
+17,
+"162"
+],
+[
+"Francisco Maria Ataíde",
+"Quinta do Peru",
+1.7,
+17,
+"162"
+],
+[
+"Pedro Costa Alemão",
+"Estoril",
+1.9,
+17,
+"162"
+],
+[
+"Jorge Xavier Graça Silva",
+"Oporto",
+3.4,
+21,
+"163"
+],
+[
+"Filipe Pinheiro",
+"Belas",
+2.1,
+22,
+"165"
+],
+[
+"Dinis Silva",
+"Oporto",
+2.4,
+22,
+"165"
+],
+[
+"João Rocha",
+"Estoril",
+3.2,
+24,
+"166"
+],
+[
+"Pedro Aires",
+"Citynorte",
+6.4,
+24,
+"166"
+],
+[
+"Madalena Figueiredo",
+"Belas",
+null,
+26,
+"168"
+],
+[
+"Afonso de Sousa Pinto",
+"Oporto",
+5.9,
+27,
+"170"
+],
+[
+"Maria Francisca Santos",
+"Oporto",
+null,
+27,
+"170"
+],
+[
+"Salvador Ivo de Carvalho",
+"Estoril",
+3.9,
+29,
+"171"
+],
+[
+"Diogo Lima",
+"Citynorte",
+7.0,
+30,
+"172"
+],
+[
+"Maria Loureiro",
+"Oporto",
+null,
+30,
+"172"
+],
+[
+"Francisco Saraiva",
+"Oporto",
+5.3,
+32,
+"173"
+],
+[
+"Francisco Costa Mendes",
+"Citynorte",
+6.8,
+33,
+"174"
+],
+[
+"Augusto da Silva",
+"Miramar",
+4.3,
+34,
+"175"
+],
+[
+"Pedro Ataíde e Sá",
+"Citynorte",
+1.8,
+35,
+"176"
+],
+[
+"Clara Trindade",
+"Belas",
+null,
+35,
+"176"
+],
+[
+"Paul Devillers",
+"Estoril",
+5.5,
+37,
+"179"
+],
+[
+"William Gao",
+"Quinta do Peru",
+3.9,
+38,
+"180"
+],
+[
+"Marc Costa",
+"Citynorte",
+8.3,
+39,
+"182"
+],
+[
+"Miguel Teles de Menezes",
+"Oporto",
+7.1,
+40,
+"183"
+],
+[
+"Afonso Paiva Gonçalves",
+"Citynorte",
+8.9,
+40,
+"183"
+],
+[
+"Catarina Valério",
+"Vilamoura, C. G",
+null,
+42,
+"186"
+],
+[
+"Sebastião Soares",
+"Oporto",
+6.6,
+42,
+"186"
+],
+[
+"André Gonçalves",
+"Palheiro",
+5.5,
+44,
+"190"
+],
+[
+"Guo Ziyang",
+"Estoril",
+8.0,
+null,
+"RET"
+],
+[
+"Madalena Plantier Van Zeller",
+"Ilha Terceira",
+null,
+null,
+"NS"
+],
+[
+"Jack Murtagh",
+"Vilamoura, C. G",
+5.6,
+null,
+"DQ"
+],
+[
+"Tiago Abrantes",
+"Vilamoura, C. G",
+3.8,
+null,
+"DQ"
+]
+]
+},
+{
+"id": "mid",
+"nome": "4º Circuito Mid-Amateur & Senior",
+"campo": "Quinta de Cima",
+"data": "2026-07-25",
+"tipo": "midsen",
+"formato": "Stroke play 36 buracos",
+"voltas": 2,
+"conta": [
+"geral",
+"mid",
+"sen"
+],
+"field": [
+[
+"Pedro Sampaio Sa Lima",
+"Atlantico",
+0.8,
+1,
+"147"
+],
+[
+"Tiago Costa",
+"Aroeira",
+2.3,
+2,
+"150"
+],
+[
+"José Pedro Patacão",
+"Atlantico",
+1.2,
+2,
+"150"
+],
+[
+"Bruno Rosendo",
+"Aroeira",
+2.2,
+4,
+"153"
+],
+[
+"Scott Blackshear",
+"Palmares",
+0.3,
+5,
+"154"
+],
+[
+"João Teixeira Almeida",
+"ACP Golfe",
+2.9,
+6,
+"155"
+],
+[
+"André Nunes",
+"Quinta do Peru",
+0.8,
+7,
+"156"
+],
+[
+"Frederico Quintela",
+"ACP Golfe",
+3.4,
+8,
+"157"
+],
+[
+"Serafim Sousa Carvalho",
+"Pinheiros",
+2.6,
+9,
+"158"
+],
+[
+"Dave Aarons",
+"Quinta do Peru",
+2.5,
+10,
+"160"
+],
+[
+"Christophe Becker",
+"Aroeira",
+3.8,
+11,
+"161"
+],
+[
+"Sérgio Pereira",
+"Aroeira",
+2.5,
+11,
+"161"
+],
+[
+"Rui Martins",
+"Ponte de Lima",
+3.1,
+11,
+"161"
+],
+[
+"Henrique Jardim",
+"Aroeira",
+5.1,
+14,
+"163"
+],
+[
+"Joao Henrique Almeida",
+"Aroeira",
+3.8,
+14,
+"163"
+],
+[
+"Gonçalo Mota Carmo",
+"Vale de Janelas",
+6.8,
+16,
+"165"
+],
+[
+"Abílio Gonçalves",
+"Barmen",
+2.8,
+17,
+"166"
+],
+[
+"Francisco Trocado",
+"TigresdoBosque",
+9.0,
+18,
+"168"
+],
+[
+"Paulo A. Azevedo",
+"Amendoeira",
+9.1,
+19,
+"170"
+],
+[
+"Junfeng Wang",
+"Vilamoura, C. G",
+11.8,
+20,
+"172"
+],
+[
+"André Resende",
+"ACP Golfe",
+8.8,
+21,
+"173"
+],
+[
+"João Ivo de Carvalho",
+"TigresdoBosque",
+8.2,
+22,
+"174"
+],
+[
+"Tiago Figueiredo",
+"ACP Golfe",
+5.2,
+22,
+"174"
+],
+[
+"Amin Jiná",
+"Quinta do Peru",
+10.0,
+24,
+"182"
+],
+[
+"Paulo Peixoto",
+"Citynorte",
+8.5,
+24,
+"182"
+],
+[
+"Emmanuel Delaubert",
+"Vilamoura, C. G",
+11.1,
+26,
+"184"
+],
+[
+"Pedro Miguel Nunes",
+"Lisbon SC",
+13.8,
+26,
+"184"
+],
+[
+"Miguel Tomé",
+"Lisbon SC",
+16.2,
+26,
+"184"
+],
+[
+"Rodrigo Trocado",
+"TigresdoBosque",
+12.1,
+29,
+"185"
+],
+[
+"Pedro Neves",
+"ACP Golfe",
+13.0,
+29,
+"185"
+],
+[
+"Paulo Mendes",
+"Arquitectos",
+14.2,
+31,
+"191"
+],
+[
+"Vitor Mateus",
+"ACP Golfe",
+11.6,
+32,
+"193"
+],
+[
+"António Costa",
+"Aroeira",
+16.7,
+33,
+"194"
+],
+[
+"Carlos Bruno Pereira",
+"CGD",
+12.4,
+33,
+"194"
+],
+[
+"João São Marcos",
+"ACP Golfe",
+12.9,
+35,
+"195"
+],
+[
+"João Conduto Semedo",
+"Aroeira",
+19.9,
+36,
+"196"
+],
+[
+"Afonso Esteves",
+"ACP Golfe",
+10.1,
+36,
+"196"
+],
+[
+"Thierry Von Kanel",
+"Vilamoura, C. G",
+15.2,
+38,
+"200"
+],
+[
+"Vitor Esteves",
+"ACP Golfe",
+14.1,
+39,
+"201"
+],
+[
+"Gonçalo Xavier",
+"Lisbon SC",
+5.0,
+null,
+"NS"
+]
+]
+},
+{
+"id": "omaro",
+"nome": "10ª prova Ordem de Mérito",
+"campo": "PGA Aroeira No.2",
+"data": "2026-11-22",
+"tipo": "om",
+"formato": "Stableford gross 18 buracos",
+"voltas": 1,
+"conta": [
+"geral",
+"mid",
+"sen"
+],
+"field": [
+[
+"Marcelo Guedes",
+"Aroeira",
+-2.0,
+1,
+"34"
+],
+[
+"Joao Henrique Almeida",
+"Aroeira",
+3.0,
+2,
+"31"
+],
+[
+"Sérgio Pereira",
+"Aroeira",
+3.0,
+3,
+"31"
+],
+[
+"Henrique Jardim",
+"Aroeira",
+3.0,
+4,
+"30"
+],
+[
+"António Rebelo Campos",
+"Aroeira",
+8.0,
+5,
+"28"
+],
+[
+"José Barros",
+"Aroeira",
+10.0,
+6,
+"25"
+],
+[
+"Vasco Patrício",
+"Aroeira",
+5.0,
+7,
+"25"
+],
+[
+"Eoghan Gilbert",
+"Aroeira",
+9.0,
+8,
+"24"
+],
+[
+"Manuel Nobre",
+"Aroeira",
+12.0,
+9,
+"24"
+],
+[
+"Ana Basilio dos Santos",
+"ACP Golfe",
+3.0,
+10,
+"24"
+],
+[
+"Vitor Manuel C. Saramago",
+"Aroeira",
+13.0,
+11,
+"23"
+],
+[
+"Ana Paula Saúde",
+"Tróia",
+6.0,
+12,
+"23"
+],
+[
+"Joao Neto Santos",
+"Tróia",
+5.0,
+13,
+"23"
+],
+[
+"João Paulo Rosa",
+"Aroeira",
+17.0,
+14,
+"22"
+],
+[
+"Teresa Dekoster",
+"Aroeira",
+15.0,
+15,
+"22"
+],
+[
+"Mark Simon Richards",
+"Aroeira",
+4.0,
+16,
+"21"
+],
+[
+"João Carlos Marques",
+"Sporting Golfe",
+12.0,
+17,
+"21"
+],
+[
+"Joel Rodrigues",
+"Aroeira",
+14.0,
+18,
+"20"
+],
+[
+"Guilherme Soares",
+"Xira Golfe",
+17.0,
+19,
+"19"
+],
+[
+"Rui Carreira",
+"Aroeira",
+12.0,
+20,
+"18"
+],
+[
+"Nicholas Rudall",
+"Aroeira",
+16.0,
+21,
+"18"
+],
+[
+"Fernando Costa Marques",
+"Tróia",
+18.0,
+22,
+"18"
+],
+[
+"Duarte Gouveia",
+"Aroeira",
+15.0,
+23,
+"18"
+],
+[
+"Gregório Cabo",
+"Aroeira",
+12.0,
+24,
+"17"
+],
+[
+"Fernando Velasco",
+"Aroeira",
+20.0,
+25,
+"17"
+],
+[
+"David Carvalho Morais",
+"Aroeira",
+11.0,
+26,
+"17"
+],
+[
+"Pedro Damasceno de Almeida",
+"Aroeira",
+20.0,
+27,
+"16"
+],
+[
+"Byung Goo Kang",
+"Aroeira",
+15.0,
+28,
+"16"
+],
+[
+"Manuel Pinto Nogueira",
+"Aroeira",
+14.0,
+29,
+"16"
+],
+[
+"Jin Hwa Soh",
+"Aroeira",
+13.0,
+30,
+"15"
+],
+[
+"Nélson Afonso",
+"Aroeira",
+21.0,
+31,
+"15"
+],
+[
+"João Mascarenhas",
+"Aroeira",
+17.0,
+32,
+"14"
+],
+[
+"João Conduto Semedo",
+"Aroeira",
+20.0,
+33,
+"12"
+],
+[
+"Sergio Garcia Leanizbarrutia",
+"Aroeira",
+9.0,
+34,
+"11"
+],
+[
+"Leonor Barros",
+"Aroeira",
+24.0,
+35,
+"11"
+],
+[
+"Marco Ferro",
+"Aroeira",
+21.0,
+36,
+"10"
+],
+[
+"Arminda Gil Detering",
+"Engenheiros",
+24.0,
+37,
+"10"
+],
+[
+"César Gomes",
+"Aroeira",
+20.0,
+38,
+"10"
+],
+[
+"Henrique Barata Mota",
+"Engenheiros",
+26.0,
+39,
+"9"
+],
+[
+"Tomás Monteiro",
+"ACP Golfe",
+23.0,
+40,
+"9"
+],
+[
+"Tiago Trigo Pereira",
+"Aroeira",
+21.0,
+41,
+"9"
+],
+[
+"Carlos Monteiro",
+"ACP Golfe",
+21.0,
+42,
+"8"
+],
+[
+"José Joaquim Romão",
+"Aroeira",
+24.0,
+43,
+"8"
+],
+[
+"Yan Tien Kie",
+"Aroeira",
+30.0,
+43,
+"8"
+],
+[
+"Fernando Gomes",
+"Aroeira",
+27.0,
+45,
+"6"
+],
+[
+"Maria Gomes",
+"Aroeira",
+26.0,
+46,
+"6"
+],
+[
+"Maria de Lurdes Moita Pereira",
+"Aroeira",
+32.0,
+47,
+"6"
+],
+[
+"Man Ye",
+"Aroeira",
+29.0,
+48,
+"5"
+],
+[
+"Manuel Pereira",
+"Aroeira",
+35.0,
+49,
+"4"
+],
+[
+"José Freire",
+"Xira Golfe",
+22.0,
+50,
+"4"
+],
+[
+"Artur Oliveira",
+"Internacional",
+25.0,
+51,
+"3"
+],
+[
+"Luis Martins dos Santos",
+"Aroeira",
+31.0,
+null,
+"ND"
+],
+[
+"Bernardo L S F Figueiredo",
+"Aroeira",
+9.0,
+null,
+"ND"
+],
+[
+"Miguel Ferreira Maduro",
+"Aroeira",
+14.0,
+null,
+"ND"
+],
+[
+"Carlos Braz Correia",
+"Aroeira",
+21.0,
+null,
+"ND"
+],
+[
+"João Pereira",
+"Quinta do Peru",
+13.0,
+null,
+"ND"
+],
+[
+"Joao Palma Madeira",
+"ACP Golfe",
+18.0,
+null,
+"ND"
+],
+[
+"Barbara Polzot",
+"Aroeira",
+18.0,
+null,
+"ND"
+],
+[
+"Vitor Mateus",
+"ACP Golfe",
+12.0,
+null,
+"ND"
+],
+[
+"Salvador Paulo Rodrigues",
+"Quinta do Peru",
+17.0,
+null,
+"ND"
+],
+[
+"Jean Claude Dekoster",
+"Aroeira",
+32.0,
+null,
+"NS"
+],
+[
+"Ursula Zenker",
+"Aroeira",
+10.0,
+null,
+"NS"
+],
+[
+"António Comprido",
+"Aroeira",
+23.0,
+null,
+"NS"
+]
+]
+},
+{
+"id": "sencca",
+"nome": "9ª prova Circuito Sénior CCA",
+"campo": "PGA Aroeira No.1",
+"data": "2026-10-28",
+"tipo": "omsen",
+"formato": "Stableford gross 18 buracos",
+"voltas": 1,
+"conta": [
+"sen"
+],
+"field": [
+[
+"Sérgio Pereira",
+"Aroeira",
+2.0,
+1,
+"30"
+],
+[
+"Joao Neto Santos",
+"Tróia",
+5.0,
+2,
+"25"
+],
+[
+"José Cândido de Oliveira",
+"Seniores",
+10.0,
+3,
+"25"
+],
+[
+"Duarte Gouveia",
+"Aroeira",
+15.0,
+4,
+"25"
+],
+[
+"João Filipe Silva",
+"Aroeira",
+9.0,
+5,
+"23"
+],
+[
+"Vitor Manuel C. Saramago",
+"Aroeira",
+12.0,
+6,
+"23"
+],
+[
+"Ana Paula Saúde",
+"Tróia",
+9.0,
+7,
+"23"
+],
+[
+"Gregório Cabo",
+"Aroeira",
+13.0,
+8,
+"22"
+],
+[
+"Carlos Alberto Guerreiro",
+"Aroeira",
+13.0,
+9,
+"22"
+],
+[
+"José Luís Barroso",
+"Quinta do Peru",
+11.0,
+10,
+"21"
+],
+[
+"Manuel Nobre",
+"Aroeira",
+11.0,
+11,
+"20"
+],
+[
+"Joaquim Zeferino",
+"Engenheiros",
+21.0,
+12,
+"19"
+],
+[
+"Tomé Matos Lopes",
+"Aroeira",
+18.0,
+13,
+"19"
+],
+[
+"João Delgado Carreira",
+"CGD",
+13.0,
+14,
+"19"
+],
+[
+"Carlos Esteves Santos",
+"CGD",
+8.0,
+15,
+"19"
+],
+[
+"António Sá",
+"Tróia",
+12.0,
+16,
+"18"
+],
+[
+"Anibal Graça",
+"Aroeira",
+17.0,
+17,
+"18"
+],
+[
+"David Carvalho Morais",
+"Aroeira",
+11.0,
+18,
+"18"
+],
+[
+"José Pedro Barros",
+"Xira Golfe",
+18.0,
+19,
+"17"
+],
+[
+"António Costa",
+"Aroeira",
+18.0,
+20,
+"16"
+],
+[
+"Nelson Gil Marques",
+"Aroeira",
+18.0,
+21,
+"16"
+],
+[
+"João Conduto Semedo",
+"Aroeira",
+19.0,
+22,
+"16"
+],
+[
+"Fernando Costa Marques",
+"Tróia",
+17.0,
+23,
+"16"
+],
+[
+"Paulo de Lima Correia",
+"Aroeira",
+20.0,
+24,
+"14"
+],
+[
+"Fernando Velasco",
+"Aroeira",
+19.0,
+25,
+"14"
+],
+[
+"Ruan Gaohua",
+"Aroeira",
+23.0,
+26,
+"14"
+],
+[
+"Jose Pita Negrão",
+"Aroeira",
+24.0,
+27,
+"14"
+],
+[
+"César Gomes",
+"Aroeira",
+20.0,
+28,
+"14"
+],
+[
+"Byung Goo Kang",
+"Aroeira",
+13.0,
+29,
+"13"
+],
+[
+"Francisco Sn Oliveira",
+"Aroeira",
+20.0,
+30,
+"13"
+],
+[
+"Jose Luis Ramos Dias",
+"Aroeira",
+18.0,
+31,
+"12"
+],
+[
+"Nuno Machado",
+"Clube Benfica",
+11.0,
+32,
+"12"
+],
+[
+"Nicholas Rudall",
+"Aroeira",
+15.0,
+33,
+"12"
+],
+[
+"José António Alves Rodrigues",
+"Aroeira",
+21.0,
+34,
+"12"
+],
+[
+"José Luis Monteiro",
+"CGD",
+25.0,
+35,
+"12"
+],
+[
+"Isabel Guedes",
+"Engenheiros",
+19.0,
+36,
+"11"
+],
+[
+"José Freire",
+"Xira Golfe",
+22.0,
+37,
+"11"
+],
+[
+"Vincent David",
+"Aroeira",
+17.0,
+38,
+"11"
+],
+[
+"José Barros da Fonseca",
+"Engenheiros",
+21.0,
+39,
+"11"
+],
+[
+"Jorge Gonçalves Silva",
+"Aroeira",
+23.0,
+40,
+"10"
+],
+[
+"Arminda Gil Detering",
+"Engenheiros",
+28.0,
+41,
+"10"
+],
+[
+"Fernando Silva Almeida",
+"Engenheiros",
+22.0,
+42,
+"10"
+],
+[
+"Christophe Motte",
+"Aroeira",
+19.0,
+43,
+"9"
+],
+[
+"Angelo Gromicho",
+"Aroeira",
+23.0,
+44,
+"9"
+],
+[
+"Gerard Frezza",
+"Aroeira",
+24.0,
+45,
+"9"
+],
+[
+"José Carmona Costa",
+"Economistas",
+21.0,
+46,
+"8"
+],
+[
+"José Braamcamp Sobral",
+"Estoril",
+20.0,
+47,
+"7"
+],
+[
+"Yan Tien Kie",
+"Aroeira",
+30.0,
+48,
+"7"
+],
+[
+"Huang Pinxin",
+"Internacional",
+28.0,
+49,
+"6"
+],
+[
+"Alfredo Rodrigues",
+"Sporting Golfe",
+24.0,
+50,
+"6"
+],
+[
+"Jean Claude Dekoster",
+"Aroeira",
+31.0,
+51,
+"5"
+],
+[
+"Isabelle Richebois",
+"Aroeira",
+30.0,
+52,
+"5"
+],
+[
+"Man Ye",
+"Aroeira",
+32.0,
+53,
+"4"
+],
+[
+"Maria Gomes",
+"Aroeira",
+30.0,
+54,
+"4"
+],
+[
+"Guilherme Pacheco",
+"CNOCA",
+28.0,
+55,
+"4"
+],
+[
+"António Alves Pereira",
+"Aroeira",
+28.0,
+56,
+"3"
+],
+[
+"Joao Gouveia",
+"Aroeira",
+33.0,
+56,
+"3"
+],
+[
+"Carlos Alberto da Cruz",
+"Aroeira",
+30.0,
+58,
+"3"
+],
+[
+"André Richebois",
+"Aroeira",
+32.0,
+59,
+"2"
+],
+[
+"Maria de Lurdes Moita Pereira",
+"Aroeira",
+35.0,
+60,
+"2"
+],
+[
+"Manuel Pereira",
+"Aroeira",
+34.0,
+61,
+"2"
+],
+[
+"Felisbela Monteiro",
+"CGD",
+38.0,
+62,
+"1"
+],
+[
+"Teresa Moreira",
+"Aroeira",
+27.0,
+null,
+"ND"
+],
+[
+"Vitor Mateus",
+"ACP Golfe",
+12.0,
+null,
+"ND"
+],
+[
+"José Carlos Pessoa",
+"Aroeira",
+24.0,
+null,
+"ND"
+],
+[
+"Antonio Duarte Silva",
+"Internacional",
+21.0,
+null,
+"ND"
+],
+[
+"Ilídio Rodrigues Antunes",
+"CGD",
+21.0,
+null,
+"ND"
+],
+[
+"David Broadway",
+"Economistas",
+31.0,
+null,
+"ND"
+],
+[
+"Luis Martins dos Santos",
+"Aroeira",
+30.0,
+null,
+"ND"
+],
+[
+"Orlando Pereira",
+"Aroeira",
+27.0,
+null,
+"NS"
+],
+[
+"Jose Carlos Mascarenhas",
+"Aroeira",
+25.0,
+null,
+"NS"
+],
+[
+"Teresa Dekoster",
+"Aroeira",
+18.0,
+null,
+"NS"
+],
+[
+"Manuel Lopes Alves",
+"Internacional",
+22.0,
+null,
+"NS"
+]
+]
+}
+],
+"atualizado": "2026-12-06"
+}

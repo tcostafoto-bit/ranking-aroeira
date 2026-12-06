@@ -1,0 +1,233 @@
+'use client';
+import { useState, useMemo } from 'react';
+import { useRouter } from 'next/navigation';
+import { calcular, jogadoresDoClube, CATS, TIPOS, ESC, hfmt, key } from '@/lib/ranking';
+import { parseClassificacao, parseInscritos, juntarHcp } from '@/lib/parse';
+import Board from '../ui/Board';
+import Torneios from '../ui/Torneios';
+import { gravar, logout } from './actions';
+
+const TABS = { prev: 'Pré-visualizar', par: 'Parâmetros', jog: 'Jogadores', tor: 'Torneios', novo: 'Adicionar torneio' };
+
+export default function AdminPanel({ inicial, blob }) {
+  const router = useRouter();
+  const [data, setData] = useState(inicial);
+  const [tab, setTab] = useState('prev');
+  const [sujo, setSujo] = useState(false);
+  const [msg, setMsg] = useState(null);
+  const [busy, setBusy] = useState(false);
+  const upd = (fn) => { setData((d) => { const n = structuredClone(d); fn(n); return n; }); setSujo(true); setMsg(null); };
+  const r = useMemo(() => calcular(data), [data]);
+  const rOutro = useMemo(() => calcular(data, data.params.metodo === 'sof' ? 'fix' : 'sof'), [data]);
+
+  async function onGravar() {
+    setBusy(true);
+    const res = await gravar(data);
+    setBusy(false);
+    if (res?.erro) setMsg({ err: true, t: res.erro });
+    else { setSujo(false); setMsg({ t: 'Gravado. A página pública já mostra as alterações.' }); router.refresh(); }
+  }
+
+  return (
+    <main className="band"><div className="wrap">
+      <div style={{ display: 'flex', flexWrap: 'wrap', gap: 12, alignItems: 'center', justifyContent: 'space-between' }}>
+        <h1>Backoffice</h1>
+        <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap' }}>
+          <button className="btn" onClick={onGravar} disabled={!sujo || busy}>{busy ? 'A gravar…' : sujo ? 'Gravar e publicar' : 'Tudo gravado'}</button>
+          <button className="btn sec" onClick={() => { setData(inicial); setSujo(false); }} disabled={!sujo}>Desfazer alterações</button>
+          <form action={logout}><button className="btn sec">Sair</button></form>
+        </div>
+      </div>
+      {!blob && <p className="msg err">Ainda não há armazenamento ligado: podes experimentar aqui, mas para gravar tens de criar um Blob store na Vercel (Storage → Create → Blob) e ligá-lo a este projeto.</p>}
+      {msg && <p className={'msg' + (msg.err ? ' err' : '')}>{msg.t}</p>}
+      {sujo && !msg && <p className="msg">Tens alterações por gravar. A pré-visualização já as mostra.</p>}
+      <div className="seg tabs" role="tablist">
+        {Object.entries(TABS).map(([k, v]) => <button key={k} aria-pressed={tab === k} onClick={() => setTab(k)}>{v}</button>)}
+      </div>
+      {tab === 'prev' && <Prev data={data} r={r} rOutro={rOutro} upd={upd} />}
+      {tab === 'par' && <Params P={data.params} upd={upd} />}
+      {tab === 'jog' && <Jogadores data={data} upd={upd} />}
+      {tab === 'tor' && <ListaTorneios data={data} upd={upd} r={r} />}
+      {tab === 'novo' && <Novo data={data} upd={upd} done={() => setTab('tor')} />}
+    </div></main>
+  );
+}
+
+function Prev({ data, r, rOutro, upd }) {
+  return (
+    <>
+      <div className="ctl" style={{ marginBottom: 14 }}>
+        <span style={{ fontWeight: 600 }}>Método oficial na página pública:</span>
+        <div className="seg">
+          {[['sof', 'SOF (força do field)'], ['fix', 'Pesos fixos']].map(([k, v]) => (
+            <button key={k} aria-pressed={data.params.metodo === k} onClick={() => upd((d) => (d.params.metodo = k))}>{v}</button>
+          ))}
+        </div>
+      </div>
+      <div className="grid2">
+        <Board r={r} compare={rOutro} />
+        <Torneios r={r} />
+      </div>
+    </>
+  );
+}
+
+function Num({ label, hint, value, onChange, step = 1, min, max }) {
+  const id = 'p-' + label.replace(/\W+/g, '-');
+  return (
+    <div>
+      <label htmlFor={id}>{label} {hint && <span className="hint">· {hint}</span>}</label>
+      <input id={id} type="number" step={step} min={min} max={max} value={value} onChange={(e) => e.target.value !== '' && onChange(+e.target.value)} />
+    </div>
+  );
+}
+
+function Params({ P, upd }) {
+  const s = (k) => (v) => upd((d) => (d.params[k] = v));
+  return (
+    <div className="panel" style={{ padding: 18 }}>
+      <h3 style={{ marginBottom: 12 }}>Método SOF</h3>
+      <div className="form">
+        <Num label="Peso da frente do field (%)" hint="média dos 10 melhores; o resto é a média de todos" value={P.w} onChange={s('w')} min={0} max={100} />
+        <Num label="SOF de referência" hint="nesta força o vencedor leva os pontos base" value={P.ref} onChange={s('ref')} step={50} />
+        <Num label="Pontos base ao vencedor" value={P.base} onChange={s('base')} step={10} />
+        <Num label="SOF para duplicar pontos" hint="300 ≈ 6 pancadas de handicap" value={P.dbl} onChange={s('dbl')} step={25} min={50} />
+        <Num label="Fator torneio de 1 volta" value={P.r1} onChange={s('r1')} step={0.05} min={0} max={1} />
+      </div>
+      <h3 style={{ margin: '22px 0 12px' }}>Pesos fixos (pontos ao vencedor)</h3>
+      <div className="form">
+        {Object.entries(TIPOS).map(([k, v]) => (
+          <Num key={k} label={v} value={P.fixos[k] ?? 0} onChange={(x) => upd((d) => (d.params.fixos[k] = x))} step={5} min={0} />
+        ))}
+      </div>
+      <h3 style={{ margin: '22px 0 12px' }}>Pontos por posição e ranking</h3>
+      <div className="form">
+        <Num label="Lugares que pontuam (%)" value={P.paid} onChange={s('paid')} min={5} max={100} step={5} />
+        <Num label="Inclinação da curva" hint="1 = reta; maior = mais prémio ao topo" value={P.ex} onChange={s('ex')} step={0.1} min={0.5} max={4} />
+        <Num label="Melhores resultados que contam" value={P.best} onChange={s('best')} min={1} max={50} />
+        <div>
+          <label htmlFor="clube">Clube</label>
+          <input id="clube" type="text" value={P.clube} onChange={(e) => upd((d) => (d.params.clube = e.target.value))} />
+        </div>
+        {Object.entries(CATS).map(([k, v]) => (
+          <Num key={k} label={'Tamanho da equipa ' + v} value={P.equipa[k]} onChange={(x) => upd((d) => (d.params.equipa[k] = x))} min={1} max={30} />
+        ))}
+      </div>
+    </div>
+  );
+}
+
+function Jogadores({ data, upd }) {
+  const [q, setQ] = useState('');
+  const jog = Object.values(jogadoresDoClube(data)).filter((o) => key(o.nome).includes(key(q))).sort((a, b) => a.nome.localeCompare(b.nome));
+  return (
+    <div className="panel">
+      <div className="bar">
+        <h3>{jog.length} jogadores do clube</h3>
+        <input type="text" aria-label="Procurar jogador" placeholder="Procurar…" value={q} onChange={(e) => setQ(e.target.value)} />
+      </div>
+      <p className="note">O escalão define em que rankings o jogador entra: Sénior entra nos três, Mid entra em Mid e Interclubes. "Deduzido" quer dizer que ainda ninguém o confirmou (foi tirado dos torneios jogados).</p>
+      <div className="scroll"><table>
+        <thead><tr><th className="l">Jogador</th><th>HCP</th><th>Torneios</th><th className="l">Escalão</th><th className="l">Ano de nasc.</th></tr></thead>
+        <tbody>{jog.map((o) => (
+          <tr key={o.k}>
+            <td className="l nm">{o.nome}</td><td>{hfmt(o.hcp)}</td><td>{o.torneios.length}</td>
+            <td className="l">
+              <select aria-label={'Escalão de ' + o.nome} value={o.esc} onChange={(e) => upd((d) => { d.jogadores ||= {}; d.jogadores[o.k] = { ...(d.jogadores[o.k] || {}), esc: e.target.value }; })}>
+                {Object.entries(ESC).map(([k, v]) => <option key={k} value={k}>{v}</option>)}
+              </select>{o.escDeduzido && <small style={{ color: 'var(--mute)', marginLeft: 6 }}>deduzido</small>}
+            </td>
+            <td className="l"><input type="number" aria-label={'Ano de nascimento de ' + o.nome} style={{ width: '6.5em' }} value={data.jogadores?.[o.k]?.ano ?? ''} placeholder="ano"
+              onChange={(e) => upd((d) => {
+                d.jogadores ||= {}; const ano = e.target.value ? +e.target.value : undefined; const cur = d.jogadores[o.k] || {};
+                const idade = ano ? new Date().getFullYear() - ano : null;
+                d.jogadores[o.k] = { ...cur, ano, ...(idade != null && cur.esc !== 'fora' && e.target.value.length === 4 ? { esc: idade >= 50 ? 'sen' : idade >= 25 ? 'mid' : 'geral' } : {}) };
+              })} /></td>
+          </tr>))}</tbody>
+      </table></div>
+    </div>
+  );
+}
+
+function ListaTorneios({ data, upd }) {
+  const ts = [...data.torneios].sort((a, b) => (a.data < b.data ? 1 : -1));
+  const set = (id, fn) => upd((d) => fn(d.torneios.find((t) => t.id === id)));
+  return (
+    <div className="panel">
+      {ts.map((t) => (
+        <div className="tcard" key={t.id}>
+          <div className="form">
+            <div><label htmlFor={'n' + t.id}>Nome</label><input id={'n' + t.id} type="text" value={t.nome} onChange={(e) => set(t.id, (x) => (x.nome = e.target.value))} /></div>
+            <div><label htmlFor={'c' + t.id}>Campo</label><input id={'c' + t.id} type="text" value={t.campo || ''} onChange={(e) => set(t.id, (x) => (x.campo = e.target.value))} /></div>
+            <div><label htmlFor={'d' + t.id}>Data</label><input id={'d' + t.id} type="date" value={t.data} onChange={(e) => set(t.id, (x) => (x.data = e.target.value))} /></div>
+            <div><label htmlFor={'t' + t.id}>Tipo</label><select id={'t' + t.id} value={t.tipo} onChange={(e) => set(t.id, (x) => (x.tipo = e.target.value))}>{Object.entries(TIPOS).map(([k, v]) => <option key={k} value={k}>{v}</option>)}</select></div>
+            <div><label htmlFor={'v' + t.id}>Voltas</label><select id={'v' + t.id} value={t.voltas} onChange={(e) => set(t.id, (x) => (x.voltas = +e.target.value))}><option value={1}>1 volta</option><option value={2}>2 voltas ou mais</option></select></div>
+            <div><span style={{ display: 'block', fontSize: 14, fontWeight: 600, marginBottom: 4 }}>Conta para</span>
+              {Object.entries(CATS).map(([k, v]) => (
+                <label key={k} style={{ display: 'inline-flex', gap: 6, marginRight: 12, fontWeight: 400, alignItems: 'center' }}>
+                  <input type="checkbox" checked={t.conta.includes(k)} onChange={(e) => set(t.id, (x) => (x.conta = e.target.checked ? [...x.conta, k] : x.conta.filter((c) => c !== k)))} />{v}
+                </label>))}
+            </div>
+          </div>
+          <p className="note" style={{ padding: '8px 0' }}>{t.field.length} no field · {t.field.filter((r) => r[3]).length} classificados · {t.field.filter((r) => r[2] == null).length} sem handicap (não contam para a força)</p>
+          <details><summary style={{ cursor: 'pointer' }}>Ver e corrigir handicaps do field</summary>
+            <div className="scroll" style={{ maxHeight: 360, overflowY: 'auto' }}><table>
+              <thead><tr><th>Pos</th><th className="l">Nome</th><th className="l">Clube</th><th>HCP</th></tr></thead>
+              <tbody>{t.field.map((r, i) => (
+                <tr key={i}><td>{r[3] ?? r[4]}</td><td className="l">{r[0]}</td><td className="l">{r[1]}</td>
+                  <td><input type="text" aria-label={'HCP de ' + r[0]} style={{ width: '5em', minHeight: 32 }} defaultValue={r[2] == null ? '' : hfmt(r[2])}
+                    onBlur={(e) => { const v = e.target.value.trim().replace(',', '.'); const h = v === '' ? null : v.startsWith('+') ? -parseFloat(v.slice(1)) : parseFloat(v); if (v === '' || !isNaN(h)) set(t.id, (x) => (x.field[i][2] = h)); }} /></td></tr>))}</tbody>
+            </table></div>
+          </details>
+          <p style={{ marginBottom: 0 }}><button className="btn dan" onClick={() => upd((d) => (d.torneios = d.torneios.filter((x) => x.id !== t.id)))}>Apagar torneio</button></p>
+        </div>
+      ))}
+    </div>
+  );
+}
+
+function Novo({ data, upd, done }) {
+  const [m, setM] = useState({ nome: '', campo: '', data: '', tipo: 'om', voltas: 1, conta: ['geral', 'mid', 'sen'], formato: 'stableford', clas: '', insc: '' });
+  const field = useMemo(() => {
+    const f = parseClassificacao(m.clas, m.formato);
+    return m.insc.trim() ? juntarHcp(f, parseInscritos(m.insc)) : f;
+  }, [m.clas, m.insc, m.formato]);
+  const semH = field.filter((r) => r[2] == null).length;
+  const set = (k) => (e) => setM({ ...m, [k]: e.target.value });
+  function adicionar() {
+    const id = (key(m.nome).replace(/[^a-z0-9]+/g, '-').slice(0, 40) || 't') + '-' + Date.now().toString(36);
+    upd((d) => d.torneios.push({ id, nome: m.nome, campo: m.campo, data: m.data, tipo: m.tipo, voltas: +m.voltas,
+      formato: m.formato === 'stableford' ? 'Stableford gross' : 'Stroke play', conta: m.conta, field }));
+    done();
+  }
+  return (
+    <div className="panel" style={{ padding: 18 }}>
+      <div className="form">
+        <div><label htmlFor="nn">Nome do torneio</label><input id="nn" type="text" value={m.nome} onChange={set('nome')} /></div>
+        <div><label htmlFor="nc">Campo</label><input id="nc" type="text" value={m.campo} onChange={set('campo')} /></div>
+        <div><label htmlFor="nd">Data</label><input id="nd" type="date" value={m.data} onChange={set('data')} /></div>
+        <div><label htmlFor="nt">Tipo</label><select id="nt" value={m.tipo} onChange={set('tipo')}>{Object.entries(TIPOS).map(([k, v]) => <option key={k} value={k}>{v}</option>)}</select></div>
+        <div><label htmlFor="nv">Voltas</label><select id="nv" value={m.voltas} onChange={set('voltas')}><option value={1}>1 volta</option><option value={2}>2 voltas ou mais</option></select></div>
+        <div><label htmlFor="nf">Formato da classificação</label><select id="nf" value={m.formato} onChange={set('formato')}><option value="stableford">Stableford (Pos, Nome, Clube, HCP, Total)</option><option value="stroke">Stroke play (Pos, Nome, Clube, Par, Total…)</option></select></div>
+      </div>
+      <p style={{ margin: '14px 0 4px' }}><b>Conta para:</b>{' '}
+        {Object.entries(CATS).map(([k, v]) => (
+          <label key={k} style={{ display: 'inline-flex', gap: 6, marginRight: 12, alignItems: 'center' }}>
+            <input type="checkbox" checked={m.conta.includes(k)} onChange={(e) => setM({ ...m, conta: e.target.checked ? [...m.conta, k] : m.conta.filter((c) => c !== k) })} />{v}</label>))}
+      </p>
+      <div className="form" style={{ marginTop: 14 }}>
+        <div><label htmlFor="ncl">Classificação <span className="hint">· copia a tabela da página de resultados da FPG e cola aqui</span></label>
+          <textarea id="ncl" value={m.clas} onChange={set('clas')} placeholder={'1\tSérgio Pereira\tAroeira\t2\t30\n2\tJoao Neto Santos\tTróia\t5\t25'} /></div>
+        <div><label htmlFor="nin">Inscritos com handicap <span className="hint">· opcional, necessário em stroke play (a classificação não traz HCP)</span></label>
+          <textarea id="nin" value={m.insc} onChange={set('insc')} placeholder={'1\t26526\tAndré Nunes\tQuinta do Peru\t0.8\t71.6\t2026/06/25'} /></div>
+      </div>
+      <p className="note" style={{ padding: '10px 0' }}>Li {field.length} jogadores, {field.filter((r) => r[3]).length} classificados, {semH} sem handicap.{semH > 0 && ' Os que não têm handicap não entram na força do field; podes corrigi-los depois em Torneios.'}</p>
+      {field.length > 0 && <div className="scroll" style={{ maxHeight: 300, overflowY: 'auto' }}><table>
+        <thead><tr><th>Pos</th><th className="l">Nome</th><th className="l">Clube</th><th>HCP</th></tr></thead>
+        <tbody>{field.slice(0, 200).map((r, i) => <tr key={i}><td>{r[3] ?? r[4]}</td><td className="l">{r[0]}</td><td className="l">{r[1]}</td><td>{hfmt(r[2])}</td></tr>)}</tbody>
+      </table></div>}
+      <p><button className="btn" disabled={!m.nome || !m.data || !field.some((r) => r[3])} onClick={adicionar}>Adicionar torneio</button></p>
+      <p className="note" style={{ padding: 0 }}>Depois de adicionar, carrega em "Gravar e publicar" para aparecer na página pública.</p>
+    </div>
+  );
+}
