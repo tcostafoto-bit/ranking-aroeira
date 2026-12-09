@@ -1,6 +1,6 @@
 'use client';
 import { useState, Fragment } from 'react';
-import { CATS, hfmt } from '@/lib/ranking';
+import { CATS, hfmt, FDS_FECHO } from '@/lib/ranking';
 
 const curto = (n) => {
   const m = n.match(/^(\d+)[ºª]\s*(?:prova\s*)?(.*)$/i);
@@ -59,7 +59,7 @@ export default function Board({ r, compare, conv }) {
       </div>
       {R.fecho && (
         <p className="note" style={{ padding: '6px 0 0' }}>
-          Classificação fechada a {R.fecho.split('-').reverse().join('/')} (3 fins de semana antes da prova): só contam torneios até essa data.
+          Classificação fechada a {R.fecho.split('-').reverse().join('/')} ({FDS_FECHO} fins de semana antes da prova): só contam torneios até essa data.
           {R.depois?.length ? ` ${R.depois.length} torneio(s) posteriores ficam para a próxima prova.` : ''}
         </p>
       )}
