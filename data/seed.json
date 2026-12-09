@@ -3,8 +3,8 @@
 "metodo": "sof",
 "clube": "Aroeira",
 "w": 50,
-"dbl": 300,
-"ref": 1500,
+"dbl": 200,
+"ref": 1600,
 "base": 100,
 "r1": 0.85,
 "ex": 2,
@@ -13928,7 +13928,7 @@ null,
 }
 ],
 "atualizado": "2026-12-06",
-"versao": 10,
+"versao": 11,
 "provas": {
 "geral": {
 "nome": "Nacional de Clubes 2026 (Pinhal)",

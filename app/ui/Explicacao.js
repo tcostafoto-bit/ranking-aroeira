@@ -54,7 +54,7 @@ export default function Explicacao({ r, params: P }) {
           <div className="f">Fator = 2<sup>({t.sof.toFixed(0)} − {P.ref}) / {P.dbl}</sup> = <b>×{t.fator.sof.toFixed(2).replace('.', ',')}</b></div>
           <div className="f">1.º lugar = {P.base} × {t.fator.sof.toFixed(2).replace('.', ',')}{t.voltas < 2 ? ` × ${P.r1}` : ''} = <b>{t.p1.sof.toFixed(0)} pts</b></div>
           <div className="f">Lugares = {P.lugares} × {t.fator.sof.toFixed(2).replace('.', ',')} = <b>{t.X.sof} lugares</b></div>
-          <p>Um field padrão (HCP equivalente 10) tem fator ×1: {P.base} pontos ao 1.º e {P.lugares} lugares a pontuar. A cada {Math.round(P.dbl / 50)} pancadas de força a mais, os dois duplicam; a cada {Math.round(P.dbl / 50)} a menos, ficam a metade.{t.voltas < 2 ? ' Torneios de 1 volta levam um desconto nos pontos.' : ''}</p>
+          <p>Um field padrão (HCP equivalente {hfmt((2000 - P.ref) / 50)}) tem fator ×1: {P.base} pontos ao 1.º e {P.lugares} lugares a pontuar. A cada {Math.round(P.dbl / 50)} pancadas de força a mais, os dois duplicam; a cada {Math.round(P.dbl / 50)} a menos, ficam a metade.{t.voltas < 2 ? ' Torneios de 1 volta levam um desconto nos pontos.' : ''}</p>
         </div>
         <div className="step">
           <span className="n">3</span>

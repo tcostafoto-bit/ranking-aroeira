@@ -62,7 +62,7 @@ export default function Torneios({ r }) {
             ))}
           </tbody>
         </table>
-        <p className="note">Fator ×1,00 = field padrão (HCP equivalente 10): 100 pontos ao 1.º e 12 lugares a pontuar. Field mais forte, fator maior: mais pontos e mais lugares. Field mais fraco, fator menor: menos pontos e menos lugares.</p>
+        <p className="note">Fator ×1,00 = field padrão (HCP equivalente {hfmt((2000 - r.params.ref) / 50)}): {r.params.base} pontos ao 1.º e {r.params.lugares} lugares a pontuar. A cada {Math.round(r.params.dbl / 50)} pancadas de força a mais, pontos e lugares duplicam; a cada {Math.round(r.params.dbl / 50)} a menos, ficam a metade. Por isso uma vitória num field fraco vale bem menos do que um bom lugar num field forte.</p>
       </div>
       <div className="panel">
         {ts.map((t) => (

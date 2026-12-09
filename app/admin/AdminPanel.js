@@ -143,7 +143,7 @@ function Params({ P, upd }) {
         <Num label="Peso da frente do field (%)" hint="média dos 10 melhores; o resto é a média de todos" value={P.w} onChange={s('w')} min={0} max={100} />
         <Num label="SOF de referência" hint="nesta força o vencedor leva os pontos base" value={P.ref} onChange={s('ref')} step={50} />
         <Num label="Pontos base ao vencedor" value={P.base} onChange={s('base')} step={10} />
-        <Num label="SOF para duplicar pontos" hint="300 ≈ 6 pancadas de handicap" value={P.dbl} onChange={s('dbl')} step={25} min={50} />
+        <Num label="SOF para duplicar pontos" hint="200 = 4 pancadas de handicap" value={P.dbl} onChange={s('dbl')} step={25} min={50} />
         <Num label="Fator torneio de 1 volta" value={P.r1} onChange={s('r1')} step={0.05} min={0} max={1} />
       </div>
       <h3 style={{ margin: '22px 0 12px' }}>Pesos fixos (pontos ao vencedor)</h3>
