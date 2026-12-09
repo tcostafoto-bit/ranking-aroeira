@@ -6,6 +6,7 @@ const curto = (n) => {
   const m = n.match(/^(\d+)[ºª]\s*(?:prova\s*)?(.*)$/i);
   if (m && /ordem de m/i.test(m[2])) return 'OM ' + m[1];
   if (m && /mid-am/i.test(m[2])) return 'Mid&Sén ' + m[1];
+  if (m && /aquapor/i.test(m[2])) return 'Aquapor ' + m[1];
   if (m && /s[ée]nior aroeira|cca/i.test(m[2])) return 'Sén ' + m[1];
   return n.replace(/^\d+[ºª]\s*(prova\s*)?/i, '').replace('Circuito ', '').replace('Torneio do ', '');
 };

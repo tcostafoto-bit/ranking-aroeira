@@ -11227,10 +11227,2708 @@ null,
 "NS"
 ]
 ]
+},
+{
+"id": "aqua26-1",
+"nome": "1º Circuito Aquapor",
+"campo": "Morgado",
+"data": "2026-01-17",
+"tipo": "nacional",
+"formato": "Stroke play 36 buracos",
+"voltas": 2,
+"conta": [
+"geral",
+"mid",
+"sen"
+],
+"field": [
+[
+"José Miguel Franco de Sousa",
+"Estoril",
+-2.0,
+1,
+"138"
+],
+[
+"Luis António Silva",
+"Oporto",
+-3.8,
+2,
+"142"
+],
+[
+"Alexander Amey",
+"Vilamoura, C. G",
+-0.5,
+3,
+"143"
+],
+[
+"Amélia Gabin",
+"Assoc. Qta.Lago",
+null,
+4,
+"144"
+],
+[
+"Pedro Afonso de Correia Mendes",
+"Oporto",
+-2.8,
+5,
+"146"
+],
+[
+"Afonso Rui Oliveira",
+"Aroeira",
+-2.4,
+6,
+"147"
+],
+[
+"Bernardo Costa Pinheiro",
+"Oporto",
+-2.8,
+7,
+"148"
+],
+[
+"Martim Pinto Johansen",
+"Vilamoura, C. G",
+-0.8,
+8,
+"150"
+],
+[
+"Konstantin Mikirtumov",
+"Estoril",
+-1.9,
+8,
+"150"
+],
+[
+"João Crasi Alves",
+"Vilamoura, C. G",
+-3.1,
+10,
+"151"
+],
+[
+"Gabriel Sardo",
+"Oporto",
+-0.9,
+10,
+"151"
+],
+[
+"Francisco Reis",
+"Vilamoura, C. G",
+-0.4,
+12,
+"152"
+],
+[
+"Tomás Afonso Araujo",
+"Miramar",
+-0.5,
+12,
+"152"
+],
+[
+"Eva Silva",
+"Oporto",
+null,
+14,
+"154"
+],
+[
+"Pedro Ataíde e Sá",
+"Citynorte",
+1.9,
+14,
+"154"
+],
+[
+"António Mendes",
+"Quinta do Peru",
+1.9,
+16,
+"155"
+],
+[
+"Rodrigo Sousa Correia",
+"Vilamoura, C. G",
+2.7,
+17,
+"157"
+],
+[
+"Francisca Salgado",
+"Vale de Janelas",
+null,
+18,
+"158"
+],
+[
+"Henrique Montenegro",
+"Oporto",
+1.8,
+18,
+"158"
+],
+[
+"Pedro Ferreira",
+"Oporto",
+0.2,
+18,
+"158"
+],
+[
+"João Maria Ivo de Carvalho",
+"Vilamoura, C. G",
+-2.0,
+18,
+"158"
+],
+[
+"Rodrigo Marques Santos",
+"Vilamoura, C. G",
+-1.7,
+22,
+"159"
+],
+[
+"Laura Santos",
+"PXO Clube",
+null,
+22,
+"159"
+],
+[
+"Ethan Prybys Orton",
+"Vila Sol",
+3.6,
+22,
+"159"
+],
+[
+"João Costa",
+"Quinta do Peru",
+5.8,
+25,
+"160"
+],
+[
+"Maria Francisca Santos",
+"Oporto",
+null,
+25,
+"160"
+],
+[
+"Rodrigo Faria Constantino",
+"Belas",
+0.8,
+25,
+"160"
+],
+[
+"Santiago Dias",
+"Oporto",
+1.6,
+25,
+"160"
+],
+[
+"Margarida Silva Pinto",
+"Miramar",
+null,
+29,
+"161"
+],
+[
+"Pedro Aires",
+"Citynorte",
+8.5,
+30,
+"162"
+],
+[
+"Scott Blackshear",
+"Palmares",
+2.6,
+30,
+"162"
+],
+[
+"Francisca Ferreira da Costa",
+"Miramar",
+null,
+30,
+"162"
+],
+[
+"Dinis Silva Rebelo",
+"Vilamoura, C. G",
+2.3,
+33,
+"163"
+],
+[
+"João Setúbal",
+"Quinta do Peru",
+0.6,
+33,
+"163"
+],
+[
+"João Rocha",
+"Estoril",
+3.9,
+33,
+"163"
+],
+[
+"Dinis Silva",
+"Oporto",
+3.5,
+33,
+"163"
+],
+[
+"Afonso Silva Pinto",
+"Miramar",
+5.6,
+33,
+"163"
+],
+[
+"Camila Pazos",
+"Miramar",
+null,
+38,
+"164"
+],
+[
+"Martim Sousa de Morais",
+"Belas",
+4.5,
+39,
+"165"
+],
+[
+"Pedro Costa Alemão",
+"Estoril",
+4.0,
+39,
+"165"
+],
+[
+"Diogo Salgueiro",
+"Belas",
+2.5,
+39,
+"165"
+],
+[
+"Sebastiao Sardinha Saraiva",
+"Oporto",
+5.8,
+39,
+"165"
+],
+[
+"Tomás Rente",
+"Miramar",
+5.5,
+43,
+"166"
+],
+[
+"Duarte Soares Franco",
+"Estoril",
+8.8,
+43,
+"166"
+],
+[
+"Ashton Everest",
+"Vilamoura, C. G",
+4.6,
+43,
+"166"
+],
+[
+"Guilherme Grabner Moreira",
+"Oporto",
+0.5,
+43,
+"166"
+],
+[
+"Francisco Nunes (jr)",
+"Miramar",
+5.9,
+47,
+"167"
+],
+[
+"João Araújo",
+"Citynorte",
+5.8,
+47,
+"167"
+],
+[
+"Angelina Gao",
+"Quinta do Peru",
+null,
+49,
+"168"
+],
+[
+"Maria Loureiro",
+"Oporto",
+null,
+49,
+"168"
+],
+[
+"Margarida Rico",
+"Verdegolf",
+null,
+49,
+"168"
+],
+[
+"Clementy Tarasov",
+"Vila Sol",
+8.2,
+52,
+"169"
+],
+[
+"Finn Gordon",
+"Vilamoura, C. G",
+6.1,
+52,
+"169"
+],
+[
+"Diogo Sequeira",
+"Quinta do Peru",
+4.9,
+52,
+"169"
+],
+[
+"Gaspard Maes",
+"Miramar",
+1.0,
+55,
+"170"
+],
+[
+"Francisco Costa Mendes",
+"Citynorte",
+5.7,
+55,
+"170"
+],
+[
+"André Gonçalves",
+"Palheiro",
+6.5,
+57,
+"171"
+],
+[
+"Teresa Ferreira",
+"Oporto",
+null,
+57,
+"171"
+],
+[
+"João Santos",
+"PXO Clube",
+2.1,
+57,
+"171"
+],
+[
+"Salvador Ivo de Carvalho",
+"Vilamoura, C. G",
+8.1,
+60,
+"172"
+],
+[
+"Gonçalo Maia",
+"Oporto",
+9.8,
+60,
+"172"
+],
+[
+"Maria Cunha",
+"Palheiro",
+null,
+60,
+"172"
+],
+[
+"Tomás Trigo Pereira",
+"Aroeira",
+7.7,
+63,
+"173"
+],
+[
+"Madalena Figueiredo",
+"Belas",
+null,
+63,
+"173"
+],
+[
+"Jorge Xavier Graça Silva",
+"Oporto",
+7.2,
+65,
+"174"
+],
+[
+"Salvador Rodrigues",
+"Palheiro",
+6.2,
+66,
+"175"
+],
+[
+"Clara Trindade",
+"Belas",
+null,
+67,
+"178"
+],
+[
+"Madalena Alexandra Van Zeller",
+"Ilha Terceira",
+null,
+67,
+"178"
+],
+[
+"Ethan Sutherland",
+"Vila Sol",
+4.0,
+67,
+"178"
+],
+[
+"Diogo Marques Lopes",
+"Citynorte",
+5.3,
+70,
+"179"
+],
+[
+"Francisco Saraiva",
+"Oporto",
+7.6,
+70,
+"179"
+],
+[
+"Tiago Abrantes",
+"Vilamoura, C. G",
+4.4,
+70,
+"179"
+],
+[
+"José Pedro Miranda",
+"Palheiro",
+6.8,
+73,
+"181"
+],
+[
+"William Gao",
+"Quinta do Peru",
+8.7,
+74,
+"184"
+],
+[
+"Sabrina Ribeiro Crisóstomo",
+"Vilamoura, C. G",
+null,
+75,
+"191"
+],
+[
+"Ion Orbu",
+"Amendoeira",
+7.8,
+null,
+"DQ"
+],
+[
+"Fernando Serpa",
+"Beloura - ACGB",
+7.7,
+null,
+"RET"
+],
+[
+"João Balixa",
+"Miramar",
+9.9,
+null,
+"RET"
+],
+[
+"Jack Murtagh",
+"Vilamoura, C. G",
+8.9,
+null,
+"NS"
+]
+]
+},
+{
+"id": "aqua26-2",
+"nome": "2º Circuito Aquapor",
+"campo": "Quinta do Peru",
+"data": "2026-03-14",
+"tipo": "nacional",
+"formato": "Stroke play 36 buracos",
+"voltas": 2,
+"conta": [
+"geral",
+"mid",
+"sen"
+],
+"field": [
+[
+"João Miguel Pereira",
+"Aroeira",
+-3.9,
+1,
+"139"
+],
+[
+"Diogo Silva Pinto Rocha",
+"Oporto",
+-2.3,
+2,
+"141"
+],
+[
+"Afonso Rui Oliveira",
+"Aroeira",
+-0.7,
+3,
+"147"
+],
+[
+"Pedro Afonso de Correia Mendes",
+"Oporto",
+-1.8,
+4,
+"148"
+],
+[
+"João Setúbal",
+"Quinta do Peru",
+0.8,
+5,
+"149"
+],
+[
+"José Miguel Franco de Sousa",
+"Estoril",
+-2.6,
+5,
+"149"
+],
+[
+"Pedro Clare Neves",
+"Miramar",
+-1.8,
+7,
+"151"
+],
+[
+"Luis António Silva",
+"Oporto",
+-3.8,
+7,
+"151"
+],
+[
+"Bernardo Costa Pinheiro",
+"Oporto",
+-2.6,
+9,
+"153"
+],
+[
+"Gabriel Sardo",
+"Quinta do Peru",
+-1.3,
+10,
+"154"
+],
+[
+"Guilherme Grabner Moreira",
+"Oporto",
+1.0,
+10,
+"154"
+],
+[
+"Martim Pinto Johansen",
+"Vilamoura, C. G",
+-0.8,
+10,
+"154"
+],
+[
+"Pedro Ferreira",
+"Oporto",
+0.7,
+13,
+"155"
+],
+[
+"Francisco Maria Ataíde",
+"Quinta do Peru",
+2.1,
+13,
+"155"
+],
+[
+"Santiago Dias",
+"Oporto",
+1.1,
+15,
+"156"
+],
+[
+"Francisca Salgado",
+"Vale de Janelas",
+null,
+15,
+"156"
+],
+[
+"Emil Bundgaard",
+"Quinta do Peru",
+1.6,
+15,
+"156"
+],
+[
+"Brooks Barker",
+"Vilamoura, C. G",
+4.1,
+18,
+"157"
+],
+[
+"Luciana Reis",
+"Arquitectos",
+null,
+18,
+"157"
+],
+[
+"Francisca Ferreira da Costa",
+"Miramar",
+null,
+20,
+"158"
+],
+[
+"Ethan Prybys Orton",
+"Vila Sol",
+2.3,
+20,
+"158"
+],
+[
+"Filipe Pinheiro",
+"Belas",
+3.2,
+20,
+"158"
+],
+[
+"Rodrigo Faria Constantino",
+"Belas",
+1.3,
+23,
+"159"
+],
+[
+"João Crasi Alves",
+"Vilamoura, C. G",
+-1.0,
+23,
+"159"
+],
+[
+"André Nunes",
+"Quinta do Peru",
+0.9,
+25,
+"160"
+],
+[
+"Tiago Abrantes",
+"Vilamoura, C. G",
+4.4,
+25,
+"160"
+],
+[
+"Rodrigo Marques Santos",
+"Vilamoura, C. G",
+-1.6,
+25,
+"160"
+],
+[
+"Ashton Everest",
+"Vilamoura, C. G",
+3.9,
+28,
+"162"
+],
+[
+"Ruiqi Li",
+"Estoril",
+null,
+28,
+"162"
+],
+[
+"Nuno Palmares Jr.",
+"Estoril",
+4.2,
+28,
+"162"
+],
+[
+"Francisco Reis",
+"Vilamoura, C. G",
+0.3,
+28,
+"162"
+],
+[
+"Pedro Costa Alemão",
+"Estoril",
+4.0,
+32,
+"163"
+],
+[
+"Francisco Nunes (jr)",
+"Miramar",
+5.5,
+32,
+"163"
+],
+[
+"Martim Sousa de Morais",
+"Belas",
+5.9,
+34,
+"164"
+],
+[
+"Finn Gordon",
+"Vilamoura, C. G",
+6.7,
+34,
+"164"
+],
+[
+"Laura Santos",
+"PXO Clube",
+null,
+34,
+"164"
+],
+[
+"André Neto Lopes",
+"Oporto",
+0.0,
+37,
+"165"
+],
+[
+"Francisco Costa Mendes",
+"Citynorte",
+5.7,
+38,
+"166"
+],
+[
+"Matilde Leal Gouveia",
+"Santo da Serra",
+null,
+38,
+"166"
+],
+[
+"Maria Francisca Santos",
+"Oporto",
+null,
+38,
+"166"
+],
+[
+"Eva Silva",
+"Oporto",
+null,
+38,
+"166"
+],
+[
+"José Carlos Melão Silveira",
+"Royal Óbidos",
+3.8,
+38,
+"166"
+],
+[
+"Henrique Montenegro",
+"Oporto",
+1.8,
+43,
+"167"
+],
+[
+"Gabriel Marques Guerreiro",
+"Estela",
+4.4,
+43,
+"167"
+],
+[
+"Rodrigo Sousa Correia",
+"Vilamoura, C. G",
+3.3,
+45,
+"168"
+],
+[
+"Gaspard Maes",
+"Miramar",
+1.8,
+45,
+"168"
+],
+[
+"Dinis Silva",
+"Oporto",
+3.5,
+45,
+"168"
+],
+[
+"Matteo Balzer",
+"Amendoeira",
+3.3,
+45,
+"168"
+],
+[
+"André Gonçalves",
+"Palheiro",
+6.8,
+49,
+"169"
+],
+[
+"Maria Cunha",
+"Palheiro",
+null,
+50,
+"170"
+],
+[
+"Jorge Xavier Graça Silva",
+"Oporto",
+8.1,
+50,
+"170"
+],
+[
+"Duarte Soares Franco",
+"Estoril",
+8.3,
+50,
+"170"
+],
+[
+"Filipe Salazar L.t. Sousa",
+"Quinta do Peru",
+1.1,
+50,
+"170"
+],
+[
+"Sebastiao Sardinha Saraiva",
+"Miramar",
+6.4,
+54,
+"171"
+],
+[
+"Angelina Gao",
+"Quinta do Peru",
+null,
+55,
+"172"
+],
+[
+"João Rocha",
+"Estoril",
+4.3,
+55,
+"172"
+],
+[
+"Diogo Marques Lopes",
+"Citynorte",
+5.4,
+57,
+"173"
+],
+[
+"Henrique Almeida da Silva",
+"Belas",
+6.4,
+57,
+"173"
+],
+[
+"João Araújo",
+"Citynorte",
+6.6,
+57,
+"173"
+],
+[
+"Maria Loureiro",
+"Oporto",
+null,
+60,
+"174"
+],
+[
+"Tomás Rente",
+"Miramar",
+6.0,
+60,
+"174"
+],
+[
+"Salvador Rodrigues",
+"Palheiro",
+5.8,
+60,
+"174"
+],
+[
+"Margarida Silva Pinto",
+"Miramar",
+null,
+60,
+"174"
+],
+[
+"Sabrina Ribeiro Crisóstomo",
+"Vilamoura, C. G",
+null,
+60,
+"174"
+],
+[
+"José Pedro Miranda",
+"Palheiro",
+7.1,
+60,
+"174"
+],
+[
+"Salvador Ivo de Carvalho",
+"Estoril",
+7.9,
+60,
+"174"
+],
+[
+"Jack Murtagh",
+"Vilamoura, C. G",
+8.5,
+60,
+"174"
+],
+[
+"Clara Trindade",
+"Belas",
+null,
+68,
+"175"
+],
+[
+"Francisco Saraiva",
+"Oporto",
+7.9,
+69,
+"177"
+],
+[
+"João Santos",
+"PXO Clube",
+2.7,
+69,
+"177"
+],
+[
+"Patricia Brito e Cunha",
+"Arquitectos",
+null,
+71,
+"178"
+],
+[
+"Ryan Dantas",
+"Belas",
+6.9,
+72,
+"179"
+],
+[
+"Paulo Peixoto",
+"Citynorte",
+7.0,
+73,
+"181"
+],
+[
+"Catarina Sousa Conceição",
+"Vilamoura, C. G",
+null,
+74,
+"182"
+],
+[
+"Rafaela Pinto",
+"Arquitectos",
+null,
+75,
+"183"
+],
+[
+"Afonso Silva Pinto",
+"Miramar",
+5.4,
+76,
+"184"
+],
+[
+"Madalena Alexandra Van Zeller",
+"Ilha Terceira",
+null,
+76,
+"184"
+],
+[
+"Rafael Gonçales Benesi",
+"Estoril",
+6.4,
+78,
+"185"
+],
+[
+"Rui Paulo Pereira",
+"JuveGolfe",
+8.5,
+79,
+"187"
+],
+[
+"Tomás Lima Pinto",
+"Vilamoura, C. G",
+8.9,
+79,
+"187"
+],
+[
+"William Gao",
+"Quinta do Peru",
+9.1,
+81,
+"189"
+],
+[
+"Pedro Soares Franco",
+"Estoril",
+1.8,
+null,
+"RET"
+],
+[
+"Diogo Sequeira",
+"Quinta do Peru",
+3.6,
+null,
+"ND"
+],
+[
+"Ren Hong Bo",
+"Belas",
+5.8,
+null,
+"DQ"
+],
+[
+"Pedro Ataíde e Sá",
+"Citynorte",
+1.8,
+null,
+"DQ"
+]
+]
+},
+{
+"id": "aqua26-3",
+"nome": "3º Circuito Aquapor",
+"campo": "Vidago Palace",
+"data": "2026-05-16",
+"tipo": "nacional",
+"formato": "Stroke play 36 buracos",
+"voltas": 2,
+"conta": [
+"geral",
+"mid",
+"sen"
+],
+"field": [
+[
+"Luciana Reis",
+"Arquitectos",
+null,
+1,
+"142"
+],
+[
+"João Miguel Pereira",
+"Aroeira",
+-3.3,
+2,
+"145"
+],
+[
+"João Maria Ivo de Carvalho",
+"Estoril",
+0.8,
+3,
+"146"
+],
+[
+"Afonso Rui Oliveira",
+"Aroeira",
+-0.3,
+3,
+"146"
+],
+[
+"Gabriel Sardo",
+"Quinta do Peru",
+-1.4,
+5,
+"147"
+],
+[
+"Bernardo Costa Pinheiro",
+"Oporto",
+-0.7,
+6,
+"149"
+],
+[
+"Santiago Dias",
+"Oporto",
+-0.3,
+7,
+"150"
+],
+[
+"Rodrigo Marques Santos",
+"Vilamoura, C. G",
+-1.6,
+7,
+"150"
+],
+[
+"Diogo Silva Pinto Rocha",
+"Oporto",
+-2.6,
+7,
+"150"
+],
+[
+"Francisca Rocha",
+"Oporto",
+null,
+10,
+"151"
+],
+[
+"José Miguel Franco de Sousa",
+"Estoril",
+0.1,
+10,
+"151"
+],
+[
+"Pedro Ataíde e Sá",
+"Citynorte",
+1.8,
+12,
+"152"
+],
+[
+"Camila Pazos",
+"Miramar",
+null,
+13,
+"153"
+],
+[
+"Pedro Afonso de Correia Mendes",
+"Oporto",
+-1.3,
+13,
+"153"
+],
+[
+"Nuno Palmares Jr.",
+"Estoril",
+2.5,
+15,
+"154"
+],
+[
+"Pedro Ferreira",
+"Oporto",
+2.5,
+15,
+"154"
+],
+[
+"Luis António Silva",
+"Oporto",
+-2.6,
+15,
+"154"
+],
+[
+"Francisco Reis",
+"Vilamoura, C. G",
+0.1,
+18,
+"155"
+],
+[
+"Tomás Afonso Araujo",
+"Miramar",
+-0.4,
+18,
+"155"
+],
+[
+"João Crasi Alves",
+"Vilamoura, C. G",
+-0.7,
+20,
+"156"
+],
+[
+"João Setúbal",
+"Quinta do Peru",
+0.6,
+20,
+"156"
+],
+[
+"Guilherme Grabner Moreira",
+"Oporto",
+0.2,
+20,
+"156"
+],
+[
+"José Simão Oliveira",
+"Ponte de Lima",
+1.8,
+20,
+"156"
+],
+[
+"Gaspard Maes",
+"Miramar",
+1.9,
+24,
+"157"
+],
+[
+"Francisca Ferreira da Costa",
+"Miramar",
+null,
+24,
+"157"
+],
+[
+"Henrique Montenegro",
+"Oporto",
+2.0,
+24,
+"157"
+],
+[
+"Eva Silva",
+"Oporto",
+null,
+27,
+"158"
+],
+[
+"Salvador Ivo de Carvalho",
+"Estoril",
+6.7,
+27,
+"158"
+],
+[
+"Dinis Silva",
+"Oporto",
+2.9,
+29,
+"159"
+],
+[
+"Martim Pinto Johansen",
+"Vilamoura, C. G",
+0.3,
+29,
+"159"
+],
+[
+"Francisca Salgado",
+"Vale de Janelas",
+null,
+31,
+"161"
+],
+[
+"Dave Aarons",
+"Quinta do Peru",
+2.6,
+31,
+"161"
+],
+[
+"Laura Santos",
+"PXO Clube",
+null,
+33,
+"162"
+],
+[
+"Rodrigo Faria Constantino",
+"Belas",
+2.9,
+34,
+"163"
+],
+[
+"João Rocha",
+"Estoril",
+6.1,
+34,
+"163"
+],
+[
+"Ashton Everest",
+"Vilamoura, C. G",
+4.3,
+34,
+"163"
+],
+[
+"Finn Gordon",
+"Vilamoura, C. G",
+7.0,
+37,
+"164"
+],
+[
+"Martim Sousa de Morais",
+"Belas",
+5.3,
+38,
+"165"
+],
+[
+"Frederico Quintela",
+"ACP Golfe",
+3.8,
+39,
+"166"
+],
+[
+"António Mendes",
+"Quinta do Peru",
+2.1,
+39,
+"166"
+],
+[
+"Maria Loureiro",
+"Oporto",
+null,
+41,
+"167"
+],
+[
+"Maria Francisca Santos",
+"Oporto",
+null,
+42,
+"168"
+],
+[
+"Ana Gabriela de Freitas Ribeiro",
+"Amarante",
+null,
+43,
+"169"
+],
+[
+"Gabriel Marques Guerreiro",
+"Estela",
+5.0,
+44,
+"170"
+],
+[
+"Pedro Costa Alemão",
+"Estoril",
+3.6,
+44,
+"170"
+],
+[
+"Jorge Xavier Graça Silva",
+"Oporto",
+7.7,
+44,
+"170"
+],
+[
+"Salvador Rodrigues",
+"Palheiro",
+7.0,
+47,
+"171"
+],
+[
+"Pedro Aires",
+"Citynorte",
+7.5,
+47,
+"171"
+],
+[
+"Sebastiao Sardinha Saraiva",
+"Miramar",
+7.2,
+47,
+"171"
+],
+[
+"Tiago Abrantes",
+"Vilamoura, C. G",
+4.5,
+47,
+"171"
+],
+[
+"Afonso Silva Pinto",
+"Miramar",
+5.9,
+47,
+"171"
+],
+[
+"Margarida Silva Pinto",
+"Miramar",
+null,
+52,
+"172"
+],
+[
+"Rodrigo Sousa Correia",
+"Vilamoura, C. G",
+4.1,
+52,
+"172"
+],
+[
+"Madalena Figueiredo",
+"Belas",
+null,
+54,
+"173"
+],
+[
+"Catarina Sousa Conceição",
+"Vilamoura, C. G",
+null,
+55,
+"174"
+],
+[
+"Diogo Marques Lopes",
+"Citynorte",
+5.7,
+56,
+"175"
+],
+[
+"Guilherme Brehm",
+"Estoril",
+5.8,
+56,
+"175"
+],
+[
+"Afonso de Sousa Pinto",
+"Oporto",
+9.2,
+56,
+"175"
+],
+[
+"Maria Cunha",
+"Palheiro",
+null,
+56,
+"175"
+],
+[
+"André Castro Mendes",
+"Oitavos",
+4.3,
+60,
+"176"
+],
+[
+"João Araújo",
+"Citynorte",
+7.0,
+60,
+"176"
+],
+[
+"Francisco Saraiva",
+"Oporto",
+7.8,
+62,
+"178"
+],
+[
+"Francisco Costa Mendes",
+"Citynorte",
+5.7,
+62,
+"178"
+],
+[
+"João Balixa",
+"Miramar",
+7.8,
+64,
+"179"
+],
+[
+"Nuno Costa Alemão",
+"ACP Golfe",
+10.3,
+65,
+"180"
+],
+[
+"Raul Pazos (jr)",
+"Miramar",
+8.8,
+66,
+"181"
+],
+[
+"José Pedro Miranda",
+"Palheiro",
+8.6,
+66,
+"181"
+],
+[
+"Gonçalo Maia",
+"Oporto",
+9.3,
+68,
+"183"
+],
+[
+"João Ivo de Carvalho",
+"Tigres Bosque",
+10.3,
+69,
+"185"
+],
+[
+"Miguel Teles de Menezes",
+"Oporto",
+8.5,
+70,
+"186"
+],
+[
+"Henrique Pereira",
+"Miramar",
+10.3,
+71,
+"188"
+],
+[
+"André Gonçalves",
+"Palheiro",
+6.9,
+72,
+"205"
+],
+[
+"João Iglésias",
+"Oporto",
+-2.5,
+null,
+"DQ"
+]
+]
+},
+{
+"id": "aqua26-4",
+"nome": "4º Circuito Aquapor",
+"campo": "Palmares",
+"data": "2026-07-18",
+"tipo": "nacional",
+"formato": "Stroke play 36 buracos",
+"voltas": 2,
+"conta": [
+"geral",
+"mid",
+"sen"
+],
+"field": [
+[
+"João Miguel Pereira",
+"Aroeira",
+-2.9,
+1,
+"137"
+],
+[
+"Gaspard Maes",
+"Miramar",
+-1.4,
+2,
+"138"
+],
+[
+"Pedro Santos Pereira",
+"Vilamoura, C. G",
+-2.2,
+3,
+"139"
+],
+[
+"Luis António Silva",
+"Oporto",
+-2.6,
+4,
+"140"
+],
+[
+"Diogo Silva Pinto Rocha",
+"Oporto",
+-3.4,
+4,
+"140"
+],
+[
+"Martim Pinto Johansen",
+"Vilamoura, C. G",
+-0.5,
+6,
+"141"
+],
+[
+"José Miguel Franco de Sousa",
+"Estoril",
+-1.1,
+7,
+"143"
+],
+[
+"João Iglésias",
+"Oporto",
+-1.4,
+8,
+"144"
+],
+[
+"Bernardo Costa Pinheiro",
+"Oporto",
+-4.4,
+8,
+"144"
+],
+[
+"Afonso Rui Oliveira",
+"Aroeira",
+-2.4,
+10,
+"146"
+],
+[
+"Santiago Dias",
+"Oporto",
+-0.7,
+11,
+"149"
+],
+[
+"Miguel Silveira",
+"Miramar",
+-1.5,
+12,
+"150"
+],
+[
+"Rodrigo Marques Santos",
+"Vilamoura, C. G",
+-1.2,
+12,
+"150"
+],
+[
+"Pedro Ferreira",
+"Oporto",
+-0.1,
+12,
+"150"
+],
+[
+"Dinis Silva Rebelo",
+"Vilamoura, C. G",
+2.1,
+12,
+"150"
+],
+[
+"Ashton Everest",
+"Vilamoura, C. G",
+3.6,
+12,
+"150"
+],
+[
+"Matteo Balzer",
+"Amendoeira",
+3.6,
+17,
+"151"
+],
+[
+"Nuno Palmares Jr.",
+"Estoril",
+1.4,
+17,
+"151"
+],
+[
+"Eva Silva",
+"Oporto",
+null,
+17,
+"151"
+],
+[
+"Guilherme Grabner Moreira",
+"Oporto",
+-1.2,
+17,
+"151"
+],
+[
+"João Rocha",
+"Estoril",
+3.8,
+21,
+"152"
+],
+[
+"António Mendes",
+"Quinta do Peru",
+2.0,
+21,
+"152"
+],
+[
+"João Setúbal",
+"Quinta do Peru",
+0.6,
+23,
+"153"
+],
+[
+"Sofia Barroso Sá",
+"Assoc. Qta.Lago",
+null,
+23,
+"153"
+],
+[
+"Dinis Silva",
+"Oporto",
+3.0,
+25,
+"154"
+],
+[
+"Maria Loureiro",
+"Oporto",
+null,
+25,
+"154"
+],
+[
+"Duarte Soares Franco",
+"Estoril",
+4.7,
+25,
+"154"
+],
+[
+"André Gonçalves",
+"Palheiro",
+5.7,
+28,
+"156"
+],
+[
+"Ion Orbu",
+"Amendoeira",
+6.3,
+28,
+"156"
+],
+[
+"Rodrigo Sousa Correia",
+"Vilamoura, C. G",
+3.4,
+28,
+"156"
+],
+[
+"Salvador Costa Macedo",
+"ACP Golfe",
+2.4,
+28,
+"156"
+],
+[
+"João Maria Ivo de Carvalho",
+"Estoril",
+1.6,
+28,
+"156"
+],
+[
+"Francisca Ferreira da Costa",
+"Miramar",
+null,
+33,
+"157"
+],
+[
+"Camila Pazos",
+"Miramar",
+null,
+34,
+"158"
+],
+[
+"Ethan Prybys Orton",
+"Vila Sol",
+2.5,
+34,
+"158"
+],
+[
+"Filipe Pinheiro",
+"Belas",
+2.9,
+34,
+"158"
+],
+[
+"Paul Devillers",
+"Estoril",
+5.8,
+34,
+"158"
+],
+[
+"Sebastiao Sardinha Saraiva",
+"Miramar",
+4.6,
+34,
+"158"
+],
+[
+"João Araújo",
+"Citynorte",
+3.7,
+34,
+"158"
+],
+[
+"Grace Gordon",
+"Vilamoura, C. G",
+null,
+40,
+"160"
+],
+[
+"Diogo Marques Lopes",
+"Citynorte",
+7.0,
+40,
+"160"
+],
+[
+"Salvador Ivo de Carvalho",
+"Estoril",
+4.9,
+42,
+"161"
+],
+[
+"Francisco Saraiva",
+"Oporto",
+4.6,
+43,
+"162"
+],
+[
+"Jack Murtagh",
+"Vilamoura, C. G",
+6.3,
+43,
+"162"
+],
+[
+"Jorge Xavier Graça Silva",
+"Oporto",
+5.1,
+43,
+"162"
+],
+[
+"Afonso de Sousa Pinto",
+"Oporto",
+6.5,
+43,
+"162"
+],
+[
+"Miguel Silva",
+"Amendoeira",
+8.0,
+47,
+"163"
+],
+[
+"Francisco Nunes (jr)",
+"Miramar",
+1.4,
+48,
+"164"
+],
+[
+"Laura Santos",
+"PXO Clube",
+null,
+48,
+"164"
+],
+[
+"Pedro Costa Alemão",
+"Estoril",
+3.0,
+50,
+"165"
+],
+[
+"João Balixa",
+"Miramar",
+4.7,
+50,
+"165"
+],
+[
+"Maria Cunha",
+"Palheiro",
+null,
+50,
+"165"
+],
+[
+"José Pedro Miranda",
+"Palheiro",
+7.3,
+50,
+"165"
+],
+[
+"Clementy Tarasov",
+"Vila Sol",
+8.1,
+50,
+"165"
+],
+[
+"Maria Francisca Santos",
+"Oporto",
+null,
+55,
+"166"
+],
+[
+"Francisco Anahory Assis",
+"Lisbon SC",
+-0.4,
+55,
+"166"
+],
+[
+"Raul Pazos (jr)",
+"Miramar",
+6.3,
+57,
+"167"
+],
+[
+"Ivan Laubser",
+"Oitavos",
+2.4,
+58,
+"168"
+],
+[
+"Afonso Silva Pinto",
+"Miramar",
+5.4,
+58,
+"168"
+],
+[
+"Ethan Sutherland",
+"Vila Sol",
+4.2,
+58,
+"168"
+],
+[
+"Gonçalo Maia",
+"Oporto",
+8.3,
+58,
+"168"
+],
+[
+"Tomás Rente",
+"Miramar",
+7.0,
+58,
+"168"
+],
+[
+"Salvador Rodrigues",
+"Palheiro",
+6.4,
+63,
+"169"
+],
+[
+"Catarina Sousa Conceição",
+"Vilamoura, C. G",
+null,
+63,
+"169"
+],
+[
+"Finn Gordon",
+"Vilamoura, C. G",
+5.6,
+65,
+"170"
+],
+[
+"Luís Filipe Pinheiro",
+"ACP Golfe",
+4.6,
+65,
+"170"
+],
+[
+"António Maria Cavalinhos",
+"Miramar",
+8.5,
+67,
+"171"
+],
+[
+"Marc Costa",
+"Citynorte",
+9.7,
+67,
+"171"
+],
+[
+"Tomás Lima Pinto",
+"Vilamoura, C. G",
+11.1,
+69,
+"172"
+],
+[
+"Sabrina Ribeiro Crisóstomo",
+"Vilamoura, C. G",
+null,
+69,
+"172"
+],
+[
+"Nuno Costa Alemão",
+"ACP Golfe",
+8.1,
+69,
+"172"
+],
+[
+"Joe Short",
+"Vila Sol",
+7.8,
+69,
+"172"
+],
+[
+"José Carlos Melão Silveira",
+"Royal Óbidos",
+4.8,
+73,
+"176"
+],
+[
+"João Ivo de Carvalho",
+"TigresdoBosque",
+8.2,
+74,
+"179"
+],
+[
+"Margarida Silva Pinto",
+"Miramar",
+null,
+74,
+"179"
+],
+[
+"Afonso Paiva Gonçalves",
+"Citynorte",
+9.0,
+76,
+"181"
+],
+[
+"Diogo Lima",
+"Citynorte",
+6.8,
+76,
+"181"
+],
+[
+"Miguel Teles de Menezes",
+"Oporto",
+5.6,
+78,
+"183"
+],
+[
+"Gustavo Pinto",
+"Oporto",
+10.4,
+79,
+"185"
+],
+[
+"Sebastião Soares",
+"Oporto",
+9.0,
+80,
+"193"
+],
+[
+"Scott Blackshear",
+"Palmares",
+0.3,
+null,
+"NS"
+],
+[
+"Igor Kostyn",
+"Vilamoura, C. G",
+9.1,
+null,
+"DQ"
+]
+]
+},
+{
+"id": "aqua26-5",
+"nome": "5º Circuito Aquapor",
+"campo": "Estela",
+"data": "2026-10-17",
+"tipo": "nacional",
+"formato": "Stroke play 36 buracos",
+"voltas": 2,
+"conta": [
+"geral",
+"mid",
+"sen"
+],
+"field": [
+[
+"Bernardo Costa Pinheiro",
+"Oporto",
+-5.3,
+1,
+"140"
+],
+[
+"João Miguel Pereira",
+"Aroeira",
+-3.8,
+2,
+"140"
+],
+[
+"Afonso Rui Oliveira",
+"Aroeira",
+-2.8,
+3,
+"144"
+],
+[
+"Marcelo Guedes",
+"Aroeira",
+-0.5,
+4,
+"148"
+],
+[
+"Camila Pazos",
+"Miramar",
+null,
+5,
+"149"
+],
+[
+"Pedro Sampaio Sa Lima",
+"Atlantico",
+0.6,
+5,
+"149"
+],
+[
+"Guilherme Grabner Moreira",
+"Oporto",
+-1.9,
+5,
+"149"
+],
+[
+"Diogo Silva Pinto Rocha",
+"Oporto",
+-2.1,
+5,
+"149"
+],
+[
+"António Mendes",
+"Quinta do Peru",
+3.2,
+9,
+"150"
+],
+[
+"Pedro Ferreira",
+"Oporto",
+-0.3,
+9,
+"150"
+],
+[
+"Nuno Palmares Jr.",
+"Estoril",
+1.2,
+11,
+"151"
+],
+[
+"Luis António Silva",
+"Oporto",
+-4.7,
+11,
+"151"
+],
+[
+"Gaspard Maes",
+"Miramar",
+-2.7,
+13,
+"152"
+],
+[
+"Grace Gordon",
+"Vilamoura, C. G",
+null,
+13,
+"152"
+],
+[
+"Tiago Nunes",
+"Oporto",
+4.2,
+15,
+"153"
+],
+[
+"Tiago Abrantes",
+"Vilamoura, C. G",
+4.5,
+15,
+"153"
+],
+[
+"Pedro Afonso de Correia Mendes",
+"Oporto",
+-2.2,
+15,
+"153"
+],
+[
+"Maria Francisca Santos",
+"Oporto",
+null,
+18,
+"154"
+],
+[
+"Jorge Xavier Graça Silva",
+"Oporto",
+3.5,
+19,
+"156"
+],
+[
+"Ashton Everest",
+"Vilamoura, C. G",
+2.8,
+19,
+"156"
+],
+[
+"Tomás Afonso Araujo",
+"Miramar",
+0.6,
+19,
+"156"
+],
+[
+"Eva Silva",
+"Oporto",
+null,
+19,
+"156"
+],
+[
+"Francisco Reis",
+"Vilamoura, C. G",
+-0.5,
+23,
+"157"
+],
+[
+"Dinis Silva",
+"Oporto",
+3.4,
+23,
+"157"
+],
+[
+"Francisco Saraiva",
+"Oporto",
+5.2,
+25,
+"158"
+],
+[
+"Francisco Nunes (jr)",
+"Miramar",
+1.0,
+25,
+"158"
+],
+[
+"Finn Gordon",
+"Vilamoura, C. G",
+2.7,
+25,
+"158"
+],
+[
+"João Setúbal",
+"Quinta do Peru",
+-2.2,
+25,
+"158"
+],
+[
+"Gabriel Sardo",
+"Quinta do Peru",
+-2.5,
+29,
+"159"
+],
+[
+"Francisco Costa Mendes",
+"Citynorte",
+6.7,
+30,
+"160"
+],
+[
+"Gabriel Marques Guerreiro",
+"Estela",
+3.1,
+31,
+"161"
+],
+[
+"Pedro Ataíde e Sá",
+"Citynorte",
+1.8,
+31,
+"161"
+],
+[
+"Salvador Ivo de Carvalho",
+"Estoril",
+3.8,
+33,
+"162"
+],
+[
+"Catarina Sousa Conceição",
+"Vilamoura, C. G",
+null,
+34,
+"163"
+],
+[
+"Rodrigo Sousa Correia",
+"Vilamoura, C. G",
+1.0,
+34,
+"163"
+],
+[
+"João Araújo",
+"Citynorte",
+3.0,
+36,
+"164"
+],
+[
+"Jack Murtagh",
+"Vilamoura, C. G",
+5.2,
+37,
+"165"
+],
+[
+"Ana Gabriela de Freitas Ribeiro",
+"Amarante",
+null,
+37,
+"165"
+],
+[
+"Diogo Lima",
+"Citynorte",
+7.3,
+39,
+"167"
+],
+[
+"Diogo Marques Lopes",
+"Citynorte",
+7.9,
+39,
+"167"
+],
+[
+"Tomás Rente",
+"Miramar",
+4.0,
+39,
+"167"
+],
+[
+"Rodrigo Faria Constantino",
+"Belas",
+3.1,
+42,
+"169"
+],
+[
+"Ryan Dantas",
+"Belas",
+5.1,
+43,
+"170"
+],
+[
+"Pedro Aires",
+"Citynorte",
+6.7,
+43,
+"170"
+],
+[
+"André Von Hafe",
+"Estela",
+7.9,
+45,
+"174"
+],
+[
+"Raul Pazos (jr)",
+"Miramar",
+5.7,
+45,
+"174"
+],
+[
+"Henrique Pereira",
+"Miramar",
+6.4,
+45,
+"174"
+],
+[
+"Afonso de Sousa Pinto",
+"Oporto",
+5.9,
+48,
+"175"
+],
+[
+"Sebastião Soares",
+"Oporto",
+6.8,
+49,
+"177"
+],
+[
+"António Maria Cavalinhos",
+"Miramar",
+7.4,
+49,
+"177"
+],
+[
+"Afonso Paiva Gonçalves",
+"Citynorte",
+8.7,
+51,
+"178"
+],
+[
+"Pedro Luís Fernandes",
+"Citynorte",
+9.5,
+51,
+"178"
+],
+[
+"Marc Costa",
+"Citynorte",
+10.3,
+53,
+"183"
+],
+[
+"Gustavo Pinto",
+"Oporto",
+10.4,
+54,
+"191"
+],
+[
+"José Maria Pereira",
+"Miramar",
+11.8,
+54,
+"191"
+]
+]
 }
 ],
 "atualizado": "2026-12-06",
-"versao": 6,
+"versao": 7,
 "provas": {
 "geral": {
 "nome": "Interclubes Nacional",
