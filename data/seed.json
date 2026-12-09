@@ -13928,23 +13928,23 @@ null,
 }
 ],
 "atualizado": "2026-12-06",
-"versao": 9,
+"versao": 10,
 "provas": {
 "geral": {
-"nome": "Interclubes Nacional",
-"data": "2027-09-08",
+"nome": "Nacional de Clubes 2026 (Pinhal)",
+"data": "2026-08-27",
 "indisp": [],
 "wild": []
 },
 "mid": {
-"nome": "Interclubes Mid-Amador",
-"data": "2027-06-05",
+"nome": "Nacional de Clubes Mid-Amateur 2026 (Belas)",
+"data": "2026-06-13",
 "indisp": [],
 "wild": []
 },
 "sen": {
-"nome": "Interclubes Sénior",
-"data": "2027-04-24",
+"nome": "Nacional de Clubes Seniores 2026 (Santo Estêvão)",
+"data": "2026-04-25",
 "indisp": [],
 "wild": []
 }
