@@ -9619,10 +9619,1618 @@ null,
 "NS"
 ]
 ]
+},
+{
+"id": "mid26-1",
+"nome": "1º Circuito Mid-Amateur & Senior",
+"campo": "Amendoeira O'Connor",
+"data": "2026-01-10",
+"tipo": "midsen",
+"formato": "Stroke play 36 buracos",
+"voltas": 2,
+"conta": [
+"geral",
+"mid",
+"sen"
+],
+"field": [
+[
+"Pedro Sampaio Sa Lima",
+"Vale Pisão",
+1.0,
+1,
+"143"
+],
+[
+"Bruno Rosendo",
+"Aroeira",
+1.2,
+2,
+"144"
+],
+[
+"Frederico Quintela",
+"ACP Golfe",
+4.5,
+3,
+"145"
+],
+[
+"Francisco Maria Ataíde",
+"Quinta do Peru",
+2.4,
+4,
+"146"
+],
+[
+"José Pedro Patacão",
+"Atlantico",
+0.4,
+5,
+"147"
+],
+[
+"Salvador Costa Macedo",
+"Lagos",
+1.3,
+6,
+"151"
+],
+[
+"Francisco Silva",
+"Quinta do Peru",
+2.7,
+6,
+"151"
+],
+[
+"Filipe Salazar L.t. Sousa",
+"Quinta do Peru",
+1.4,
+8,
+"152"
+],
+[
+"André Nunes",
+"Quinta do Peru",
+0.2,
+9,
+"153"
+],
+[
+"André Resende",
+"ACP Golfe",
+8.3,
+9,
+"153"
+],
+[
+"Tiago Figueiredo",
+"ACP Golfe",
+5.3,
+11,
+"154"
+],
+[
+"Albino Bruno Ramos",
+"Vidago Palace C",
+4.8,
+11,
+"154"
+],
+[
+"Scott Blackshear",
+"Palmares",
+2.5,
+11,
+"154"
+],
+[
+"Tiago Costa",
+"Aroeira",
+0.8,
+11,
+"154"
+],
+[
+"José Carlos Melão Silveira",
+"Royal Óbidos",
+4.0,
+15,
+"155"
+],
+[
+"Gonçalo Xavier",
+"Lisbon SC",
+5.0,
+16,
+"156"
+],
+[
+"Gonçalo Mota Carmo",
+"Vale de Janelas",
+5.6,
+16,
+"156"
+],
+[
+"Pedro Castro",
+"Atlantico",
+3.3,
+16,
+"156"
+],
+[
+"Sérgio Pereira",
+"Aroeira",
+3.0,
+19,
+"157"
+],
+[
+"Marcelo Guedes",
+"Aroeira",
+1.7,
+19,
+"157"
+],
+[
+"Mário Martins",
+"Seniores",
+5.6,
+19,
+"157"
+],
+[
+"Abílio Gonçalves",
+"Barmen",
+4.5,
+19,
+"157"
+],
+[
+"Serafim Sousa Carvalho",
+"Pinheiros",
+3.7,
+19,
+"157"
+],
+[
+"Steven Hewitt",
+"Estela",
+4.8,
+24,
+"159"
+],
+[
+"José Ressurreiçao",
+"Vilamoura, C. G",
+6.6,
+25,
+"160"
+],
+[
+"Axel Bleymann",
+"Vila Sol",
+5.2,
+25,
+"160"
+],
+[
+"Henrique Jardim",
+"Aroeira",
+6.7,
+27,
+"161"
+],
+[
+"Pedro José Barbosa Barroso",
+"Vale Pisão",
+6.4,
+27,
+"161"
+],
+[
+"Tiago José Pinheiro",
+"Santander Totta",
+9.6,
+27,
+"161"
+],
+[
+"Fernando Furtado Coelho",
+"ACP Golfe",
+6.8,
+30,
+"162"
+],
+[
+"José Correia",
+"Palmares",
+6.3,
+30,
+"162"
+],
+[
+"Rui Martins",
+"Ponte de Lima",
+4.2,
+32,
+"163"
+],
+[
+"Tiago Violas Ferreira",
+"Oporto",
+5.9,
+33,
+"165"
+],
+[
+"Paulo Azevedo",
+"Amendoeira",
+10.2,
+34,
+"166"
+],
+[
+"Joaquim Manuel Pinto",
+"Ponte de Lima",
+4.5,
+34,
+"166"
+],
+[
+"Manuel Orlando Garcia",
+"Arquitectos",
+5.3,
+34,
+"166"
+],
+[
+"Duarte Baptista Barros",
+"Oporto",
+0.8,
+37,
+"167"
+],
+[
+"Bernardo Paes de Vasconcellos",
+"Aroeira",
+8.8,
+37,
+"167"
+],
+[
+"Joao Nuno Pessanha",
+"Oporto",
+9.4,
+37,
+"167"
+],
+[
+"José Manuel Folhadela Furtado",
+"Oporto",
+8.2,
+37,
+"167"
+],
+[
+"Nuno Costa Alemão",
+"ACP Golfe",
+9.1,
+41,
+"168"
+],
+[
+"Emmanuel Delaubert",
+"Vilamoura, C. G",
+11.0,
+41,
+"168"
+],
+[
+"José Luis Cabral",
+"Quinta do Peru",
+6.3,
+41,
+"168"
+],
+[
+"Luis Coelho da Silva",
+"Vale Pisão",
+7.8,
+41,
+"168"
+],
+[
+"Paulo Peixoto",
+"Citynorte",
+6.7,
+41,
+"168"
+],
+[
+"Luis Alberto Martins",
+"Belas",
+6.2,
+41,
+"168"
+],
+[
+"João Pedro Almeida",
+"Estela",
+13.6,
+47,
+"169"
+],
+[
+"Jorge Manuel Custódio",
+"ACP Golfe",
+9.3,
+48,
+"170"
+],
+[
+"Marc Angebault",
+"Vilamoura, C. G",
+7.2,
+49,
+"171"
+],
+[
+"José Cândido de Oliveira",
+"ACP Golfe",
+7.8,
+49,
+"171"
+],
+[
+"Amin Jiná",
+"Quinta do Peru",
+13.7,
+49,
+"171"
+],
+[
+"Pedro Arez",
+"Amendoeira",
+10.6,
+52,
+"172"
+],
+[
+"Ion Orbu",
+"ACP Golfe",
+7.9,
+53,
+"173"
+],
+[
+"Gonçalo Sequeira Braga, Jr",
+"Tigres Bosque",
+7.4,
+54,
+"176"
+],
+[
+"Bruno José Franco Guerreiro",
+"Casino Estoril",
+6.3,
+54,
+"176"
+],
+[
+"Junfeng Wang",
+"Vilamoura, C. G",
+13.4,
+54,
+"176"
+],
+[
+"Luis Braga",
+"JuveGolfe",
+11.7,
+57,
+"177"
+],
+[
+"Carlos Esteves Santos",
+"CGD",
+8.7,
+58,
+"178"
+],
+[
+"Pedro Caria",
+"Lisbon SC",
+13.1,
+59,
+"183"
+],
+[
+"Pedro Miguel Nunes",
+"Lisbon SC",
+14.8,
+60,
+"186"
+],
+[
+"Paulo Mendes",
+"Arquitectos",
+10.8,
+60,
+"186"
+],
+[
+"Miguel Tomé",
+"Lisbon SC",
+14.9,
+62,
+"190"
+],
+[
+"Pedro Aires",
+"Estela",
+12.8,
+63,
+"191"
+],
+[
+"Luis Santos",
+"Costa Alentejan",
+9.4,
+63,
+"191"
+],
+[
+"Vitor Mateus",
+"ACP Golfe",
+11.5,
+63,
+"191"
+],
+[
+"Tomás Sanchez",
+"Vale de Janelas",
+12.7,
+66,
+"197"
+],
+[
+"António Manuel Caro",
+"JuveGolfe",
+10.7,
+67,
+"199"
+],
+[
+"Thierry Von Kanel",
+"Vilamoura, C. G",
+15.9,
+68,
+"209"
+],
+[
+"Charles Mc Donald",
+"Estela",
+4.4,
+null,
+"NS"
+]
+],
+"fieldSen": [
+[
+"Scott Blackshear",
+"Palmares",
+2.5,
+1,
+"154"
+],
+[
+"José Carlos Melão Silveira",
+"Royal Óbidos",
+4.0,
+2,
+"155"
+],
+[
+"Gonçalo Mota Carmo",
+"Vale de Janelas",
+5.6,
+3,
+"156"
+],
+[
+"Gonçalo Xavier",
+"Lisbon SC",
+5.0,
+3,
+"156"
+],
+[
+"Mário Martins",
+"Seniores",
+5.6,
+5,
+"157"
+],
+[
+"Serafim Sousa Carvalho",
+"Pinheiros",
+3.7,
+5,
+"157"
+],
+[
+"Sérgio Pereira",
+"Aroeira",
+3.0,
+5,
+"157"
+],
+[
+"Steven Hewitt",
+"Estela",
+4.8,
+8,
+"159"
+],
+[
+"José Ressurreiçao",
+"Vilamoura, C. G",
+6.6,
+9,
+"160"
+],
+[
+"Axel Bleymann",
+"Vila Sol",
+5.2,
+9,
+"160"
+],
+[
+"Tiago José Pinheiro",
+"Santander Totta",
+9.6,
+11,
+"161"
+],
+[
+"Pedro José Barbosa Barroso",
+"Vale Pisão",
+6.4,
+11,
+"161"
+],
+[
+"Fernando Furtado Coelho",
+"ACP Golfe",
+6.8,
+13,
+"162"
+],
+[
+"José Correia",
+"Palmares",
+6.3,
+13,
+"162"
+],
+[
+"Rui Martins",
+"Ponte de Lima",
+4.2,
+15,
+"163"
+],
+[
+"Tiago Violas Ferreira",
+"Oporto",
+5.9,
+16,
+"165"
+],
+[
+"Paulo Azevedo",
+"Amendoeira",
+10.2,
+17,
+"166"
+],
+[
+"Joaquim Manuel Pinto",
+"Ponte de Lima",
+4.5,
+17,
+"166"
+],
+[
+"Manuel Orlando Garcia",
+"Arquitectos",
+5.3,
+17,
+"166"
+],
+[
+"Luis Coelho da Silva",
+"Vale Pisão",
+7.8,
+20,
+"168"
+],
+[
+"Paulo Peixoto",
+"Citynorte",
+6.7,
+20,
+"168"
+],
+[
+"Luis Alberto Martins",
+"Belas",
+6.2,
+20,
+"168"
+],
+[
+"Emmanuel Delaubert",
+"Vilamoura, C. G",
+11.0,
+20,
+"168"
+],
+[
+"Nuno Costa Alemão",
+"ACP Golfe",
+9.1,
+20,
+"168"
+],
+[
+"João Pedro Almeida",
+"Estela",
+13.6,
+25,
+"169"
+],
+[
+"Marc Angebault",
+"Vilamoura, C. G",
+7.2,
+26,
+"171"
+],
+[
+"José Cândido de Oliveira",
+"ACP Golfe",
+7.8,
+26,
+"171"
+],
+[
+"Bruno José Franco Guerreiro",
+"Casino Estoril",
+6.3,
+28,
+"176"
+],
+[
+"Gonçalo Sequeira Braga, Jr",
+"Tigres Bosque",
+7.4,
+28,
+"176"
+],
+[
+"Luis Braga",
+"JuveGolfe",
+11.7,
+30,
+"177"
+],
+[
+"Carlos Esteves Santos",
+"CGD",
+8.7,
+31,
+"178"
+],
+[
+"Paulo Mendes",
+"Arquitectos",
+10.8,
+32,
+"186"
+],
+[
+"Luis Santos",
+"Costa Alentejan",
+9.4,
+33,
+"191"
+],
+[
+"Pedro Aires",
+"Estela",
+12.8,
+33,
+"191"
+],
+[
+"Vitor Mateus",
+"ACP Golfe",
+11.5,
+33,
+"191"
+],
+[
+"António Manuel Caro",
+"JuveGolfe",
+10.7,
+36,
+"199"
+],
+[
+"Thierry Von Kanel",
+"Vilamoura, C. G",
+15.9,
+37,
+"209"
+],
+[
+"Charles Mc Donald",
+"Estela",
+4.4,
+null,
+"NS"
+]
+]
+},
+{
+"id": "mid26-3",
+"nome": "3º Circuito Mid-Amateur & Senior",
+"campo": "Vidago Palace",
+"data": "2026-05-09",
+"tipo": "midsen",
+"formato": "Stroke play 36 buracos",
+"voltas": 2,
+"conta": [
+"geral",
+"mid",
+"sen"
+],
+"field": [
+[
+"José Pedro Patacão",
+"Atlantico",
+1.2,
+1,
+"153"
+],
+[
+"Sérgio Pereira",
+"Aroeira",
+2.5,
+2,
+"153"
+],
+[
+"Tiago Costa",
+"Aroeira",
+1.5,
+3,
+"154"
+],
+[
+"Pedro Sampaio Sa Lima",
+"Atlantico",
+0.7,
+4,
+"157"
+],
+[
+"Serafim Sousa Carvalho",
+"Pinheiros",
+3.8,
+5,
+"158"
+],
+[
+"Gonçalo Xavier",
+"Lisbon SC",
+4.5,
+6,
+"159"
+],
+[
+"José Manuel Folhadela Furtado",
+"Oporto",
+7.9,
+7,
+"160"
+],
+[
+"Bruno Rosendo",
+"Aroeira",
+1.4,
+7,
+"160"
+],
+[
+"Tiago Figueiredo",
+"ACP Golfe",
+4.4,
+9,
+"162"
+],
+[
+"Rui Martins",
+"Ponte de Lima",
+4.9,
+10,
+"165"
+],
+[
+"Abílio Gonçalves",
+"Barmen",
+3.8,
+11,
+"166"
+],
+[
+"Joaquim Policarpo Gonçalves",
+"Atlantico",
+5.0,
+12,
+"167"
+],
+[
+"Joao Henrique Almeida",
+"Aroeira",
+3.3,
+12,
+"167"
+],
+[
+"Diogo Roriz",
+"Atlantico",
+0.8,
+12,
+"167"
+],
+[
+"Francisco Silva",
+"Quinta do Peru",
+1.7,
+12,
+"167"
+],
+[
+"Albino Bruno Ramos",
+"Vidago Palace C",
+5.0,
+16,
+"172"
+],
+[
+"Gonçalo Mota Carmo",
+"Vale de Janelas",
+6.1,
+17,
+"173"
+],
+[
+"Tiago Violas Ferreira",
+"Oporto",
+5.8,
+17,
+"173"
+],
+[
+"Tiago José Pinheiro",
+"Santander Totta",
+7.5,
+17,
+"173"
+],
+[
+"Alvaro Tender Araujo",
+"Ponte de Lima",
+10.1,
+20,
+"174"
+],
+[
+"Miguel F. Agrellos Sousa Pinto",
+"Oporto",
+7.3,
+21,
+"176"
+],
+[
+"Mário Luís Pinto Dias",
+"Oporto",
+6.7,
+21,
+"176"
+],
+[
+"Fernando Furtado Coelho",
+"ACP Golfe",
+6.5,
+23,
+"178"
+],
+[
+"André Resende",
+"ACP Golfe",
+8.6,
+24,
+"179"
+],
+[
+"José Cândido de Oliveira",
+"Seniores",
+9.0,
+25,
+"180"
+],
+[
+"Jorge Manuel Custódio",
+"ACP Golfe",
+9.6,
+26,
+"181"
+],
+[
+"Pedro Arez",
+"Amendoeira",
+10.5,
+27,
+"182"
+],
+[
+"Francisco Nunes",
+"Miramar",
+11.9,
+28,
+"185"
+],
+[
+"Antonio Milheiro Costa",
+"Lisbon SC",
+13.8,
+29,
+"187"
+],
+[
+"Thierry Von Kanel",
+"Vilamoura, C. G",
+14.5,
+30,
+"189"
+],
+[
+"Paulo Peixoto",
+"Citynorte",
+8.1,
+31,
+"190"
+],
+[
+"Miguel Félix",
+"Cantanhede",
+15.3,
+32,
+"193"
+],
+[
+"Julio Teixeira",
+"Vidago C G",
+12.9,
+32,
+"193"
+],
+[
+"Pedro Neves",
+"ACP Golfe",
+15.7,
+34,
+"194"
+],
+[
+"Tomás Sanchez",
+"Vale de Janelas",
+12.3,
+35,
+"195"
+],
+[
+"Raul Pazos",
+"Miramar",
+13.8,
+36,
+"198"
+],
+[
+"António Costa",
+"Aroeira",
+16.8,
+37,
+"199"
+],
+[
+"Vitor Mateus",
+"ACP Golfe",
+9.8,
+38,
+"201"
+],
+[
+"Guilherme Rodrigues",
+"Cantanhede",
+10.0,
+38,
+"201"
+],
+[
+"Domingos Salvação Barreto",
+"Montado",
+11.9,
+40,
+"203"
+],
+[
+"Pedro Aires",
+"Estela",
+11.7,
+null,
+"RET"
+],
+[
+"Afonso Leite de Castro",
+"Oporto",
+2.8,
+null,
+"RET"
+]
+],
+"fieldSen": [
+[
+"Sérgio Pereira",
+"Aroeira",
+2.5,
+1,
+"153"
+],
+[
+"Serafim Sousa Carvalho",
+"Pinheiros",
+3.8,
+2,
+"158"
+],
+[
+"Gonçalo Xavier",
+"Lisbon SC",
+4.5,
+3,
+"159"
+],
+[
+"Rui Martins",
+"Ponte de Lima",
+4.9,
+4,
+"165"
+],
+[
+"Tiago Violas Ferreira",
+"Oporto",
+5.8,
+5,
+"173"
+],
+[
+"Gonçalo Mota Carmo",
+"Vale de Janelas",
+6.1,
+5,
+"173"
+],
+[
+"Tiago José Pinheiro",
+"Santander Totta",
+7.5,
+5,
+"173"
+],
+[
+"Miguel F. Agrellos Sousa Pinto",
+"Oporto",
+7.3,
+8,
+"176"
+],
+[
+"Mário Luís Pinto Dias",
+"Oporto",
+6.7,
+8,
+"176"
+],
+[
+"Fernando Furtado Coelho",
+"ACP Golfe",
+6.5,
+10,
+"178"
+],
+[
+"José Cândido de Oliveira",
+"Seniores",
+9.0,
+11,
+"180"
+],
+[
+"Francisco Nunes",
+"Miramar",
+11.9,
+12,
+"185"
+],
+[
+"Thierry Von Kanel",
+"Vilamoura, C. G",
+14.5,
+13,
+"189"
+],
+[
+"Paulo Peixoto",
+"Citynorte",
+8.1,
+14,
+"190"
+],
+[
+"Julio Teixeira",
+"Vidago C G",
+12.9,
+15,
+"193"
+],
+[
+"Miguel Félix",
+"Cantanhede",
+15.3,
+15,
+"193"
+],
+[
+"António Costa",
+"Aroeira",
+16.8,
+17,
+"199"
+],
+[
+"Vitor Mateus",
+"ACP Golfe",
+9.8,
+18,
+"201"
+],
+[
+"Guilherme Rodrigues",
+"Cantanhede",
+10.0,
+18,
+"201"
+],
+[
+"Pedro Aires",
+"Estela",
+11.7,
+null,
+"RET"
+],
+[
+"Afonso Leite de Castro",
+"Oporto",
+2.8,
+null,
+"RET"
+]
+]
+},
+{
+"id": "mid26-5",
+"nome": "5º Circuito Mid-Amateur & Senior",
+"campo": "Palheiro",
+"data": "2026-10-03",
+"tipo": "midsen",
+"formato": "Stroke play 36 buracos",
+"voltas": 2,
+"conta": [
+"geral",
+"mid",
+"sen"
+],
+"field": [
+[
+"Brandon Hobley",
+"Santo da Serra",
+0.5,
+1,
+"144"
+],
+[
+"Gonçalo Costa",
+"Vale de Janelas",
+1.3,
+2,
+"149"
+],
+[
+"Pedro Araújo",
+"Santo da Serra",
+-1.3,
+3,
+"150"
+],
+[
+"José Pedro Patacão",
+"Atlantico",
+0.7,
+4,
+"151"
+],
+[
+"Mark King",
+"Palheiro",
+3.0,
+5,
+"154"
+],
+[
+"José Manuel Folhadela Furtado",
+"Oporto",
+5.7,
+6,
+"157"
+],
+[
+"Pedro Castro",
+"Atlantico",
+3.7,
+7,
+"158"
+],
+[
+"David Vieira Perrolas",
+"Lisbon SC",
+4.9,
+8,
+"159"
+],
+[
+"Sérgio Pereira",
+"Aroeira",
+2.5,
+9,
+"161"
+],
+[
+"Joen Falsner",
+"Palheiro",
+2.4,
+10,
+"162"
+],
+[
+"Gonçalo Mota Carmo",
+"Vale de Janelas",
+6.0,
+11,
+"163"
+],
+[
+"Mark Dinis",
+"Santo da Serra",
+15.4,
+12,
+"165"
+],
+[
+"Hélio Pereira",
+"Montado",
+5.9,
+12,
+"165"
+],
+[
+"José Nuno Braga",
+"Vale Pisão",
+9.7,
+14,
+"166"
+],
+[
+"José Duarte Rodrigues",
+"Palheiro",
+8.3,
+15,
+"168"
+],
+[
+"Jonathan Fletcher",
+"Palheiro",
+10.7,
+16,
+"170"
+],
+[
+"Luis Braga",
+"JuveGolfe",
+11.5,
+17,
+"172"
+],
+[
+"Kim Breivik",
+"Vale de Janelas",
+9.4,
+18,
+"177"
+],
+[
+"Diogo Almeida",
+"Miramar",
+7.7,
+19,
+"178"
+],
+[
+"Anton Rensburg",
+"Palheiro",
+12.8,
+19,
+"178"
+],
+[
+"João São Marcos",
+"ACP Golfe",
+13.1,
+21,
+"180"
+],
+[
+"Tomás Sanchez",
+"Vale de Janelas",
+14.7,
+22,
+"184"
+],
+[
+"Rui Alberto Sousa",
+"Palheiro",
+15.3,
+22,
+"184"
+],
+[
+"Luis Oliveira da Quinta",
+"Oporto",
+10.2,
+24,
+"187"
+],
+[
+"Miguel Tomé",
+"Lisbon SC",
+15.8,
+25,
+"190"
+],
+[
+"Vitor Manuel Brito",
+"Centro",
+10.2,
+25,
+"190"
+],
+[
+"Afonso Esteves",
+"ACP Golfe",
+11.2,
+25,
+"190"
+],
+[
+"Paulo A. Azevedo",
+"Amendoeira",
+9.0,
+25,
+"190"
+],
+[
+"Jose Leite Pereira",
+"Lisbon SC",
+17.3,
+25,
+"190"
+],
+[
+"Roberto Passos",
+"Palheiro",
+14.2,
+30,
+"191"
+],
+[
+"Thierry Von Kanel",
+"Vilamoura, C. G",
+15.4,
+31,
+"192"
+],
+[
+"Pedro Moreira",
+"RIO",
+12.2,
+32,
+"196"
+],
+[
+"Vitor Esteves",
+"ACP Golfe",
+14.1,
+33,
+"212"
+],
+[
+"Pedro Sampaio Sa Lima",
+"Atlantico",
+0.6,
+null,
+"NS"
+],
+[
+"Pedro Nunes Pedro",
+"Lisbon SC",
+9.7,
+null,
+"NS"
+]
+],
+"fieldSen": [
+[
+"Mark King",
+"Palheiro",
+3.0,
+1,
+"154"
+],
+[
+"Sérgio Pereira",
+"Aroeira",
+2.5,
+2,
+"161"
+],
+[
+"Gonçalo Mota Carmo",
+"Vale de Janelas",
+6.0,
+3,
+"163"
+],
+[
+"Mark Dinis",
+"Santo da Serra",
+15.4,
+4,
+"165"
+],
+[
+"José Nuno Braga",
+"Vale Pisão",
+9.7,
+5,
+"166"
+],
+[
+"Jonathan Fletcher",
+"Palheiro",
+10.7,
+6,
+"170"
+],
+[
+"Luis Braga",
+"JuveGolfe",
+11.5,
+7,
+"172"
+],
+[
+"Kim Breivik",
+"Vale de Janelas",
+9.4,
+8,
+"177"
+],
+[
+"Anton Rensburg",
+"Palheiro",
+12.8,
+9,
+"178"
+],
+[
+"Rui Alberto Sousa",
+"Palheiro",
+15.3,
+10,
+"184"
+],
+[
+"Luis Oliveira da Quinta",
+"Oporto",
+10.2,
+11,
+"187"
+],
+[
+"Vitor Manuel Brito",
+"Centro",
+10.2,
+12,
+"190"
+],
+[
+"Paulo A. Azevedo",
+"Amendoeira",
+9.0,
+12,
+"190"
+],
+[
+"Jose Leite Pereira",
+"Lisbon SC",
+17.3,
+12,
+"190"
+],
+[
+"Thierry Von Kanel",
+"Vilamoura, C. G",
+15.4,
+15,
+"192"
+],
+[
+"Vitor Esteves",
+"ACP Golfe",
+14.1,
+16,
+"212"
+],
+[
+"Pedro Nunes Pedro",
+"Lisbon SC",
+9.7,
+null,
+"NS"
+]
+]
 }
 ],
 "atualizado": "2026-12-06",
-"versao": 5,
+"versao": 6,
 "provas": {
 "geral": {
 "nome": "Interclubes Nacional",
