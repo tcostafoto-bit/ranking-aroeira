@@ -1,7 +1,7 @@
 'use client';
 import { useState, useMemo } from 'react';
 import { useRouter } from 'next/navigation';
-import { calcular, jogadoresDoClube, CATS, TIPOS, ESC, CONTA_TIPO, hfmt, key, parseListaJogadores, escPorIdade, convocatoria, PROVAS } from '@/lib/ranking';
+import { calcular, jogadoresDoClube, CATS, TIPOS, ESC, CONTA_TIPO, hfmt, key, parseListaJogadores, escPorIdade, convocatoria, PROVAS, fechoDe } from '@/lib/ranking';
 import { parseClassificacao, parseInscritos, juntarHcp } from '@/lib/parse';
 import Board, { Equipa } from '../ui/Board';
 import Torneios from '../ui/Torneios';
@@ -89,6 +89,7 @@ function Convocatorias({ data, r, conv, upd }) {
               <div className="form">
                 <div><label htmlFor={'pn' + c}>Nome da prova</label><input id={'pn' + c} type="text" value={P.nome ?? PROVAS[c]} onChange={(e) => pv(c, (x) => (x.nome = e.target.value))} /></div>
                 <div><label htmlFor={'pd' + c}>Data</label><input id={'pd' + c} type="date" value={P.data || ''} onChange={(e) => pv(c, (x) => (x.data = e.target.value))} /></div>
+                <div><label htmlFor={'pf' + c}>Fecho da classificação <span className="hint">· vazio = 3 fins de semana antes ({fechoDe({ data: P.data }) ? fechoDe({ data: P.data }).split('-').reverse().join('/') : 'sem data'})</span></label><input id={'pf' + c} type="date" value={P.fecho || ''} onChange={(e) => pv(c, (x) => (x.fecho = e.target.value))} /></div>
               </div>
               <div className="scroll" style={{ marginTop: 12 }}><table>
                 <thead><tr><th>Pos</th><th className="l">Jogador</th><th>Pontos</th><th className="l">Pode jogar?</th></tr></thead>

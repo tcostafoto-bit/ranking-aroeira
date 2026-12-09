@@ -13928,7 +13928,7 @@ null,
 }
 ],
 "atualizado": "2026-12-06",
-"versao": 7,
+"versao": 8,
 "provas": {
 "geral": {
 "nome": "Interclubes Nacional",
@@ -13938,13 +13938,13 @@ null,
 },
 "mid": {
 "nome": "Interclubes Mid-Amador",
-"data": "",
+"data": "2027-06-05",
 "indisp": [],
 "wild": []
 },
 "sen": {
 "nome": "Interclubes Sénior",
-"data": "",
+"data": "2027-04-24",
 "indisp": [],
 "wild": []
 }

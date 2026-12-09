@@ -57,6 +57,12 @@ export default function Board({ r, compare, conv }) {
           ))}
         </div>
       </div>
+      {R.fecho && (
+        <p className="note" style={{ padding: '6px 0 0' }}>
+          Classificação fechada a {R.fecho.split('-').reverse().join('/')} (3 fins de semana antes da prova): só contam torneios até essa data.
+          {R.depois?.length ? ` ${R.depois.length} torneio(s) posteriores ficam para a próxima prova.` : ''}
+        </p>
+      )}
       <Equipa cv={conv?.[cat]} equipa={R.equipa} />
       <div className="scroll">
         <table>
