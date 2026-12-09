@@ -2197,10 +2197,7432 @@ null,
 "NS"
 ]
 ]
+},
+{
+"id": "sen26-01",
+"nome": "1ª prova Circuito Sénior Aroeira (CCA)",
+"campo": "PGA Aroeira No.1",
+"data": "2026-01-28",
+"tipo": "omsen",
+"formato": "Stableford gross 18 buracos",
+"voltas": 1,
+"conta": [
+"sen"
+],
+"field": [
+[
+"Sérgio Pereira",
+"Aroeira",
+2.0,
+1,
+"29"
+],
+[
+"Carlos Esteves Santos",
+"CGD",
+8.0,
+2,
+"27"
+],
+[
+"Joao Neto Santos",
+"Tróia",
+5.0,
+3,
+"26"
+],
+[
+"Gregório Cabo",
+"Aroeira",
+13.0,
+4,
+"24"
+],
+[
+"Manuel Nobre",
+"Aroeira",
+9.0,
+5,
+"22"
+],
+[
+"António Sá",
+"Tróia",
+9.0,
+6,
+"22"
+],
+[
+"Patrick Allen",
+"Aroeira",
+17.0,
+7,
+"20"
+],
+[
+"Nuno Soares Monge",
+"CGD",
+14.0,
+8,
+"19"
+],
+[
+"Vitor Manuel C. Saramago",
+"ACP Golfe",
+12.0,
+9,
+"19"
+],
+[
+"Duarte Gouveia",
+"Aroeira",
+13.0,
+10,
+"18"
+],
+[
+"Nicholas Rudall",
+"Aroeira",
+15.0,
+11,
+"18"
+],
+[
+"Fernando Costa Marques",
+"Tróia",
+16.0,
+12,
+"18"
+],
+[
+"Anibal Graça",
+"Aroeira",
+15.0,
+13,
+"18"
+],
+[
+"Mário Oliveira",
+"Sporting Golfe",
+10.0,
+14,
+"18"
+],
+[
+"Tomé Matos Lopes",
+"Aroeira",
+19.0,
+15,
+"18"
+],
+[
+"César Gomes",
+"Aroeira",
+20.0,
+16,
+"17"
+],
+[
+"Luiz de Oliveira",
+"Engenheiros",
+12.0,
+17,
+"16"
+],
+[
+"Ilídio Rodrigues Antunes",
+"CGD",
+24.0,
+18,
+"15"
+],
+[
+"António Costa",
+"Aroeira",
+17.0,
+19,
+"15"
+],
+[
+"Nelson Gil Marques",
+"Aroeira",
+18.0,
+20,
+"14"
+],
+[
+"Joaquim Zeferino",
+"Engenheiros",
+20.0,
+21,
+"14"
+],
+[
+"José Luis Monteiro",
+"CGD",
+25.0,
+22,
+"13"
+],
+[
+"João Filipe Silva",
+"Aroeira",
+7.0,
+23,
+"13"
+],
+[
+"Paulo de Lima Correia",
+"Aroeira",
+18.0,
+24,
+"13"
+],
+[
+"João Dray",
+"ACP Golfe",
+24.0,
+25,
+"13"
+],
+[
+"Duarte Drumond Abreu",
+"CGD",
+19.0,
+26,
+"12"
+],
+[
+"Fernando Velasco",
+"Aroeira",
+19.0,
+27,
+"12"
+],
+[
+"Jose Pita Negrão",
+"Aroeira",
+22.0,
+28,
+"11"
+],
+[
+"José Carmona Costa",
+"Economistas",
+19.0,
+29,
+"11"
+],
+[
+"João Conduto Semedo",
+"Aroeira",
+19.0,
+30,
+"11"
+],
+[
+"José Braamcamp Sobral",
+"Estoril",
+20.0,
+31,
+"11"
+],
+[
+"Francisco Sn Oliveira",
+"Aroeira",
+20.0,
+32,
+"10"
+],
+[
+"Jorge Gonçalves Silva",
+"Aroeira",
+21.0,
+33,
+"9"
+],
+[
+"Maria Gomes",
+"Aroeira",
+32.0,
+34,
+"9"
+],
+[
+"Fernando Silva Almeida",
+"Engenheiros",
+21.0,
+35,
+"9"
+],
+[
+"Manuel Ortigao",
+"Tróia",
+23.0,
+36,
+"9"
+],
+[
+"Angelo Gromicho",
+"Aroeira",
+22.0,
+37,
+"8"
+],
+[
+"José Carlos Pessoa",
+"Aroeira",
+23.0,
+38,
+"8"
+],
+[
+"Elsa Almeida Farto",
+"CGD",
+28.0,
+39,
+"8"
+],
+[
+"Arminda Gil Detering",
+"Engenheiros",
+26.0,
+40,
+"8"
+],
+[
+"Luis Martins dos Santos",
+"Aroeira",
+29.0,
+41,
+"7"
+],
+[
+"Jean Claude Dekoster",
+"Aroeira",
+32.0,
+42,
+"6"
+],
+[
+"Fernando Gomes",
+"Aroeira",
+28.0,
+43,
+"6"
+],
+[
+"Guilherme Pacheco",
+"CNOCA",
+26.0,
+44,
+"5"
+],
+[
+"Felisbela Monteiro",
+"CGD",
+38.0,
+45,
+"3"
+],
+[
+"Orlando Pereira",
+"Aroeira",
+25.0,
+46,
+"1"
+],
+[
+"Antonio Duarte Silva",
+"Internacional",
+37.0,
+null,
+"ND"
+],
+[
+"Fernando Serpa",
+"Beloura - ACGB",
+7.0,
+null,
+"ND"
+],
+[
+"Jorge Guimarães",
+"ACP Golfe",
+26.0,
+null,
+"ND"
+],
+[
+"Wujie Chen",
+"Aroeira",
+17.0,
+null,
+"ND"
+],
+[
+"Vitor Mateus",
+"ACP Golfe",
+10.0,
+null,
+"ND"
+],
+[
+"Claude Rochepeau",
+"Aroeira",
+36.0,
+null,
+"NS"
+],
+[
+"Francisco Carreiro da Costa",
+"Aroeira",
+32.0,
+null,
+"NS"
+],
+[
+"Yan Tien Kie",
+"Aroeira",
+28.0,
+null,
+"NS"
+],
+[
+"José Cândido de Oliveira",
+"ACP Golfe",
+8.0,
+null,
+"NS"
+],
+[
+"Jose Carlos Mascarenhas",
+"Aroeira",
+23.0,
+null,
+"NS"
+],
+[
+"António Barreira",
+"Aroeira",
+10.0,
+null,
+"NS"
+],
+[
+"Luís Lourenço",
+"Aroeira",
+20.0,
+null,
+"NS"
+],
+[
+"She Jianjun",
+"Aroeira",
+13.0,
+null,
+"NS"
+],
+[
+"Isabel Guedes",
+"Engenheiros",
+20.0,
+null,
+"NS"
+],
+[
+"Carlos Alberto Guerreiro",
+"Aroeira",
+13.0,
+null,
+"NS"
+]
+]
+},
+{
+"id": "sen26-02",
+"nome": "2ª prova Circuito Sénior Aroeira (CCA)",
+"campo": "PGA Aroeira No.2",
+"data": "2026-02-19",
+"tipo": "omsen",
+"formato": "Stableford gross 18 buracos",
+"voltas": 1,
+"conta": [
+"sen"
+],
+"field": [
+[
+"Sérgio Pereira",
+"Aroeira",
+2.0,
+1,
+"29"
+],
+[
+"Manuel Nobre",
+"Aroeira",
+10.0,
+2,
+"28"
+],
+[
+"José Cândido de Oliveira",
+"ACP Golfe",
+8.0,
+3,
+"24"
+],
+[
+"António Sá",
+"Tróia",
+10.0,
+4,
+"23"
+],
+[
+"Carlos Ribeiro",
+"Millennium BCP",
+15.0,
+5,
+"19"
+],
+[
+"Teresa Dekoster",
+"Aroeira",
+13.0,
+6,
+"18"
+],
+[
+"Vitor Manuel C. Saramago",
+"Aroeira",
+13.0,
+7,
+"17"
+],
+[
+"João Filipe Silva",
+"Aroeira",
+8.0,
+8,
+"17"
+],
+[
+"César Gomes",
+"Aroeira",
+21.0,
+9,
+"14"
+],
+[
+"José Barros da Fonseca",
+"Engenheiros",
+20.0,
+10,
+"14"
+],
+[
+"João Delgado Carreira",
+"CGD",
+10.0,
+11,
+"13"
+],
+[
+"Gregório Cabo",
+"Aroeira",
+13.0,
+12,
+"13"
+],
+[
+"José Pedro Barros",
+"Xira Golfe",
+20.0,
+13,
+"13"
+],
+[
+"Jorge Dores",
+"Aroeira",
+12.0,
+14,
+"13"
+],
+[
+"António Costa",
+"Aroeira",
+17.0,
+15,
+"12"
+],
+[
+"Ricardo Gomes",
+"Millennium BCP",
+20.0,
+16,
+"12"
+],
+[
+"Jin Hwa Soh",
+"Aroeira",
+12.0,
+17,
+"12"
+],
+[
+"Byung Goo Kang",
+"Aroeira",
+13.0,
+18,
+"12"
+],
+[
+"Duarte Drumond Abreu",
+"CGD",
+19.0,
+19,
+"11"
+],
+[
+"Arminda Gil Detering",
+"Engenheiros",
+23.0,
+20,
+"10"
+],
+[
+"Isabel Guedes",
+"Engenheiros",
+16.0,
+21,
+"10"
+],
+[
+"Nelson Gil Marques",
+"Aroeira",
+19.0,
+22,
+"9"
+],
+[
+"Maria Gomes",
+"Aroeira",
+28.0,
+23,
+"8"
+],
+[
+"Luís Lourenço",
+"Aroeira",
+21.0,
+24,
+"8"
+],
+[
+"José Luis Monteiro",
+"CGD",
+25.0,
+25,
+"8"
+],
+[
+"Fernando Silva Almeida",
+"Engenheiros",
+21.0,
+26,
+"7"
+],
+[
+"Gerard Frezza",
+"Aroeira",
+22.0,
+27,
+"6"
+],
+[
+"Fernando Gomes",
+"Aroeira",
+28.0,
+28,
+"5"
+],
+[
+"Orlando Pereira",
+"Aroeira",
+28.0,
+29,
+"4"
+],
+[
+"Francisco Carreiro da Costa",
+"Aroeira",
+32.0,
+30,
+"4"
+],
+[
+"Isabelle Richebois",
+"Aroeira",
+27.0,
+31,
+"4"
+],
+[
+"Manuel Pereira",
+"Aroeira",
+35.0,
+32,
+"3"
+],
+[
+"André Richebois",
+"Aroeira",
+31.0,
+33,
+"3"
+],
+[
+"Guilherme Pacheco",
+"CNOCA",
+28.0,
+34,
+"2"
+],
+[
+"José Simões Moreira",
+"CGD",
+14.0,
+null,
+"ND"
+],
+[
+"João Conduto Semedo",
+"Aroeira",
+20.0,
+null,
+"ND"
+],
+[
+"Fernando Velasco",
+"Aroeira",
+19.0,
+null,
+"ND"
+],
+[
+"Jean Claude Dekoster",
+"Aroeira",
+33.0,
+null,
+"ND"
+],
+[
+"José Luis Monho",
+"Aroeira",
+17.0,
+null,
+"ND"
+],
+[
+"Luis Martins dos Santos",
+"Aroeira",
+31.0,
+null,
+"ND"
+],
+[
+"Patrick Allen",
+"Aroeira",
+17.0,
+null,
+"ND"
+],
+[
+"Carlos Esteves Santos",
+"CGD",
+8.0,
+null,
+"ND"
+],
+[
+"Nicholas Rudall",
+"Aroeira",
+16.0,
+null,
+"ND"
+],
+[
+"Anibal Graça",
+"Aroeira",
+15.0,
+null,
+"ND"
+],
+[
+"António Barreira",
+"Aroeira",
+11.0,
+null,
+"ND"
+],
+[
+"Rui Alberto Almeida Farto",
+"Ilha Terceira",
+35.0,
+null,
+"NS"
+]
+]
+},
+{
+"id": "sen26-03",
+"nome": "3ª prova Circuito Sénior Aroeira (CCA)",
+"campo": "PGA Aroeira No.2",
+"data": "2026-03-11",
+"tipo": "omsen",
+"formato": "Stableford gross 18 buracos",
+"voltas": 1,
+"conta": [
+"sen"
+],
+"field": [
+[
+"Sérgio Pereira",
+"Aroeira",
+2.0,
+1,
+"37"
+],
+[
+"Ana Paula Saúde",
+"Tróia",
+8.0,
+2,
+"25"
+],
+[
+"Vitor Manuel C. Saramago",
+"Aroeira",
+13.0,
+3,
+"23"
+],
+[
+"João Filipe Silva",
+"Aroeira",
+7.0,
+4,
+"21"
+],
+[
+"Duarte Gouveia",
+"Aroeira",
+14.0,
+5,
+"21"
+],
+[
+"Gregório Cabo",
+"Aroeira",
+13.0,
+6,
+"20"
+],
+[
+"António Cencio",
+"Aroeira",
+14.0,
+7,
+"20"
+],
+[
+"José Cândido de Oliveira",
+"Seniores",
+9.0,
+8,
+"20"
+],
+[
+"Teresa Dekoster",
+"Aroeira",
+13.0,
+9,
+"17"
+],
+[
+"Ana Basilio dos Santos",
+"ACP Golfe",
+6.0,
+10,
+"17"
+],
+[
+"Ursula Zenker",
+"Aroeira",
+10.0,
+11,
+"16"
+],
+[
+"Arminda Gil Detering",
+"Engenheiros",
+23.0,
+12,
+"15"
+],
+[
+"José Barros da Fonseca",
+"Engenheiros",
+21.0,
+13,
+"15"
+],
+[
+"Nelson Gil Marques",
+"Aroeira",
+20.0,
+14,
+"15"
+],
+[
+"Manuel Nobre",
+"Aroeira",
+10.0,
+15,
+"15"
+],
+[
+"João Conduto Semedo",
+"Aroeira",
+20.0,
+16,
+"14"
+],
+[
+"Jorge Dores",
+"Aroeira",
+12.0,
+17,
+"14"
+],
+[
+"Patrick Allen",
+"Aroeira",
+17.0,
+18,
+"14"
+],
+[
+"José António Alves Rodrigues",
+"Aroeira",
+20.0,
+19,
+"14"
+],
+[
+"Isabel Guedes",
+"Engenheiros",
+16.0,
+20,
+"13"
+],
+[
+"Carlos Alberto Guerreiro",
+"Aroeira",
+13.0,
+21,
+"13"
+],
+[
+"Fernando Costa Marques",
+"Tróia",
+17.0,
+22,
+"12"
+],
+[
+"Manuel Nogueira",
+"Aroeira",
+22.0,
+23,
+"12"
+],
+[
+"José Freire",
+"Xira Golfe",
+22.0,
+24,
+"11"
+],
+[
+"Byung Goo Kang",
+"Aroeira",
+14.0,
+25,
+"11"
+],
+[
+"Jin Hwa Soh",
+"Aroeira",
+12.0,
+26,
+"11"
+],
+[
+"José Pedro Barros",
+"Xira Golfe",
+20.0,
+27,
+"11"
+],
+[
+"César Gomes",
+"Aroeira",
+21.0,
+28,
+"11"
+],
+[
+"José Luis Monho",
+"Aroeira",
+17.0,
+29,
+"11"
+],
+[
+"Elsa Almeida Farto",
+"CGD",
+24.0,
+30,
+"10"
+],
+[
+"Ganda Cencio",
+"Aroeira",
+27.0,
+31,
+"10"
+],
+[
+"Joao Carlos Santos Henriques",
+"Aroeira",
+26.0,
+32,
+"9"
+],
+[
+"Isabelle Richebois",
+"Aroeira",
+28.0,
+33,
+"9"
+],
+[
+"Francisco Sn Oliveira",
+"Aroeira",
+21.0,
+34,
+"8"
+],
+[
+"Jose Carlos Mascarenhas",
+"Aroeira",
+24.0,
+35,
+"8"
+],
+[
+"Gerard Frezza",
+"Aroeira",
+22.0,
+36,
+"8"
+],
+[
+"André Richebois",
+"Aroeira",
+31.0,
+37,
+"8"
+],
+[
+"José Portas de Figueiredo",
+"Arquitectos",
+24.0,
+38,
+"7"
+],
+[
+"Fernando Silva Almeida",
+"Engenheiros",
+22.0,
+39,
+"7"
+],
+[
+"John Redmond",
+"Aroeira",
+21.0,
+40,
+"7"
+],
+[
+"Francisco Carreiro da Costa",
+"Aroeira",
+32.0,
+41,
+"6"
+],
+[
+"Maria Gomes",
+"Aroeira",
+28.0,
+42,
+"6"
+],
+[
+"Manuel Pereira",
+"Aroeira",
+35.0,
+43,
+"5"
+],
+[
+"José Luis Monteiro",
+"CGD",
+26.0,
+44,
+"5"
+],
+[
+"Felisbela Monteiro",
+"CGD",
+34.0,
+45,
+"4"
+],
+[
+"Fernando Gomes",
+"Aroeira",
+28.0,
+46,
+"4"
+],
+[
+"Rui Santos Paiva",
+"CNOCA",
+25.0,
+47,
+"2"
+],
+[
+"Luis Martins dos Santos",
+"Aroeira",
+31.0,
+null,
+"ND"
+],
+[
+"Guilherme Pacheco",
+"CNOCA",
+29.0,
+null,
+"ND"
+],
+[
+"Fernando Velasco",
+"Aroeira",
+19.0,
+null,
+"ND"
+],
+[
+"Felismina Barradas",
+"Aroeira",
+25.0,
+null,
+"ND"
+],
+[
+"Carlos Manuel D. Pelado",
+"Aroeira",
+17.0,
+null,
+"ND"
+],
+[
+"Ilídio Rodrigues Antunes",
+"CGD",
+24.0,
+null,
+"ND"
+],
+[
+"Anibal Graça",
+"Aroeira",
+15.0,
+null,
+"ND"
+],
+[
+"Vitor Mateus",
+"ACP Golfe",
+10.0,
+null,
+"ND"
+]
+]
+},
+{
+"id": "sen26-04",
+"nome": "4ª prova Circuito Sénior Aroeira (CCA)",
+"campo": "PGA Aroeira No.1",
+"data": "2026-04-17",
+"tipo": "omsen",
+"formato": "Stableford gross 18 buracos",
+"voltas": 1,
+"conta": [
+"sen"
+],
+"field": [
+[
+"Sérgio Pereira",
+"Aroeira",
+1.0,
+1,
+"34"
+],
+[
+"Carlos Esteves Santos",
+"CGD",
+8.0,
+2,
+"27"
+],
+[
+"Manuel Nobre",
+"Aroeira",
+11.0,
+3,
+"24"
+],
+[
+"Rui Manuel Soreto",
+"Sporting Golfe",
+17.0,
+4,
+"24"
+],
+[
+"Ana Basilio dos Santos",
+"ACP Golfe",
+9.0,
+5,
+"23"
+],
+[
+"João Filipe Silva",
+"Aroeira",
+9.0,
+6,
+"22"
+],
+[
+"Ana Paula Saúde",
+"Tróia",
+11.0,
+7,
+"22"
+],
+[
+"Nicholas Rudall",
+"Aroeira",
+15.0,
+8,
+"22"
+],
+[
+"António Sá",
+"Tróia",
+9.0,
+9,
+"21"
+],
+[
+"César Gomes",
+"Aroeira",
+20.0,
+10,
+"20"
+],
+[
+"José Cândido de Oliveira",
+"Seniores",
+8.0,
+11,
+"20"
+],
+[
+"Joaquim Guimarães",
+"ACP Golfe",
+15.0,
+12,
+"20"
+],
+[
+"Vitor Manuel C. Saramago",
+"Aroeira",
+13.0,
+13,
+"20"
+],
+[
+"Américo Martins",
+"ACP Golfe",
+16.0,
+14,
+"20"
+],
+[
+"José Luis Monho",
+"Aroeira",
+17.0,
+15,
+"19"
+],
+[
+"Isabel Guedes",
+"Engenheiros",
+20.0,
+16,
+"19"
+],
+[
+"Joaquim Zeferino",
+"Engenheiros",
+22.0,
+17,
+"19"
+],
+[
+"Duarte Gouveia",
+"Aroeira",
+14.0,
+18,
+"19"
+],
+[
+"Jorge Dores",
+"Aroeira",
+13.0,
+19,
+"19"
+],
+[
+"Anibal Graça",
+"Aroeira",
+15.0,
+20,
+"19"
+],
+[
+"João Conduto Semedo",
+"Aroeira",
+20.0,
+21,
+"19"
+],
+[
+"Jin Hwa Soh",
+"Aroeira",
+12.0,
+22,
+"18"
+],
+[
+"João Delgado Carreira",
+"CGD",
+9.0,
+23,
+"18"
+],
+[
+"Acácio Franco",
+"Aroeira",
+22.0,
+24,
+"17"
+],
+[
+"Manuel Nogueira",
+"Aroeira",
+22.0,
+25,
+"17"
+],
+[
+"Duarte Drumond Abreu",
+"CGD",
+18.0,
+26,
+"17"
+],
+[
+"Francisco Sn Oliveira",
+"Aroeira",
+20.0,
+27,
+"16"
+],
+[
+"António Nelson Matias",
+"Aroeira",
+10.0,
+28,
+"15"
+],
+[
+"Eduardo Gouveia",
+"Palheiro",
+17.0,
+29,
+"15"
+],
+[
+"Gregório Cabo",
+"Aroeira",
+13.0,
+30,
+"15"
+],
+[
+"José Luis Monteiro",
+"CGD",
+27.0,
+31,
+"15"
+],
+[
+"Byung Goo Kang",
+"Aroeira",
+13.0,
+32,
+"15"
+],
+[
+"António Costa",
+"Aroeira",
+17.0,
+33,
+"15"
+],
+[
+"José António Alves Rodrigues",
+"Aroeira",
+19.0,
+34,
+"14"
+],
+[
+"José Pedro Barros",
+"Xira Golfe",
+19.0,
+35,
+"12"
+],
+[
+"Francisco Carreiro da Costa",
+"Aroeira",
+32.0,
+36,
+"12"
+],
+[
+"Manuel Ortigao",
+"Tróia",
+24.0,
+37,
+"12"
+],
+[
+"Arminda Gil Detering",
+"Engenheiros",
+27.0,
+38,
+"11"
+],
+[
+"Luís Lourenço",
+"Aroeira",
+20.0,
+39,
+"11"
+],
+[
+"Gerard Frezza",
+"Aroeira",
+22.0,
+40,
+"10"
+],
+[
+"Teresa Dekoster",
+"Aroeira",
+17.0,
+41,
+"10"
+],
+[
+"Nelson Gil Marques",
+"Aroeira",
+19.0,
+42,
+"10"
+],
+[
+"José Barros da Fonseca",
+"Engenheiros",
+20.0,
+43,
+"10"
+],
+[
+"Daniel Justino Santos",
+"CGD",
+22.0,
+44,
+"10"
+],
+[
+"Manuel Barata Lima",
+"CGD",
+21.0,
+45,
+"10"
+],
+[
+"José Freire",
+"Xira Golfe",
+21.0,
+46,
+"10"
+],
+[
+"Yan Tien Kie",
+"Aroeira",
+28.0,
+47,
+"9"
+],
+[
+"Carlos Cortês",
+"Aroeira",
+15.0,
+48,
+"7"
+],
+[
+"Man Ye",
+"Aroeira",
+34.0,
+49,
+"6"
+],
+[
+"Luis Martins dos Santos",
+"Aroeira",
+30.0,
+50,
+"6"
+],
+[
+"Rui Santos Paiva",
+"CNOCA",
+25.0,
+51,
+"6"
+],
+[
+"Zulmira Maria Silva Alves",
+"Sporting Golfe",
+33.0,
+52,
+"5"
+],
+[
+"Joao Gouveia",
+"Aroeira",
+34.0,
+53,
+"5"
+],
+[
+"Guilherme Pacheco",
+"CNOCA",
+28.0,
+54,
+"5"
+],
+[
+"Maria Gomes",
+"Aroeira",
+32.0,
+55,
+"4"
+],
+[
+"Leo Rasolofoarimivo",
+"Aroeira",
+25.0,
+56,
+"4"
+],
+[
+"Jose Carlos Mascarenhas",
+"Aroeira",
+24.0,
+57,
+"4"
+],
+[
+"Manuel Pereira",
+"Aroeira",
+33.0,
+57,
+"4"
+],
+[
+"Jean Claude Dekoster",
+"Aroeira",
+31.0,
+59,
+"3"
+],
+[
+"Isabel Maria G. Almada Correia",
+"Aroeira",
+26.0,
+null,
+"ND"
+],
+[
+"Felisbela Monteiro",
+"CGD",
+38.0,
+null,
+"ND"
+],
+[
+"Fernando Velasco",
+"Aroeira",
+18.0,
+null,
+"ND"
+],
+[
+"Vitor Mateus",
+"ACP Golfe",
+9.0,
+null,
+"ND"
+],
+[
+"Orlando Pereira",
+"Aroeira",
+27.0,
+null,
+"NS"
+],
+[
+"Tianbiao Lin",
+"Aroeira",
+25.0,
+null,
+"NS"
+],
+[
+"She Jianjun",
+"Aroeira",
+13.0,
+null,
+"NS"
+],
+[
+"Hanping Lin",
+"Aroeira",
+22.0,
+null,
+"NS"
+],
+[
+"José Simões Moreira",
+"CGD",
+15.0,
+null,
+"NS"
+],
+[
+"Carlos Alberto Guerreiro",
+"Aroeira",
+13.0,
+null,
+"NS"
+]
+]
+},
+{
+"id": "sen26-05",
+"nome": "5ª prova Circuito Sénior Aroeira (CCA)",
+"campo": "PGA Aroeira No.1",
+"data": "2026-05-27",
+"tipo": "omsen",
+"formato": "Stableford gross 18 buracos",
+"voltas": 1,
+"conta": [
+"sen"
+],
+"field": [
+[
+"Sérgio Pereira",
+"Aroeira",
+1.0,
+1,
+"37"
+],
+[
+"Carlos Esteves Santos",
+"CGD",
+9.0,
+2,
+"27"
+],
+[
+"Fernando Serpa",
+"Beloura - ACGB",
+7.0,
+3,
+"26"
+],
+[
+"Joao Neto Santos",
+"Tróia",
+6.0,
+4,
+"25"
+],
+[
+"Fernando Costa Marques",
+"Tróia",
+17.0,
+5,
+"24"
+],
+[
+"João Filipe Silva",
+"Aroeira",
+9.0,
+6,
+"23"
+],
+[
+"Duarte Gouveia",
+"Aroeira",
+15.0,
+7,
+"21"
+],
+[
+"Carlos Alberto Guerreiro",
+"Aroeira",
+13.0,
+8,
+"21"
+],
+[
+"José António Eusébio",
+"Tróia",
+16.0,
+9,
+"20"
+],
+[
+"Gregório Cabo",
+"Aroeira",
+13.0,
+10,
+"20"
+],
+[
+"Patrick Allen",
+"Aroeira",
+17.0,
+11,
+"19"
+],
+[
+"Manuel Nobre",
+"Aroeira",
+11.0,
+12,
+"19"
+],
+[
+"João Conduto Semedo",
+"Aroeira",
+20.0,
+13,
+"19"
+],
+[
+"Tomé Matos Lopes",
+"Aroeira",
+19.0,
+14,
+"18"
+],
+[
+"João Delgado Carreira",
+"CGD",
+11.0,
+15,
+"18"
+],
+[
+"César Gomes",
+"Aroeira",
+20.0,
+16,
+"17"
+],
+[
+"Nuno Machado",
+"Clube Benfica",
+15.0,
+17,
+"17"
+],
+[
+"Isabel Guedes",
+"Engenheiros",
+20.0,
+18,
+"17"
+],
+[
+"Francisco Sn Oliveira",
+"Aroeira",
+19.0,
+19,
+"16"
+],
+[
+"José Luis Monho",
+"Aroeira",
+17.0,
+20,
+"16"
+],
+[
+"Anibal Graça",
+"Aroeira",
+16.0,
+21,
+"16"
+],
+[
+"Paulo de Lima Correia",
+"Aroeira",
+19.0,
+22,
+"16"
+],
+[
+"Luiz de Oliveira",
+"Engenheiros",
+13.0,
+23,
+"16"
+],
+[
+"Vitor Manuel C. Saramago",
+"Aroeira",
+13.0,
+24,
+"16"
+],
+[
+"José António Alves Rodrigues",
+"Aroeira",
+19.0,
+25,
+"16"
+],
+[
+"José Pedro Barros",
+"Xira Golfe",
+19.0,
+26,
+"15"
+],
+[
+"Fernando Velasco",
+"Aroeira",
+18.0,
+27,
+"15"
+],
+[
+"António Costa",
+"Aroeira",
+16.0,
+28,
+"15"
+],
+[
+"Tianbiao Lin",
+"Aroeira",
+25.0,
+29,
+"14"
+],
+[
+"Ricardo Gomes",
+"Millennium BCP",
+20.0,
+30,
+"14"
+],
+[
+"Fernando Recart",
+"Aroeira",
+23.0,
+31,
+"13"
+],
+[
+"Angelo Gromicho",
+"Aroeira",
+22.0,
+32,
+"13"
+],
+[
+"Nelson Gil Marques",
+"Aroeira",
+18.0,
+33,
+"12"
+],
+[
+"Jose Pita Negrão",
+"Aroeira",
+23.0,
+34,
+"11"
+],
+[
+"Duarte Drumond Abreu",
+"CGD",
+19.0,
+35,
+"11"
+],
+[
+"Fernando Silva Almeida",
+"Engenheiros",
+21.0,
+36,
+"11"
+],
+[
+"José Portas de Figueiredo",
+"Arquitectos",
+24.0,
+37,
+"11"
+],
+[
+"José Freire",
+"Xira Golfe",
+21.0,
+38,
+"11"
+],
+[
+"José Carlos Pessoa",
+"Aroeira",
+23.0,
+39,
+"10"
+],
+[
+"Nicholas Rudall",
+"Aroeira",
+15.0,
+40,
+"10"
+],
+[
+"José Braamcamp Sobral",
+"Estoril",
+20.0,
+41,
+"10"
+],
+[
+"Arminda Gil Detering",
+"Engenheiros",
+27.0,
+42,
+"9"
+],
+[
+"Isabelle Richebois",
+"Aroeira",
+31.0,
+43,
+"9"
+],
+[
+"Jose Luis Ramos Dias",
+"Aroeira",
+18.0,
+44,
+"8"
+],
+[
+"Manuel Ortigao",
+"Tróia",
+24.0,
+45,
+"8"
+],
+[
+"Leo Rasolofoarimivo",
+"Aroeira",
+25.0,
+46,
+"8"
+],
+[
+"Rui Santos Paiva",
+"CNOCA",
+25.0,
+47,
+"8"
+],
+[
+"Yan Tien Kie",
+"Aroeira",
+27.0,
+48,
+"8"
+],
+[
+"José Luis Monteiro",
+"CGD",
+26.0,
+49,
+"7"
+],
+[
+"Flarimundo Vale de Gato",
+"Força Aérea",
+30.0,
+50,
+"7"
+],
+[
+"João Dray",
+"ACP Golfe",
+25.0,
+51,
+"7"
+],
+[
+"Jorge Gonçalves Silva",
+"Aroeira",
+21.0,
+52,
+"7"
+],
+[
+"António Alves Pereira",
+"Aroeira",
+28.0,
+53,
+"7"
+],
+[
+"Man Ye",
+"Aroeira",
+35.0,
+54,
+"7"
+],
+[
+"Isabel Maria G. Almada Correia",
+"Aroeira",
+26.0,
+55,
+"7"
+],
+[
+"Joao Gouveia",
+"Aroeira",
+34.0,
+56,
+"7"
+],
+[
+"Guilherme Pacheco",
+"CNOCA",
+28.0,
+57,
+"6"
+],
+[
+"Manuel Pereira",
+"Aroeira",
+33.0,
+58,
+"6"
+],
+[
+"Luis Martins dos Santos",
+"Aroeira",
+30.0,
+59,
+"6"
+],
+[
+"Francisco Carreiro da Costa",
+"Aroeira",
+31.0,
+60,
+"5"
+],
+[
+"Fernando Gomes",
+"Aroeira",
+28.0,
+61,
+"5"
+],
+[
+"Rui Alberto Almeida Farto",
+"Ilha Terceira",
+35.0,
+62,
+"4"
+],
+[
+"Maria Gomes",
+"Aroeira",
+32.0,
+63,
+"4"
+],
+[
+"José Barros da Fonseca",
+"Engenheiros",
+21.0,
+64,
+"4"
+],
+[
+"Teresa Moreira",
+"Aroeira",
+27.0,
+null,
+"ND"
+],
+[
+"Carlos Ribeiro",
+"Millennium BCP",
+14.0,
+null,
+"ND"
+],
+[
+"Manuel Barata Lima",
+"CGD",
+21.0,
+null,
+"ND"
+],
+[
+"Maria de Lurdes Moita Pereira",
+"Aroeira",
+34.0,
+null,
+"ND"
+],
+[
+"António Barreira",
+"Aroeira",
+11.0,
+null,
+"ND"
+],
+[
+"Elsa Almeida Farto",
+"CGD",
+30.0,
+null,
+"ND"
+],
+[
+"Vitor Mateus",
+"ACP Golfe",
+11.0,
+null,
+"NS"
+],
+[
+"Manuel Nogueira",
+"Aroeira",
+22.0,
+null,
+"NS"
+],
+[
+"António Sá",
+"Tróia",
+10.0,
+null,
+"NS"
+],
+[
+"Manuel Lopes Alves",
+"Quinta do Peru",
+22.0,
+null,
+"NS"
+],
+[
+"Luís Lourenço",
+"Aroeira",
+20.0,
+null,
+"NS"
+],
+[
+"José Carmona Costa",
+"Economistas",
+20.0,
+null,
+"NS"
+],
+[
+"Carlos Alberto da Cruz",
+"Aroeira",
+29.0,
+null,
+"NS"
+]
+]
+},
+{
+"id": "sen26-06",
+"nome": "6ª prova Circuito Sénior Aroeira (CCA)",
+"campo": "PGA Aroeira No.2",
+"data": "2026-06-18",
+"tipo": "omsen",
+"formato": "Stableford gross 18 buracos",
+"voltas": 1,
+"conta": [
+"sen"
+],
+"field": [
+[
+"Sérgio Pereira",
+"Aroeira",
+1.0,
+1,
+"29"
+],
+[
+"Joao Neto Santos",
+"Tróia",
+7.0,
+2,
+"25"
+],
+[
+"Patrick Allen",
+"Aroeira",
+18.0,
+3,
+"21"
+],
+[
+"Isabel Guedes",
+"Engenheiros",
+16.0,
+4,
+"20"
+],
+[
+"Carlos Esteves Santos",
+"CGD",
+9.0,
+5,
+"20"
+],
+[
+"Gregório Cabo",
+"Aroeira",
+14.0,
+6,
+"20"
+],
+[
+"Vitor Manuel C. Saramago",
+"Aroeira",
+14.0,
+7,
+"19"
+],
+[
+"Nicholas Rudall",
+"Aroeira",
+16.0,
+8,
+"19"
+],
+[
+"Carlos Alberto Guerreiro",
+"Aroeira",
+14.0,
+9,
+"18"
+],
+[
+"Manuel Nobre",
+"Aroeira",
+11.0,
+10,
+"18"
+],
+[
+"Duarte Gouveia",
+"Aroeira",
+15.0,
+11,
+"17"
+],
+[
+"José António Eusébio",
+"Tróia",
+16.0,
+12,
+"17"
+],
+[
+"Luiz de Oliveira",
+"Engenheiros",
+14.0,
+13,
+"17"
+],
+[
+"João Filipe Silva",
+"Aroeira",
+11.0,
+14,
+"17"
+],
+[
+"Gerard Frezza",
+"Aroeira",
+24.0,
+15,
+"17"
+],
+[
+"Nelson Gil Marques",
+"Aroeira",
+19.0,
+16,
+"16"
+],
+[
+"Fernando Velasco",
+"Aroeira",
+19.0,
+17,
+"15"
+],
+[
+"João Conduto Semedo",
+"Aroeira",
+20.0,
+18,
+"14"
+],
+[
+"César Gomes",
+"Aroeira",
+21.0,
+19,
+"14"
+],
+[
+"José António Alves Rodrigues",
+"Aroeira",
+20.0,
+20,
+"14"
+],
+[
+"Manuel Nogueira",
+"Aroeira",
+23.0,
+21,
+"14"
+],
+[
+"José Pedro Barros",
+"Xira Golfe",
+20.0,
+22,
+"14"
+],
+[
+"Fernando Recart",
+"Aroeira",
+23.0,
+23,
+"14"
+],
+[
+"Fernando Costa Marques",
+"Tróia",
+16.0,
+24,
+"13"
+],
+[
+"José Cândido de Oliveira",
+"Seniores",
+10.0,
+25,
+"13"
+],
+[
+"Jorge Gonçalves Silva",
+"Aroeira",
+23.0,
+26,
+"12"
+],
+[
+"José Portas de Figueiredo",
+"Arquitectos",
+25.0,
+27,
+"11"
+],
+[
+"Carlos Manuel D. Pelado",
+"Aroeira",
+17.0,
+28,
+"11"
+],
+[
+"José Barros da Fonseca",
+"Engenheiros",
+22.0,
+29,
+"11"
+],
+[
+"Man Ye",
+"Aroeira",
+28.0,
+30,
+"10"
+],
+[
+"Elsa Almeida Farto",
+"CGD",
+27.0,
+31,
+"10"
+],
+[
+"Manuel Ortigao",
+"Tróia",
+24.0,
+32,
+"9"
+],
+[
+"Fernando Silva Almeida",
+"Engenheiros",
+22.0,
+33,
+"8"
+],
+[
+"Joao Gouveia",
+"Aroeira",
+34.0,
+34,
+"7"
+],
+[
+"Fernando Gomes",
+"Aroeira",
+28.0,
+35,
+"7"
+],
+[
+"Teresa Moreira",
+"Aroeira",
+23.0,
+36,
+"6"
+],
+[
+"Angelo Gromicho",
+"Aroeira",
+22.0,
+37,
+"6"
+],
+[
+"Maria Gomes",
+"Aroeira",
+29.0,
+38,
+"6"
+],
+[
+"José Luis Monteiro",
+"CGD",
+27.0,
+39,
+"5"
+],
+[
+"António Alves Pereira",
+"Aroeira",
+29.0,
+40,
+"4"
+],
+[
+"Guilherme Pacheco",
+"CNOCA",
+29.0,
+41,
+"4"
+],
+[
+"José Tomaz Gomes",
+"Aroeira",
+29.0,
+42,
+"3"
+],
+[
+"Maria de Lurdes Moita Pereira",
+"Aroeira",
+31.0,
+43,
+"3"
+],
+[
+"Roger Charles Schnyder",
+"Aroeira",
+40.0,
+44,
+"3"
+],
+[
+"Felisbela Monteiro",
+"CGD",
+34.0,
+45,
+"3"
+],
+[
+"Manuel Pereira",
+"Aroeira",
+34.0,
+46,
+"2"
+],
+[
+"José Joaquim Romão",
+"Aroeira",
+22.0,
+null,
+"ND"
+],
+[
+"Francisco Carreiro da Costa",
+"Aroeira",
+32.0,
+null,
+"ND"
+],
+[
+"Fernando Serpa",
+"Beloura - ACGB",
+8.0,
+null,
+"ND"
+],
+[
+"Zulmira Maria Silva Alves",
+"Sporting Golfe",
+31.0,
+null,
+"ND"
+],
+[
+"Yan Tien Kie",
+"Aroeira",
+28.0,
+null,
+"ND"
+],
+[
+"José Freire",
+"Xira Golfe",
+23.0,
+null,
+"ND"
+],
+[
+"Joaquim Zeferino",
+"Engenheiros",
+21.0,
+null,
+"NS"
+],
+[
+"Luis Martins dos Santos",
+"Aroeira",
+31.0,
+null,
+"NS"
+],
+[
+"Paulo de Lima Correia",
+"Aroeira",
+21.0,
+null,
+"NS"
+],
+[
+"Vitor Mateus",
+"ACP Golfe",
+11.0,
+null,
+"NS"
+],
+[
+"António Sá",
+"Tróia",
+12.0,
+null,
+"NS"
+]
+]
+},
+{
+"id": "sen26-07",
+"nome": "7ª prova Circuito Sénior Aroeira (CCA)",
+"campo": "PGA Aroeira No.1",
+"data": "2026-07-02",
+"tipo": "omsen",
+"formato": "Stableford gross 18 buracos",
+"voltas": 1,
+"conta": [
+"sen"
+],
+"field": [
+[
+"Sérgio Pereira",
+"Aroeira",
+1.0,
+1,
+"34"
+],
+[
+"Joao Neto Santos",
+"Tróia",
+6.0,
+2,
+"28"
+],
+[
+"Carlos Esteves Santos",
+"CGD",
+9.0,
+3,
+"24"
+],
+[
+"Karlheinz Muller",
+"Aroeira",
+14.0,
+4,
+"23"
+],
+[
+"David Carvalho Morais",
+"Aroeira",
+10.0,
+5,
+"23"
+],
+[
+"Ana Paula Saúde",
+"Tróia",
+10.0,
+6,
+"20"
+],
+[
+"Anibal Graça",
+"Aroeira",
+17.0,
+7,
+"20"
+],
+[
+"Duarte Gouveia",
+"Aroeira",
+14.0,
+8,
+"20"
+],
+[
+"Luis Vinagre",
+"Casino Estoril",
+14.0,
+9,
+"19"
+],
+[
+"Vitor Mateus",
+"ACP Golfe",
+11.0,
+10,
+"18"
+],
+[
+"Patrick Schwartz",
+"Aroeira",
+16.0,
+11,
+"18"
+],
+[
+"João Filipe Silva",
+"Aroeira",
+11.0,
+12,
+"18"
+],
+[
+"José Pedro Barros",
+"Xira Golfe",
+18.0,
+13,
+"18"
+],
+[
+"João Conduto Semedo",
+"Aroeira",
+20.0,
+14,
+"18"
+],
+[
+"Fernando Costa Marques",
+"Tróia",
+16.0,
+15,
+"17"
+],
+[
+"Ricardo Gomes",
+"Millennium BCP",
+20.0,
+16,
+"17"
+],
+[
+"Paulo de Lima Correia",
+"Aroeira",
+20.0,
+17,
+"17"
+],
+[
+"Vitor Leitão",
+"Aroeira",
+20.0,
+18,
+"17"
+],
+[
+"Acácio Franco",
+"Aroeira",
+20.0,
+19,
+"16"
+],
+[
+"César Gomes",
+"Aroeira",
+20.0,
+20,
+"16"
+],
+[
+"António Costa",
+"Aroeira",
+16.0,
+21,
+"16"
+],
+[
+"Joaquim Zeferino",
+"Engenheiros",
+21.0,
+22,
+"15"
+],
+[
+"Duarte Drumond Abreu",
+"CGD",
+19.0,
+23,
+"15"
+],
+[
+"José António Eusébio",
+"Tróia",
+16.0,
+24,
+"15"
+],
+[
+"Manuel Ortigao",
+"Tróia",
+24.0,
+25,
+"15"
+],
+[
+"Gerard Frezza",
+"Aroeira",
+22.0,
+26,
+"15"
+],
+[
+"José Luis Monteiro",
+"CGD",
+26.0,
+27,
+"14"
+],
+[
+"Isabel Guedes",
+"Engenheiros",
+19.0,
+28,
+"14"
+],
+[
+"José Freire",
+"Xira Golfe",
+22.0,
+29,
+"14"
+],
+[
+"André Richebois",
+"Aroeira",
+32.0,
+30,
+"13"
+],
+[
+"Fernando Gomes",
+"Aroeira",
+28.0,
+31,
+"12"
+],
+[
+"Isabelle Richebois",
+"Aroeira",
+31.0,
+32,
+"12"
+],
+[
+"Joao Gouveia",
+"Aroeira",
+34.0,
+33,
+"11"
+],
+[
+"Fernando Velasco",
+"Aroeira",
+19.0,
+34,
+"11"
+],
+[
+"Joao Lançao Nunes",
+"ACP Golfe",
+22.0,
+35,
+"10"
+],
+[
+"Maria Gomes",
+"Aroeira",
+32.0,
+36,
+"10"
+],
+[
+"Teresa Moreira",
+"Aroeira",
+27.0,
+37,
+"10"
+],
+[
+"José Luis Monho",
+"Aroeira",
+18.0,
+38,
+"10"
+],
+[
+"Luís Lourenço",
+"Aroeira",
+20.0,
+39,
+"9"
+],
+[
+"Elsa Almeida Farto",
+"CGD",
+30.0,
+40,
+"9"
+],
+[
+"José Barros da Fonseca",
+"Engenheiros",
+21.0,
+41,
+"8"
+],
+[
+"Isabel Maria G. Almada Correia",
+"Aroeira",
+26.0,
+42,
+"8"
+],
+[
+"Fernando Recart",
+"Aroeira",
+23.0,
+43,
+"8"
+],
+[
+"Felisbela Monteiro",
+"CGD",
+38.0,
+44,
+"7"
+],
+[
+"Paula Ferreira",
+"Viseu",
+36.0,
+45,
+"6"
+],
+[
+"Maria Beatriz de Candolle",
+"Aroeira",
+17.0,
+46,
+"6"
+],
+[
+"Maria de Lurdes Moita Pereira",
+"Aroeira",
+34.0,
+47,
+"6"
+],
+[
+"Rui Santos Paiva",
+"CNOCA",
+25.0,
+47,
+"6"
+],
+[
+"Guilherme Pacheco",
+"CNOCA",
+28.0,
+49,
+"6"
+],
+[
+"Claude Rochepeau",
+"Aroeira",
+36.0,
+50,
+"5"
+],
+[
+"Manuel Pereira",
+"Aroeira",
+33.0,
+51,
+"5"
+],
+[
+"Patrick Allen",
+"Aroeira",
+17.0,
+null,
+"ND"
+],
+[
+"Ilídio Rodrigues Antunes",
+"CGD",
+20.0,
+null,
+"ND"
+]
+]
+},
+{
+"id": "sen26-08",
+"nome": "8ª prova Circuito Sénior Aroeira (CCA)",
+"campo": "PGA Aroeira No.2",
+"data": "2026-09-09",
+"tipo": "omsen",
+"formato": "Stableford gross 18 buracos",
+"voltas": 1,
+"conta": [
+"sen"
+],
+"field": [
+[
+"Ana Paula Saúde",
+"Tróia",
+7.0,
+1,
+"32"
+],
+[
+"Ursula Zenker",
+"Aroeira",
+12.0,
+2,
+"29"
+],
+[
+"Carlos Esteves Santos",
+"CGD",
+9.0,
+3,
+"23"
+],
+[
+"José Pedro Barros",
+"Xira Golfe",
+20.0,
+4,
+"23"
+],
+[
+"João Filipe Silva",
+"Aroeira",
+10.0,
+5,
+"23"
+],
+[
+"David Carvalho Morais",
+"Aroeira",
+10.0,
+6,
+"23"
+],
+[
+"Vitor Manuel C. Saramago",
+"Aroeira",
+13.0,
+7,
+"22"
+],
+[
+"Gregório Cabo",
+"Aroeira",
+15.0,
+8,
+"22"
+],
+[
+"Joao Neto Santos",
+"Tróia",
+6.0,
+9,
+"21"
+],
+[
+"Manuel Nobre",
+"Aroeira",
+12.0,
+10,
+"21"
+],
+[
+"Nicholas Rudall",
+"Aroeira",
+16.0,
+11,
+"20"
+],
+[
+"José Cândido de Oliveira",
+"Seniores",
+10.0,
+12,
+"20"
+],
+[
+"Carlos Alberto Guerreiro",
+"Aroeira",
+13.0,
+13,
+"19"
+],
+[
+"João Conduto Semedo",
+"Aroeira",
+20.0,
+14,
+"19"
+],
+[
+"António Sá",
+"Tróia",
+12.0,
+15,
+"19"
+],
+[
+"Francisco Sn Oliveira",
+"Aroeira",
+21.0,
+16,
+"18"
+],
+[
+"Fernando Costa Marques",
+"Tróia",
+18.0,
+17,
+"18"
+],
+[
+"António Costa",
+"Aroeira",
+17.0,
+18,
+"17"
+],
+[
+"Patricia Dupuy-Dourreau",
+"Aroeira",
+17.0,
+19,
+"16"
+],
+[
+"Patrick Schwartz",
+"Aroeira",
+16.0,
+20,
+"16"
+],
+[
+"Anibal Graça",
+"Aroeira",
+17.0,
+21,
+"15"
+],
+[
+"Maria Gomes",
+"Aroeira",
+26.0,
+22,
+"15"
+],
+[
+"Fernando Recart",
+"Aroeira",
+24.0,
+23,
+"14"
+],
+[
+"Fernando Correia",
+"Viseu",
+19.0,
+24,
+"13"
+],
+[
+"Paulo de Lima Correia",
+"Aroeira",
+20.0,
+25,
+"13"
+],
+[
+"Isabel Guedes",
+"Engenheiros",
+16.0,
+26,
+"13"
+],
+[
+"Ilídio Rodrigues Antunes",
+"CGD",
+21.0,
+27,
+"13"
+],
+[
+"Arminda Gil Detering",
+"Engenheiros",
+23.0,
+28,
+"13"
+],
+[
+"Gerard Frezza",
+"Aroeira",
+22.0,
+29,
+"12"
+],
+[
+"José António Alves Rodrigues",
+"Aroeira",
+20.0,
+30,
+"12"
+],
+[
+"Manuel Ortigao",
+"Tróia",
+24.0,
+31,
+"12"
+],
+[
+"Alfredo Jesus Espinha",
+"CNOCA",
+26.0,
+32,
+"12"
+],
+[
+"Jose Pita Negrão",
+"Aroeira",
+24.0,
+33,
+"11"
+],
+[
+"José Luis Monteiro",
+"CGD",
+26.0,
+34,
+"11"
+],
+[
+"Isabelle Richebois",
+"Aroeira",
+27.0,
+35,
+"11"
+],
+[
+"Manuel Nogueira",
+"Aroeira",
+22.0,
+36,
+"11"
+],
+[
+"Jose Luis Ramos Dias",
+"Aroeira",
+18.0,
+37,
+"10"
+],
+[
+"José Carmona Costa",
+"Economistas",
+21.0,
+38,
+"10"
+],
+[
+"José Freire",
+"Xira Golfe",
+23.0,
+39,
+"10"
+],
+[
+"Luis Martins dos Santos",
+"Aroeira",
+31.0,
+40,
+"9"
+],
+[
+"Emílio Martin Bauza",
+"Aroeira",
+22.0,
+41,
+"9"
+],
+[
+"Richard Dupuy-Dourreau",
+"Aroeira",
+17.0,
+42,
+"8"
+],
+[
+"Jorge Gonçalves Silva",
+"Aroeira",
+23.0,
+43,
+"8"
+],
+[
+"José Luis Monho",
+"Aroeira",
+18.0,
+44,
+"8"
+],
+[
+"César Gomes",
+"Aroeira",
+20.0,
+45,
+"8"
+],
+[
+"Maria de Lurdes Moita Pereira",
+"Aroeira",
+31.0,
+46,
+"7"
+],
+[
+"João Dray",
+"ACP Golfe",
+25.0,
+47,
+"7"
+],
+[
+"Nelson Gil Marques",
+"Aroeira",
+19.0,
+48,
+"7"
+],
+[
+"Yan Tien Kie",
+"Aroeira",
+30.0,
+49,
+"6"
+],
+[
+"Angelo Gromicho",
+"Aroeira",
+23.0,
+50,
+"5"
+],
+[
+"André Richebois",
+"Aroeira",
+32.0,
+51,
+"5"
+],
+[
+"Joaquim Zeferino",
+"Engenheiros",
+23.0,
+52,
+"5"
+],
+[
+"Francisco Carreiro da Costa",
+"Aroeira",
+32.0,
+53,
+"4"
+],
+[
+"Manuel Pereira",
+"Aroeira",
+35.0,
+54,
+"4"
+],
+[
+"António Alves Pereira",
+"Aroeira",
+29.0,
+55,
+"2"
+],
+[
+"Felisbela Monteiro",
+"CGD",
+34.0,
+56,
+"1"
+],
+[
+"Carlos Alberto da Cruz",
+"Aroeira",
+30.0,
+57,
+"0"
+],
+[
+"Patrick Allen",
+"Aroeira",
+14.0,
+null,
+"ND"
+],
+[
+"Antonio Duarte Silva",
+"Internacional",
+19.0,
+null,
+"ND"
+],
+[
+"Teresa Moreira",
+"Aroeira",
+23.0,
+null,
+"ND"
+],
+[
+"Vitor Mateus",
+"ACP Golfe",
+13.0,
+null,
+"ND"
+],
+[
+"Ana Basilio dos Santos",
+"ACP Golfe",
+4.0,
+null,
+"ND"
+],
+[
+"Joao Gouveia",
+"Aroeira",
+34.0,
+null,
+"ND"
+],
+[
+"Fernando Velasco",
+"Aroeira",
+20.0,
+null,
+"ND"
+],
+[
+"Nuno Bustorff",
+"Lisbon SC",
+12.0,
+null,
+"ND"
+],
+[
+"José Barros da Fonseca",
+"Engenheiros",
+22.0,
+null,
+"NS"
+],
+[
+"Manuel Barata Lima",
+"CGD",
+21.0,
+null,
+"NS"
+],
+[
+"Ricardo Gomes",
+"Millennium BCP",
+20.0,
+null,
+"NS"
+],
+[
+"Flarimundo Vale de Gato",
+"Força Aérea",
+32.0,
+null,
+"NS"
+]
+]
+},
+{
+"id": "sen26-10",
+"nome": "10ª prova Circuito Sénior Aroeira (CCA)",
+"campo": "PGA Aroeira No.2",
+"data": "2026-11-26",
+"tipo": "omsen",
+"formato": "Stableford gross 18 buracos",
+"voltas": 1,
+"conta": [
+"sen"
+],
+"field": [
+[
+"Sérgio Pereira",
+"Aroeira",
+3.0,
+1,
+"32"
+],
+[
+"Ana Paula Saúde",
+"Tróia",
+6.0,
+2,
+"28"
+],
+[
+"Carlos Esteves Santos",
+"CGD",
+9.0,
+3,
+"27"
+],
+[
+"Ana Basilio dos Santos",
+"ACP Golfe",
+4.0,
+4,
+"25"
+],
+[
+"David Carvalho Morais",
+"Aroeira",
+11.0,
+5,
+"24"
+],
+[
+"Jorge Dores",
+"Aroeira",
+14.0,
+6,
+"24"
+],
+[
+"Manuel Nogueira",
+"Aroeira",
+23.0,
+7,
+"24"
+],
+[
+"Manuel Nobre",
+"Aroeira",
+12.0,
+8,
+"24"
+],
+[
+"Maria Gomes",
+"Aroeira",
+26.0,
+9,
+"23"
+],
+[
+"Gregório Cabo",
+"Aroeira",
+12.0,
+10,
+"19"
+],
+[
+"Fernando Costa Marques",
+"Tróia",
+18.0,
+11,
+"19"
+],
+[
+"Jin Hwa Soh",
+"Aroeira",
+13.0,
+12,
+"19"
+],
+[
+"Byung Goo Kang",
+"Aroeira",
+15.0,
+13,
+"18"
+],
+[
+"João Conduto Semedo",
+"Aroeira",
+20.0,
+14,
+"17"
+],
+[
+"Carlos Alberto Guerreiro",
+"Aroeira",
+14.0,
+15,
+"17"
+],
+[
+"Carlos Ribeiro",
+"Millennium BCP",
+15.0,
+16,
+"17"
+],
+[
+"António Costa",
+"Aroeira",
+19.0,
+17,
+"17"
+],
+[
+"Luis Marques",
+"Aroeira",
+13.0,
+18,
+"16"
+],
+[
+"Joelle Santos",
+"Aroeira",
+16.0,
+19,
+"16"
+],
+[
+"Isabel Guedes",
+"Engenheiros",
+16.0,
+20,
+"15"
+],
+[
+"Nelson Gil Marques",
+"Aroeira",
+20.0,
+21,
+"15"
+],
+[
+"Fernando Recart",
+"Aroeira",
+23.0,
+22,
+"14"
+],
+[
+"Anibal Graça",
+"Aroeira",
+18.0,
+23,
+"14"
+],
+[
+"José António Alves Rodrigues",
+"Aroeira",
+22.0,
+24,
+"13"
+],
+[
+"Christophe Motte",
+"Aroeira",
+20.0,
+25,
+"13"
+],
+[
+"Karlheinz Muller",
+"Aroeira",
+14.0,
+26,
+"13"
+],
+[
+"Paulo de Lima Correia",
+"Aroeira",
+21.0,
+27,
+"12"
+],
+[
+"César Gomes",
+"Aroeira",
+20.0,
+28,
+"11"
+],
+[
+"José Portas de Figueiredo",
+"Arquitectos",
+27.0,
+29,
+"11"
+],
+[
+"José Luis Monho",
+"Aroeira",
+18.0,
+30,
+"10"
+],
+[
+"Patrick Schwartz",
+"Aroeira",
+16.0,
+31,
+"9"
+],
+[
+"Gerard Frezza",
+"Aroeira",
+24.0,
+32,
+"9"
+],
+[
+"Joao Gouveia",
+"Aroeira",
+32.0,
+33,
+"9"
+],
+[
+"José Luis Monteiro",
+"CGD",
+26.0,
+34,
+"8"
+],
+[
+"Rui Santos Paiva",
+"CNOCA",
+26.0,
+35,
+"8"
+],
+[
+"Guilherme Pacheco",
+"CNOCA",
+30.0,
+36,
+"7"
+],
+[
+"Alexandre Ceci",
+"Aroeira",
+22.0,
+37,
+"7"
+],
+[
+"Felisbela Monteiro",
+"CGD",
+34.0,
+38,
+"7"
+],
+[
+"Maria de Lurdes Moita Pereira",
+"Aroeira",
+32.0,
+39,
+"6"
+],
+[
+"Alfredo Marcelino",
+"Millennium BCP",
+31.0,
+40,
+"6"
+],
+[
+"Arminda Gil Detering",
+"Engenheiros",
+24.0,
+41,
+"6"
+],
+[
+"Angelo Gromicho",
+"Aroeira",
+25.0,
+42,
+"5"
+],
+[
+"José Barros da Fonseca",
+"Engenheiros",
+23.0,
+43,
+"5"
+],
+[
+"Manuel Pereira",
+"Aroeira",
+35.0,
+44,
+"3"
+],
+[
+"Fernando Gomes",
+"Aroeira",
+27.0,
+45,
+"2"
+],
+[
+"Rui Alberto Almeida Farto",
+"Ilha Terceira",
+36.0,
+null,
+"ND"
+],
+[
+"Vitor Manuel C. Saramago",
+"Aroeira",
+13.0,
+null,
+"ND"
+],
+[
+"António Barreira",
+"Aroeira",
+11.0,
+null,
+"ND"
+],
+[
+"Isabel Maria G. Almada Correia",
+"Aroeira",
+23.0,
+null,
+"ND"
+],
+[
+"Vitor Mateus",
+"ACP Golfe",
+12.0,
+null,
+"ND"
+],
+[
+"Patrick Allen",
+"Aroeira",
+13.0,
+null,
+"NS"
+],
+[
+"Joaquim Zeferino",
+"Engenheiros",
+20.0,
+null,
+"NS"
+],
+[
+"Luis Martins dos Santos",
+"Aroeira",
+31.0,
+null,
+"NS"
+],
+[
+"Carlos Alberto da Cruz",
+"Aroeira",
+31.0,
+null,
+"NS"
+],
+[
+"Yan Tien Kie",
+"Aroeira",
+30.0,
+null,
+"NS"
+],
+[
+"Nuno Machado",
+"Clube Benfica",
+13.0,
+null,
+"NS"
+],
+[
+"Jorge Gonçalves Silva",
+"Aroeira",
+24.0,
+null,
+"NS"
+],
+[
+"António Sá",
+"Tróia",
+13.0,
+null,
+"NS"
+],
+[
+"Teresa Moreira",
+"Aroeira",
+23.0,
+null,
+"NS"
+],
+[
+"Francisco Sn Oliveira",
+"Aroeira",
+21.0,
+null,
+"NS"
+]
+]
+},
+{
+"id": "om26-01",
+"nome": "1ª prova Ordem de Mérito",
+"campo": "PGA Aroeira No.1",
+"data": "2026-01-25",
+"tipo": "om",
+"formato": "Stableford gross 18 buracos",
+"voltas": 1,
+"conta": [
+"geral",
+"mid",
+"sen"
+],
+"field": [
+[
+"Marcelo Guedes",
+"Aroeira",
+1.0,
+1,
+"37"
+],
+[
+"Sérgio Pereira",
+"Aroeira",
+2.0,
+2,
+"35"
+],
+[
+"Tiago Costa",
+"Aroeira",
+0.0,
+3,
+"34"
+],
+[
+"Christophe Becker",
+"Aroeira",
+2.0,
+4,
+"32"
+],
+[
+"Bruno Rosendo",
+"Aroeira",
+0.0,
+5,
+"32"
+],
+[
+"Tomás Alvadia",
+"Quinta do Peru",
+3.0,
+6,
+"27"
+],
+[
+"Henrique Jardim",
+"Aroeira",
+6.0,
+7,
+"27"
+],
+[
+"Luiz de Oliveira",
+"Engenheiros",
+13.0,
+8,
+"23"
+],
+[
+"Gregório Cabo",
+"Aroeira",
+13.0,
+9,
+"20"
+],
+[
+"João Sobral Pontes",
+"Tróia",
+14.0,
+10,
+"19"
+],
+[
+"She Jianjun",
+"Aroeira",
+13.0,
+11,
+"18"
+],
+[
+"Rui Carreira",
+"Aroeira",
+12.0,
+12,
+"18"
+],
+[
+"Vitor Manuel C. Saramago",
+"ACP Golfe",
+12.0,
+13,
+"17"
+],
+[
+"Joel Rodrigues",
+"Aroeira",
+14.0,
+14,
+"17"
+],
+[
+"Guo Hua",
+"Aroeira",
+19.0,
+15,
+"17"
+],
+[
+"Patrick Allen",
+"Aroeira",
+17.0,
+16,
+"17"
+],
+[
+"Gaurav Pradhan",
+"Internacional",
+15.0,
+17,
+"15"
+],
+[
+"Bernardo L S F Figueiredo",
+"Aroeira",
+9.0,
+18,
+"15"
+],
+[
+"Duarte Gouveia",
+"Aroeira",
+13.0,
+19,
+"15"
+],
+[
+"Fernando Velasco",
+"Aroeira",
+18.0,
+20,
+"14"
+],
+[
+"José Tobar",
+"Tróia",
+19.0,
+21,
+"14"
+],
+[
+"Aelson Caldeira",
+"Aroeira",
+25.0,
+22,
+"13"
+],
+[
+"César Gomes",
+"Aroeira",
+20.0,
+23,
+"13"
+],
+[
+"Manuel Nobre",
+"Aroeira",
+8.0,
+24,
+"13"
+],
+[
+"Nicholas Rudall",
+"Aroeira",
+15.0,
+25,
+"13"
+],
+[
+"António Pratas",
+"Aroeira",
+17.0,
+26,
+"12"
+],
+[
+"Tiago Frazão",
+"Aroeira",
+18.0,
+27,
+"12"
+],
+[
+"António Costa",
+"Aroeira",
+15.0,
+28,
+"11"
+],
+[
+"Fernando Silva Almeida",
+"Engenheiros",
+21.0,
+29,
+"11"
+],
+[
+"Arminda Gil Detering",
+"Engenheiros",
+26.0,
+30,
+"10"
+],
+[
+"Fernando Gomes",
+"Aroeira",
+28.0,
+31,
+"9"
+],
+[
+"Nélson Afonso",
+"Aroeira",
+21.0,
+32,
+"9"
+],
+[
+"Pedro Damasceno de Almeida",
+"Aroeira",
+25.0,
+33,
+"9"
+],
+[
+"José Bismarck de Melo",
+"Aroeira",
+27.0,
+34,
+"8"
+],
+[
+"José Freire",
+"Xira Golfe",
+21.0,
+35,
+"7"
+],
+[
+"Marco Ferro",
+"Aroeira",
+24.0,
+36,
+"7"
+],
+[
+"Maria Gomes",
+"Aroeira",
+31.0,
+37,
+"6"
+],
+[
+"Manuel Ortigao",
+"Tróia",
+23.0,
+38,
+"5"
+],
+[
+"Fernando Jorge Rodrigues",
+"Aroeira",
+34.0,
+39,
+"4"
+],
+[
+"José Pedro Brazão Pires",
+"Aroeira",
+37.0,
+40,
+"4"
+],
+[
+"Luis Martins dos Santos",
+"Aroeira",
+29.0,
+41,
+"3"
+],
+[
+"Sergio Piedade",
+"Aroeira",
+28.0,
+42,
+"0"
+],
+[
+"João Carlos Marques",
+"Sporting Golfe",
+10.0,
+null,
+"ND"
+],
+[
+"João Nogueira da Rocha",
+"Aroeira",
+9.0,
+null,
+"ND"
+],
+[
+"Wujie Chen",
+"Aroeira",
+17.0,
+null,
+"NS"
+],
+[
+"Vasco Patrício",
+"Aroeira",
+5.0,
+null,
+"NS"
+],
+[
+"José Afonso Lopes",
+"Aroeira",
+7.0,
+null,
+"NS"
+],
+[
+"Tianbiao Lin",
+"Aroeira",
+25.0,
+null,
+"NS"
+],
+[
+"Mark Simon Richards",
+"Aroeira",
+6.0,
+null,
+"NS"
+]
+]
+},
+{
+"id": "om26-03",
+"nome": "3ª prova Ordem de Mérito",
+"campo": "PGA Aroeira No.2",
+"data": "2026-03-22",
+"tipo": "om",
+"formato": "Stableford gross 18 buracos",
+"voltas": 1,
+"conta": [
+"geral",
+"mid",
+"sen"
+],
+"field": [
+[
+"Marcelo Guedes",
+"Aroeira",
+2.0,
+1,
+"34"
+],
+[
+"Tiago Costa",
+"Aroeira",
+0.0,
+2,
+"33"
+],
+[
+"Bruno Rosendo",
+"Aroeira",
+0.0,
+3,
+"33"
+],
+[
+"Marco Robert Machtelinckx",
+"Aroeira",
+8.0,
+4,
+"32"
+],
+[
+"Sérgio Pereira",
+"Aroeira",
+1.0,
+5,
+"31"
+],
+[
+"Henrique Jardim",
+"Aroeira",
+6.0,
+6,
+"28"
+],
+[
+"Ana Paula Saúde",
+"Tróia",
+9.0,
+7,
+"28"
+],
+[
+"Joao Henrique Almeida",
+"Aroeira",
+2.0,
+8,
+"28"
+],
+[
+"Vasco Patrício",
+"Aroeira",
+5.0,
+9,
+"28"
+],
+[
+"Ana Basilio dos Santos",
+"ACP Golfe",
+6.0,
+10,
+"26"
+],
+[
+"Mark Hinschberger",
+"Aroeira",
+12.0,
+11,
+"24"
+],
+[
+"João Nogueira da Rocha",
+"Aroeira",
+9.0,
+12,
+"23"
+],
+[
+"José Cândido de Oliveira",
+"Seniores",
+9.0,
+13,
+"23"
+],
+[
+"José Afonso Lopes",
+"Aroeira",
+7.0,
+14,
+"23"
+],
+[
+"Salvador Paulo Rodrigues",
+"Quinta do Peru",
+30.0,
+15,
+"23"
+],
+[
+"Joao Neto Santos",
+"Tróia",
+6.0,
+16,
+"22"
+],
+[
+"Christophe Becker",
+"Aroeira",
+2.0,
+17,
+"22"
+],
+[
+"Joel Rodrigues",
+"Aroeira",
+16.0,
+18,
+"22"
+],
+[
+"Nicholas Rudall",
+"Aroeira",
+16.0,
+19,
+"22"
+],
+[
+"Emile Paul Erens",
+"Aroeira",
+13.0,
+20,
+"22"
+],
+[
+"Bernardo L S F Figueiredo",
+"Aroeira",
+12.0,
+21,
+"22"
+],
+[
+"Carlos Braz Correia",
+"Aroeira",
+25.0,
+22,
+"21"
+],
+[
+"Américo Martins",
+"ACP Golfe",
+17.0,
+23,
+"21"
+],
+[
+"Manuel Nobre",
+"Aroeira",
+10.0,
+24,
+"21"
+],
+[
+"Vitor Nóbrega",
+"Xira Golfe",
+6.0,
+25,
+"20"
+],
+[
+"Mark Simon Richards",
+"Aroeira",
+6.0,
+26,
+"19"
+],
+[
+"Eoghan Gilbert",
+"Aroeira",
+8.0,
+27,
+"19"
+],
+[
+"Byron Porter",
+"Aroeira",
+11.0,
+28,
+"19"
+],
+[
+"Vince Duysters",
+"Aroeira",
+15.0,
+29,
+"19"
+],
+[
+"Jin Hwa Soh",
+"Aroeira",
+12.0,
+30,
+"19"
+],
+[
+"João Carlos Marques",
+"Sporting Golfe",
+10.0,
+30,
+"19"
+],
+[
+"Fernando Costa Marques",
+"Tróia",
+18.0,
+32,
+"18"
+],
+[
+"Duarte Gouveia",
+"Aroeira",
+14.0,
+33,
+"18"
+],
+[
+"Miguel Ferreira Maduro",
+"Aroeira",
+23.0,
+34,
+"18"
+],
+[
+"José Manuel Sousa Borges",
+"Aroeira",
+18.0,
+35,
+"17"
+],
+[
+"Rui Carreira",
+"Aroeira",
+12.0,
+36,
+"17"
+],
+[
+"José Sá da Costa",
+"Xira Golfe",
+17.0,
+37,
+"16"
+],
+[
+"Tiago Trigo Pereira",
+"Aroeira",
+20.0,
+38,
+"16"
+],
+[
+"Carlos Manuel D. Pelado",
+"Aroeira",
+17.0,
+39,
+"15"
+],
+[
+"Nélson Afonso",
+"Aroeira",
+21.0,
+40,
+"15"
+],
+[
+"Marco Ferro",
+"Aroeira",
+24.0,
+41,
+"14"
+],
+[
+"Patrick Allen",
+"Aroeira",
+17.0,
+42,
+"14"
+],
+[
+"António Costa",
+"Aroeira",
+16.0,
+43,
+"14"
+],
+[
+"Maria José Pinto",
+"Vilamoura, C. G",
+11.0,
+44,
+"13"
+],
+[
+"Vitor Mateus",
+"ACP Golfe",
+10.0,
+45,
+"13"
+],
+[
+"Teresa Dekoster",
+"Aroeira",
+13.0,
+46,
+"13"
+],
+[
+"César Gomes",
+"Aroeira",
+21.0,
+47,
+"13"
+],
+[
+"Fernando Velasco",
+"Aroeira",
+19.0,
+48,
+"12"
+],
+[
+"Felismina Barradas",
+"Aroeira",
+26.0,
+49,
+"11"
+],
+[
+"Pedro Damasceno de Almeida",
+"Aroeira",
+27.0,
+50,
+"11"
+],
+[
+"Paulo Cajada Pereira",
+"The One",
+26.0,
+51,
+"11"
+],
+[
+"David Carvalho Morais",
+"Aroeira",
+11.0,
+52,
+"10"
+],
+[
+"Manuel Pereira",
+"Aroeira",
+35.0,
+53,
+"10"
+],
+[
+"José Freire",
+"Xira Golfe",
+21.0,
+54,
+"9"
+],
+[
+"Tiago Frazão",
+"Aroeira",
+19.0,
+55,
+"9"
+],
+[
+"Maria Gomes",
+"Aroeira",
+28.0,
+56,
+"8"
+],
+[
+"Bashir Vakil",
+"Millennium BCP",
+35.0,
+57,
+"7"
+],
+[
+"David Cabral Fernandes",
+"Aroeira",
+24.0,
+58,
+"7"
+],
+[
+"Emilien Lesourd",
+"Aroeira",
+25.0,
+59,
+"5"
+],
+[
+"Luis Martins dos Santos",
+"Aroeira",
+31.0,
+60,
+"3"
+],
+[
+"Fernando Gomes",
+"Aroeira",
+29.0,
+null,
+"ND"
+],
+[
+"Pedro Daniel Ferreira",
+"Aroeira",
+13.0,
+null,
+"ND"
+],
+[
+"Sergio Piedade",
+"Aroeira",
+29.0,
+null,
+"ND"
+],
+[
+"Manuel Caldeira de Ordaz",
+"Xira Golfe",
+24.0,
+null,
+"ND"
+],
+[
+"José Pedro Brazão Pires",
+"Aroeira",
+38.0,
+null,
+"ND"
+],
+[
+"David Correia",
+"Aroeira",
+38.0,
+null,
+"ND"
+]
+]
+},
+{
+"id": "om26-04",
+"nome": "4ª prova Ordem de Mérito",
+"campo": "PGA Aroeira No.1",
+"data": "2026-04-11",
+"tipo": "om",
+"formato": "Stableford gross 18 buracos",
+"voltas": 1,
+"conta": [
+"geral",
+"mid",
+"sen"
+],
+"field": [
+[
+"Vasco Patrício",
+"Aroeira",
+5.0,
+1,
+"31"
+],
+[
+"Mark Simon Richards",
+"Aroeira",
+6.0,
+2,
+"25"
+],
+[
+"Marco Robert Machtelinckx",
+"Aroeira",
+6.0,
+3,
+"24"
+],
+[
+"Byron Porter",
+"Aroeira",
+11.0,
+4,
+"23"
+],
+[
+"Vitor Manuel C. Saramago",
+"Aroeira",
+13.0,
+5,
+"23"
+],
+[
+"Sergio Garcia Leanizbarrutia",
+"Aroeira",
+8.0,
+6,
+"23"
+],
+[
+"Mark Hinschberger",
+"Aroeira",
+12.0,
+7,
+"22"
+],
+[
+"Joel Rodrigues",
+"Aroeira",
+15.0,
+8,
+"21"
+],
+[
+"Eoghan Gilbert",
+"Aroeira",
+8.0,
+9,
+"21"
+],
+[
+"Nicholas Rudall",
+"Aroeira",
+15.0,
+10,
+"21"
+],
+[
+"Duarte Gouveia",
+"Aroeira",
+14.0,
+11,
+"21"
+],
+[
+"David Carvalho Morais",
+"Aroeira",
+11.0,
+12,
+"20"
+],
+[
+"Manuel Nobre",
+"Aroeira",
+11.0,
+13,
+"20"
+],
+[
+"Miguel Ferreira Maduro",
+"Aroeira",
+21.0,
+14,
+"18"
+],
+[
+"Gregório Cabo",
+"Aroeira",
+13.0,
+15,
+"18"
+],
+[
+"João Carlos Marques",
+"Sporting Golfe",
+10.0,
+16,
+"18"
+],
+[
+"José António Eusébio",
+"Tróia",
+14.0,
+17,
+"18"
+],
+[
+"António Sá",
+"Tróia",
+9.0,
+18,
+"18"
+],
+[
+"Michel Zelig Sherman",
+"Aroeira",
+14.0,
+19,
+"17"
+],
+[
+"Jin Hwa Soh",
+"Aroeira",
+12.0,
+20,
+"17"
+],
+[
+"She Jianjun",
+"Aroeira",
+13.0,
+21,
+"16"
+],
+[
+"Fernando Velasco",
+"Aroeira",
+19.0,
+22,
+"15"
+],
+[
+"Marco Ferro",
+"Aroeira",
+23.0,
+23,
+"14"
+],
+[
+"João Conduto Semedo",
+"Aroeira",
+20.0,
+24,
+"14"
+],
+[
+"Tiago Trigo Pereira",
+"Aroeira",
+19.0,
+25,
+"13"
+],
+[
+"Paulo de Lima Correia",
+"Aroeira",
+18.0,
+26,
+"13"
+],
+[
+"Tiago Frazão",
+"Aroeira",
+18.0,
+27,
+"12"
+],
+[
+"Miguel Teixeira",
+"Aroeira",
+17.0,
+28,
+"12"
+],
+[
+"Salvador Paulo Rodrigues",
+"Quinta do Peru",
+24.0,
+29,
+"12"
+],
+[
+"Teresa Dekoster",
+"Aroeira",
+17.0,
+30,
+"12"
+],
+[
+"Vince Duysters",
+"Aroeira",
+15.0,
+31,
+"12"
+],
+[
+"César Gomes",
+"Aroeira",
+20.0,
+32,
+"11"
+],
+[
+"Manuel Ortigao",
+"Tróia",
+23.0,
+33,
+"10"
+],
+[
+"Maria Gomes",
+"Aroeira",
+31.0,
+34,
+"9"
+],
+[
+"Hanping Lin",
+"Aroeira",
+22.0,
+35,
+"9"
+],
+[
+"Jean Claude Dekoster",
+"Aroeira",
+32.0,
+36,
+"8"
+],
+[
+"Isabel Maria G. Almada Correia",
+"Aroeira",
+26.0,
+37,
+"8"
+],
+[
+"Fernando Gomes",
+"Aroeira",
+28.0,
+38,
+"8"
+],
+[
+"Barbara Polzot",
+"Aroeira",
+20.0,
+39,
+"8"
+],
+[
+"Tianbiao Lin",
+"Aroeira",
+25.0,
+40,
+"7"
+],
+[
+"Yan Tien Kie",
+"Aroeira",
+28.0,
+41,
+"7"
+],
+[
+"José Freire",
+"Xira Golfe",
+21.0,
+42,
+"7"
+],
+[
+"Arminda Gil Detering",
+"Engenheiros",
+27.0,
+43,
+"7"
+],
+[
+"Manuel Pereira",
+"Aroeira",
+33.0,
+44,
+"5"
+],
+[
+"Maria Da Paz Eusébio",
+"Tróia",
+35.0,
+45,
+"4"
+],
+[
+"Man Ye",
+"Aroeira",
+34.0,
+46,
+"1"
+],
+[
+"Bernardo L S F Figueiredo",
+"Aroeira",
+12.0,
+null,
+"ND"
+],
+[
+"Luis Martins dos Santos",
+"Aroeira",
+30.0,
+null,
+"ND"
+],
+[
+"Felipe De Carvalho Damasceno",
+"Ponte de Lima",
+37.0,
+null,
+"NS"
+],
+[
+"Pedro Daniel Ferreira",
+"Aroeira",
+13.0,
+null,
+"NS"
+]
+]
+},
+{
+"id": "om26-05",
+"nome": "5ª prova Ordem de Mérito",
+"campo": "PGA Aroeira No.1",
+"data": "2026-05-24",
+"tipo": "om",
+"formato": "Stableford gross 18 buracos",
+"voltas": 1,
+"conta": [
+"geral",
+"mid",
+"sen"
+],
+"field": [
+[
+"Sérgio Pereira",
+"Aroeira",
+2.0,
+1,
+"35"
+],
+[
+"Marcelo Guedes",
+"Aroeira",
+2.0,
+2,
+"33"
+],
+[
+"Henrique Jardim",
+"Aroeira",
+5.0,
+3,
+"32"
+],
+[
+"Vasco Patrício",
+"Aroeira",
+5.0,
+4,
+"32"
+],
+[
+"Joao Henrique Almeida",
+"Aroeira",
+2.0,
+5,
+"32"
+],
+[
+"Christophe Becker",
+"Aroeira",
+3.0,
+6,
+"30"
+],
+[
+"António Moita",
+"ACP Golfe",
+6.0,
+7,
+"29"
+],
+[
+"António Rebelo Campos",
+"Aroeira",
+8.0,
+8,
+"29"
+],
+[
+"Bruno Rosendo",
+"Aroeira",
+1.0,
+9,
+"28"
+],
+[
+"João Nogueira da Rocha",
+"Aroeira",
+9.0,
+10,
+"27"
+],
+[
+"Sergio Garcia Leanizbarrutia",
+"Aroeira",
+8.0,
+11,
+"24"
+],
+[
+"Ana Basilio dos Santos",
+"ACP Golfe",
+10.0,
+12,
+"23"
+],
+[
+"Bernardo L S F Figueiredo",
+"Aroeira",
+12.0,
+13,
+"23"
+],
+[
+"Gregório Cabo",
+"Aroeira",
+13.0,
+14,
+"22"
+],
+[
+"Manuel Nobre",
+"Aroeira",
+11.0,
+15,
+"21"
+],
+[
+"Vitor Mateus",
+"ACP Golfe",
+11.0,
+16,
+"20"
+],
+[
+"Mark Simon Richards",
+"Aroeira",
+6.0,
+17,
+"20"
+],
+[
+"David Carvalho Morais",
+"Aroeira",
+9.0,
+18,
+"20"
+],
+[
+"João Paulo Rosa",
+"Aroeira",
+16.0,
+19,
+"19"
+],
+[
+"Nicholas Rudall",
+"Aroeira",
+15.0,
+20,
+"19"
+],
+[
+"Carlos Alberto Guerreiro",
+"Aroeira",
+13.0,
+21,
+"18"
+],
+[
+"Fernando Costa Marques",
+"Tróia",
+17.0,
+22,
+"18"
+],
+[
+"Patrick Allen",
+"Aroeira",
+17.0,
+23,
+"18"
+],
+[
+"Pedro Daniel Ferreira",
+"Aroeira",
+13.0,
+24,
+"18"
+],
+[
+"Vince Duysters",
+"Aroeira",
+17.0,
+25,
+"18"
+],
+[
+"António Sá",
+"Tróia",
+10.0,
+26,
+"18"
+],
+[
+"Eoghan Gilbert",
+"Aroeira",
+8.0,
+27,
+"17"
+],
+[
+"Tiago Frazão",
+"Aroeira",
+19.0,
+28,
+"17"
+],
+[
+"Joel Rodrigues",
+"Aroeira",
+15.0,
+29,
+"16"
+],
+[
+"Duarte Gouveia",
+"Aroeira",
+15.0,
+29,
+"16"
+],
+[
+"Marco Ferro",
+"Aroeira",
+23.0,
+31,
+"15"
+],
+[
+"Tiago Trigo Pereira",
+"Aroeira",
+20.0,
+32,
+"14"
+],
+[
+"Joao Palma Madeira",
+"ACP Golfe",
+16.0,
+33,
+"14"
+],
+[
+"Barbara Polzot",
+"Aroeira",
+20.0,
+34,
+"14"
+],
+[
+"João Mascarenhas",
+"Aroeira",
+16.0,
+35,
+"14"
+],
+[
+"Manuel Ortigao",
+"Tróia",
+24.0,
+36,
+"13"
+],
+[
+"Fernando Silva Almeida",
+"Engenheiros",
+22.0,
+37,
+"12"
+],
+[
+"Tianbiao Lin",
+"Aroeira",
+25.0,
+38,
+"12"
+],
+[
+"Maria Gomes",
+"Aroeira",
+32.0,
+39,
+"12"
+],
+[
+"Xu Wu",
+"Aroeira",
+27.0,
+40,
+"11"
+],
+[
+"Luis Filipe César e Sá Fernandes",
+"Aroeira",
+22.0,
+41,
+"11"
+],
+[
+"Nuno Miguel Santos",
+"Aroeira",
+15.0,
+42,
+"11"
+],
+[
+"Tomé Matos Lopes",
+"Aroeira",
+19.0,
+43,
+"11"
+],
+[
+"Pedro Damasceno de Almeida",
+"Aroeira",
+28.0,
+44,
+"10"
+],
+[
+"Henrique Barata Mota",
+"Engenheiros",
+25.0,
+45,
+"10"
+],
+[
+"Wen Ta Chien",
+"Aroeira",
+28.0,
+46,
+"10"
+],
+[
+"Nélson Afonso",
+"Aroeira",
+21.0,
+47,
+"10"
+],
+[
+"César Gomes",
+"Aroeira",
+20.0,
+48,
+"10"
+],
+[
+"José Joaquim Romão",
+"Aroeira",
+21.0,
+49,
+"9"
+],
+[
+"Joaquim Torres",
+"Guardian",
+23.0,
+50,
+"8"
+],
+[
+"Man Ye",
+"Aroeira",
+35.0,
+51,
+"8"
+],
+[
+"José Freire",
+"Xira Golfe",
+21.0,
+52,
+"8"
+],
+[
+"Guo Hua",
+"Aroeira",
+19.0,
+53,
+"7"
+],
+[
+"Arminda Gil Detering",
+"Engenheiros",
+27.0,
+54,
+"7"
+],
+[
+"Yan Tien Kie",
+"Aroeira",
+27.0,
+55,
+"6"
+],
+[
+"Artur Oliveira",
+"Internacional",
+25.0,
+56,
+"5"
+],
+[
+"Fernando Gomes",
+"Aroeira",
+28.0,
+57,
+"4"
+],
+[
+"Maria de Lurdes Moita Pereira",
+"Aroeira",
+33.0,
+58,
+"4"
+],
+[
+"Rui Alberto Almeida Farto",
+"Ilha Terceira",
+35.0,
+59,
+"3"
+],
+[
+"Manuel Pereira",
+"Aroeira",
+33.0,
+60,
+"1"
+],
+[
+"Vitor Manuel C. Saramago",
+"Aroeira",
+13.0,
+null,
+"ND"
+],
+[
+"Bashir Vakil",
+"Millennium BCP",
+29.0,
+null,
+"NS"
+],
+[
+"Manuel Pinto Nogueira",
+"Aroeira",
+13.0,
+null,
+"NS"
+],
+[
+"Matthieu Brouté",
+"Lisbon SC",
+20.0,
+null,
+"NS"
+]
+]
+},
+{
+"id": "om26-06",
+"nome": "6ª prova Ordem de Mérito",
+"campo": "PGA Aroeira No.2",
+"data": "2026-06-28",
+"tipo": "om",
+"formato": "Stableford gross 18 buracos",
+"voltas": 1,
+"conta": [
+"geral",
+"mid",
+"sen"
+],
+"field": [
+[
+"Sérgio Pereira",
+"Aroeira",
+1.0,
+1,
+"33"
+],
+[
+"Marcelo Guedes",
+"Aroeira",
+1.0,
+2,
+"33"
+],
+[
+"Joao Neto Santos",
+"Tróia",
+7.0,
+3,
+"31"
+],
+[
+"Bernardo L S F Figueiredo",
+"Aroeira",
+12.0,
+4,
+"29"
+],
+[
+"Tomás Trigo Pereira",
+"Aroeira",
+7.0,
+5,
+"25"
+],
+[
+"João Nogueira da Rocha",
+"Aroeira",
+10.0,
+6,
+"25"
+],
+[
+"Henrique Jardim",
+"Aroeira",
+5.0,
+7,
+"24"
+],
+[
+"She Jianjun",
+"Aroeira",
+14.0,
+8,
+"23"
+],
+[
+"Carlos Alberto Guerreiro",
+"Aroeira",
+14.0,
+9,
+"23"
+],
+[
+"Mark Simon Richards",
+"Aroeira",
+5.0,
+10,
+"22"
+],
+[
+"Manuel Nobre",
+"Aroeira",
+11.0,
+11,
+"22"
+],
+[
+"Guo Hua",
+"Aroeira",
+16.0,
+12,
+"22"
+],
+[
+"Vitor Mateus",
+"ACP Golfe",
+11.0,
+13,
+"21"
+],
+[
+"João Carlos Marques",
+"Sporting Golfe",
+12.0,
+14,
+"21"
+],
+[
+"Jose Leite Pereira",
+"Lisbon SC",
+18.0,
+15,
+"20"
+],
+[
+"Tiago Frazão",
+"Aroeira",
+19.0,
+16,
+"20"
+],
+[
+"Salvador Paulo Rodrigues",
+"Quinta do Peru",
+22.0,
+17,
+"19"
+],
+[
+"Duarte Gouveia",
+"Aroeira",
+15.0,
+18,
+"18"
+],
+[
+"Tiago Trigo Pereira",
+"Aroeira",
+21.0,
+19,
+"18"
+],
+[
+"Manuel Pinto Nogueira",
+"Aroeira",
+13.0,
+20,
+"17"
+],
+[
+"Luiz de Oliveira",
+"Engenheiros",
+14.0,
+21,
+"17"
+],
+[
+"Nélson Afonso",
+"Aroeira",
+22.0,
+22,
+"17"
+],
+[
+"Marco Ferro",
+"Aroeira",
+23.0,
+23,
+"16"
+],
+[
+"Nuno Machado",
+"Clube Benfica",
+15.0,
+24,
+"16"
+],
+[
+"César Gomes",
+"Aroeira",
+21.0,
+25,
+"15"
+],
+[
+"Manuel Ortigao",
+"Tróia",
+24.0,
+26,
+"14"
+],
+[
+"João Mascarenhas",
+"Aroeira",
+16.0,
+27,
+"14"
+],
+[
+"Gregório Cabo",
+"Aroeira",
+14.0,
+28,
+"13"
+],
+[
+"Fernando Costa Marques",
+"Tróia",
+16.0,
+29,
+"12"
+],
+[
+"Francisco Sn Oliveira",
+"Aroeira",
+21.0,
+30,
+"11"
+],
+[
+"Wujie Chen",
+"Aroeira",
+17.0,
+31,
+"10"
+],
+[
+"Maria Beatriz de Candolle",
+"Aroeira",
+13.0,
+32,
+"9"
+],
+[
+"Maria Gomes",
+"Aroeira",
+29.0,
+33,
+"8"
+],
+[
+"Hanping Lin",
+"Aroeira",
+22.0,
+34,
+"8"
+],
+[
+"José António Alves Rodrigues",
+"Aroeira",
+20.0,
+35,
+"7"
+],
+[
+"Yan Tien Kie",
+"Aroeira",
+28.0,
+36,
+"6"
+],
+[
+"Tianbiao Lin",
+"Aroeira",
+25.0,
+37,
+"6"
+],
+[
+"Man Ye",
+"Aroeira",
+28.0,
+38,
+"4"
+],
+[
+"Maria de Lurdes Moita Pereira",
+"Aroeira",
+31.0,
+39,
+"3"
+],
+[
+"Manuel Pereira",
+"Aroeira",
+34.0,
+40,
+"1"
+],
+[
+"Fernando Velasco",
+"Aroeira",
+20.0,
+null,
+"ND"
+],
+[
+"Isabel Maria G. Almada Correia",
+"Aroeira",
+23.0,
+null,
+"ND"
+],
+[
+"José Joaquim Romão",
+"Aroeira",
+22.0,
+null,
+"ND"
+],
+[
+"Carlos Braz Correia",
+"Aroeira",
+22.0,
+null,
+"ND"
+],
+[
+"Paulo de Lima Correia",
+"Aroeira",
+21.0,
+null,
+"NS"
+],
+[
+"Miguel Ferreira Maduro",
+"Aroeira",
+17.0,
+null,
+"NS"
+]
+]
+},
+{
+"id": "om26-07",
+"nome": "7ª prova Ordem de Mérito",
+"campo": "PGA Aroeira No.1",
+"data": "2026-07-12",
+"tipo": "om",
+"formato": "Stableford gross 18 buracos",
+"voltas": 1,
+"conta": [
+"geral",
+"mid",
+"sen"
+],
+"field": [
+[
+"Marcelo Guedes",
+"Aroeira",
+1.0,
+1,
+"38"
+],
+[
+"Christophe Becker",
+"Aroeira",
+3.0,
+2,
+"33"
+],
+[
+"Joao Henrique Almeida",
+"Aroeira",
+2.0,
+3,
+"32"
+],
+[
+"António Moita",
+"ACP Golfe",
+5.0,
+4,
+"28"
+],
+[
+"Henrique Jardim",
+"Aroeira",
+5.0,
+5,
+"28"
+],
+[
+"Gregório Cabo",
+"Aroeira",
+15.0,
+6,
+"26"
+],
+[
+"Miguel Ferreira Maduro",
+"Aroeira",
+15.0,
+7,
+"26"
+],
+[
+"Mark Simon Richards",
+"Aroeira",
+5.0,
+8,
+"25"
+],
+[
+"Byron Porter",
+"Aroeira",
+10.0,
+9,
+"25"
+],
+[
+"João Carlos Marques",
+"Sporting Golfe",
+12.0,
+10,
+"25"
+],
+[
+"Sergio Garcia Leanizbarrutia",
+"Aroeira",
+8.0,
+11,
+"24"
+],
+[
+"Eoghan Gilbert",
+"Aroeira",
+8.0,
+12,
+"24"
+],
+[
+"David Carvalho Morais",
+"Aroeira",
+10.0,
+13,
+"23"
+],
+[
+"Vitor Nóbrega",
+"Xira Golfe",
+6.0,
+14,
+"23"
+],
+[
+"Carlos Alberto Guerreiro",
+"Aroeira",
+13.0,
+15,
+"23"
+],
+[
+"Joel Rodrigues",
+"Aroeira",
+15.0,
+16,
+"23"
+],
+[
+"Manuel Nobre",
+"Aroeira",
+11.0,
+17,
+"22"
+],
+[
+"Tiago Frazão",
+"Aroeira",
+18.0,
+18,
+"22"
+],
+[
+"António Pratas",
+"Aroeira",
+17.0,
+19,
+"21"
+],
+[
+"Manuel Pinto Nogueira",
+"Aroeira",
+13.0,
+20,
+"21"
+],
+[
+"Rui Carreira",
+"Aroeira",
+11.0,
+21,
+"21"
+],
+[
+"Pedro Daniel Ferreira",
+"Aroeira",
+13.0,
+22,
+"20"
+],
+[
+"Tomás Trigo Pereira",
+"Aroeira",
+7.0,
+23,
+"20"
+],
+[
+"Wujie Chen",
+"Aroeira",
+17.0,
+24,
+"20"
+],
+[
+"João Mascarenhas",
+"Aroeira",
+16.0,
+25,
+"20"
+],
+[
+"Patrick Allen",
+"Aroeira",
+17.0,
+26,
+"20"
+],
+[
+"Ursula Zenker",
+"Aroeira",
+15.0,
+27,
+"19"
+],
+[
+"Eurico Santos",
+"Aroeira",
+17.0,
+28,
+"18"
+],
+[
+"She Jianjun",
+"Aroeira",
+13.0,
+29,
+"18"
+],
+[
+"Guilherme Soares",
+"Xira Golfe",
+16.0,
+30,
+"18"
+],
+[
+"Salvador Paulo Rodrigues",
+"Quinta do Peru",
+16.0,
+31,
+"17"
+],
+[
+"Duarte Gouveia",
+"Aroeira",
+14.0,
+32,
+"17"
+],
+[
+"César Gomes",
+"Aroeira",
+20.0,
+33,
+"16"
+],
+[
+"Aelson Caldeira",
+"Aroeira",
+26.0,
+34,
+"16"
+],
+[
+"Pedro Damasceno de Almeida",
+"Aroeira",
+27.0,
+35,
+"16"
+],
+[
+"Tianbiao Lin",
+"Aroeira",
+24.0,
+36,
+"16"
+],
+[
+"Carlos Braz Correia",
+"Aroeira",
+21.0,
+37,
+"15"
+],
+[
+"Carlos Branquinho",
+"Economistas",
+22.0,
+38,
+"15"
+],
+[
+"Tiago Trigo Pereira",
+"Aroeira",
+20.0,
+39,
+"15"
+],
+[
+"Fernando Silva Almeida",
+"Engenheiros",
+22.0,
+40,
+"15"
+],
+[
+"Nuno Miguel Santos",
+"Aroeira",
+15.0,
+41,
+"15"
+],
+[
+"Fernando Costa Marques",
+"Tróia",
+16.0,
+42,
+"14"
+],
+[
+"José Sá da Costa",
+"Xira Golfe",
+19.0,
+43,
+"13"
+],
+[
+"Marco Ferro",
+"Aroeira",
+22.0,
+44,
+"13"
+],
+[
+"José Lino Dores",
+"El Bicho C.G.",
+21.0,
+45,
+"13"
+],
+[
+"David Cabral Fernandes",
+"Aroeira",
+23.0,
+46,
+"12"
+],
+[
+"Xu Wu",
+"Aroeira",
+27.0,
+47,
+"12"
+],
+[
+"Fernando Gomes",
+"Aroeira",
+27.0,
+48,
+"12"
+],
+[
+"Changlong Zhu",
+"Aroeira",
+34.0,
+49,
+"11"
+],
+[
+"Fernando Velasco",
+"Aroeira",
+20.0,
+50,
+"11"
+],
+[
+"Manuel Ortigao",
+"Tróia",
+23.0,
+51,
+"10"
+],
+[
+"Manuel Caldeira de Ordaz",
+"Xira Golfe",
+23.0,
+52,
+"10"
+],
+[
+"Barbara Polzot",
+"Aroeira",
+21.0,
+53,
+"9"
+],
+[
+"Manuel Pereira",
+"Aroeira",
+33.0,
+54,
+"8"
+],
+[
+"Maria Beatriz de Candolle",
+"Aroeira",
+19.0,
+55,
+"8"
+],
+[
+"Ruan Gaohua",
+"Aroeira",
+23.0,
+56,
+"8"
+],
+[
+"Yan Tien Kie",
+"Aroeira",
+28.0,
+57,
+"7"
+],
+[
+"Maria Gomes",
+"Aroeira",
+31.0,
+58,
+"7"
+],
+[
+"Luis Martins dos Santos",
+"Aroeira",
+30.0,
+59,
+"6"
+],
+[
+"Jin Jiaqing",
+"Aroeira",
+37.0,
+60,
+"5"
+],
+[
+"Maria de Lurdes Moita Pereira",
+"Aroeira",
+35.0,
+61,
+"2"
+],
+[
+"Lai Xu",
+"Aroeira",
+32.0,
+null,
+"ND"
+],
+[
+"António Sá",
+"Tróia",
+12.0,
+null,
+"NS"
+],
+[
+"Bashir Vakil",
+"Millennium BCP",
+29.0,
+null,
+"NS"
+]
+]
+},
+{
+"id": "om26-08",
+"nome": "8ª prova Ordem de Mérito",
+"campo": "PGA Aroeira No.2",
+"data": "2026-09-27",
+"tipo": "om",
+"formato": "Stableford gross 18 buracos",
+"voltas": 1,
+"conta": [
+"geral",
+"mid",
+"sen"
+],
+"field": [
+[
+"Tiago Costa",
+"Aroeira",
+0.0,
+1,
+"37"
+],
+[
+"Joao Henrique Almeida",
+"Aroeira",
+3.0,
+2,
+"36"
+],
+[
+"Bruno Rosendo",
+"Aroeira",
+1.0,
+3,
+"33"
+],
+[
+"Christophe Becker",
+"Aroeira",
+3.0,
+4,
+"32"
+],
+[
+"Marcelo Guedes",
+"Aroeira",
+-1.0,
+5,
+"31"
+],
+[
+"Sérgio Pereira",
+"Aroeira",
+2.0,
+6,
+"31"
+],
+[
+"Henrique Jardim",
+"Aroeira",
+3.0,
+7,
+"27"
+],
+[
+"Ana Basilio dos Santos",
+"ACP Golfe",
+3.0,
+8,
+"27"
+],
+[
+"Gregório Cabo",
+"Aroeira",
+14.0,
+9,
+"26"
+],
+[
+"José Afonso Lopes",
+"Aroeira",
+7.0,
+10,
+"26"
+],
+[
+"Bernardo L S F Figueiredo",
+"Aroeira",
+10.0,
+11,
+"25"
+],
+[
+"Mark Simon Richards",
+"Aroeira",
+4.0,
+12,
+"24"
+],
+[
+"Byron Porter",
+"Aroeira",
+9.0,
+13,
+"24"
+],
+[
+"Ana Paula Saúde",
+"Tróia",
+6.0,
+14,
+"24"
+],
+[
+"João Carlos Marques",
+"Sporting Golfe",
+13.0,
+15,
+"23"
+],
+[
+"Manuel Nobre",
+"Aroeira",
+12.0,
+16,
+"23"
+],
+[
+"Joel Rodrigues",
+"Aroeira",
+14.0,
+17,
+"22"
+],
+[
+"Pedro Caria",
+"Lisbon SC",
+15.0,
+18,
+"22"
+],
+[
+"Emile Paul Erens",
+"Aroeira",
+12.0,
+19,
+"21"
+],
+[
+"Eoghan Gilbert",
+"Aroeira",
+9.0,
+20,
+"21"
+],
+[
+"Marco Ferro",
+"Aroeira",
+23.0,
+21,
+"21"
+],
+[
+"António Rebelo Campos",
+"Aroeira",
+8.0,
+22,
+"20"
+],
+[
+"Pedro Damasceno de Almeida",
+"Aroeira",
+25.0,
+23,
+"20"
+],
+[
+"David Carvalho Morais",
+"Aroeira",
+11.0,
+24,
+"20"
+],
+[
+"Vitor Mateus",
+"ACP Golfe",
+13.0,
+25,
+"19"
+],
+[
+"Wen Ta Chien",
+"Aroeira",
+28.0,
+26,
+"18"
+],
+[
+"Carlos Alberto Guerreiro",
+"Aroeira",
+13.0,
+27,
+"18"
+],
+[
+"António Costa",
+"Aroeira",
+18.0,
+28,
+"18"
+],
+[
+"Fernando Velasco",
+"Aroeira",
+20.0,
+29,
+"18"
+],
+[
+"Paulo de Lima Correia",
+"Aroeira",
+21.0,
+30,
+"17"
+],
+[
+"Nélson Afonso",
+"Aroeira",
+21.0,
+31,
+"17"
+],
+[
+"Patrick Allen",
+"Aroeira",
+14.0,
+32,
+"16"
+],
+[
+"Pedro Barbosa",
+"ACP Golfe",
+18.0,
+33,
+"16"
+],
+[
+"Rui Carreira",
+"Aroeira",
+12.0,
+34,
+"16"
+],
+[
+"Michel Zelig Sherman",
+"Aroeira",
+15.0,
+35,
+"15"
+],
+[
+"Carlos Monteiro",
+"ACP Golfe",
+21.0,
+36,
+"15"
+],
+[
+"Tomás Monteiro",
+"ACP Golfe",
+25.0,
+37,
+"15"
+],
+[
+"Carlos Braz Correia",
+"Aroeira",
+22.0,
+38,
+"15"
+],
+[
+"Jose Leite Pereira",
+"Lisbon SC",
+17.0,
+39,
+"14"
+],
+[
+"César Gomes",
+"Aroeira",
+20.0,
+40,
+"14"
+],
+[
+"Tiago Trigo Pereira",
+"Aroeira",
+20.0,
+41,
+"14"
+],
+[
+"Tiago Frazão",
+"Aroeira",
+18.0,
+42,
+"13"
+],
+[
+"David Cabral Fernandes",
+"Aroeira",
+24.0,
+43,
+"12"
+],
+[
+"João Soares",
+"Lisbon SC",
+23.0,
+44,
+"12"
+],
+[
+"Henrique Barata Mota",
+"Engenheiros",
+26.0,
+45,
+"11"
+],
+[
+"Carlos Cortês",
+"Aroeira",
+17.0,
+46,
+"11"
+],
+[
+"Barbara Polzot",
+"Aroeira",
+18.0,
+47,
+"10"
+],
+[
+"José Freire",
+"Xira Golfe",
+22.0,
+48,
+"10"
+],
+[
+"João Paulo Rosa",
+"Aroeira",
+17.0,
+49,
+"9"
+],
+[
+"Bashir Vakil",
+"Millennium BCP",
+30.0,
+50,
+"9"
+],
+[
+"Manuel Ortigao",
+"Tróia",
+24.0,
+51,
+"8"
+],
+[
+"Huang Pinxin",
+"Internacional",
+29.0,
+52,
+"7"
+],
+[
+"Fernando Gomes",
+"Aroeira",
+27.0,
+53,
+"6"
+],
+[
+"Manuel Pereira",
+"Aroeira",
+35.0,
+54,
+"5"
+],
+[
+"Maria Gomes",
+"Aroeira",
+26.0,
+55,
+"5"
+],
+[
+"Jin Jiaqing",
+"Aroeira",
+38.0,
+56,
+"5"
+],
+[
+"Maria de Lurdes Moita Pereira",
+"Aroeira",
+31.0,
+57,
+"1"
+],
+[
+"Luis Santos",
+"Penha Longa",
+26.0,
+null,
+"ND"
+],
+[
+"Isabel Maria G. Almada Correia",
+"Aroeira",
+23.0,
+null,
+"ND"
+],
+[
+"Nuno Machado",
+"Clube Benfica",
+14.0,
+null,
+"ND"
+],
+[
+"Tomé Matos Lopes",
+"Aroeira",
+18.0,
+null,
+"ND"
+],
+[
+"Wujie Chen",
+"Aroeira",
+17.0,
+null,
+"ND"
+],
+[
+"Vince Duysters",
+"Aroeira",
+11.0,
+null,
+"ND"
+],
+[
+"Luis Martins dos Santos",
+"Aroeira",
+31.0,
+null,
+"ND"
+],
+[
+"João Nogueira da Rocha",
+"Aroeira",
+10.0,
+null,
+"NS"
+],
+[
+"Manuel Pinto Nogueira",
+"Aroeira",
+14.0,
+null,
+"NS"
+],
+[
+"Ruan Gaohua",
+"Aroeira",
+24.0,
+null,
+"NS"
+],
+[
+"Francisco Sn Oliveira",
+"Aroeira",
+21.0,
+null,
+"NS"
+],
+[
+"João Mascarenhas",
+"Aroeira",
+17.0,
+null,
+"NS"
+]
+]
+},
+{
+"id": "om26-09",
+"nome": "9ª prova Ordem de Mérito",
+"campo": "PGA Aroeira No.1",
+"data": "2026-10-18",
+"tipo": "om",
+"formato": "Stableford gross 18 buracos",
+"voltas": 1,
+"conta": [
+"geral",
+"mid",
+"sen"
+],
+"field": [
+[
+"Tiago Costa",
+"Aroeira",
+-1.0,
+1,
+"34"
+],
+[
+"Joao Henrique Almeida",
+"Aroeira",
+3.0,
+2,
+"32"
+],
+[
+"Henrique Jardim",
+"Aroeira",
+3.0,
+3,
+"29"
+],
+[
+"Joao Neto Santos",
+"Tróia",
+5.0,
+4,
+"29"
+],
+[
+"Sérgio Pereira",
+"Aroeira",
+2.0,
+5,
+"29"
+],
+[
+"Ana Basilio dos Santos",
+"ACP Golfe",
+7.0,
+6,
+"27"
+],
+[
+"José Afonso Lopes",
+"Aroeira",
+6.0,
+7,
+"26"
+],
+[
+"João Nogueira da Rocha",
+"Aroeira",
+9.0,
+8,
+"25"
+],
+[
+"Miguel Ferreira Maduro",
+"Aroeira",
+14.0,
+9,
+"23"
+],
+[
+"António Sá",
+"Tróia",
+12.0,
+10,
+"23"
+],
+[
+"Manuel Nobre",
+"Aroeira",
+11.0,
+11,
+"23"
+],
+[
+"Bernardo L S F Figueiredo",
+"Aroeira",
+9.0,
+12,
+"22"
+],
+[
+"João Carlos Marques",
+"Sporting Golfe",
+11.0,
+13,
+"22"
+],
+[
+"Manuel Pinto Nogueira",
+"Aroeira",
+13.0,
+14,
+"21"
+],
+[
+"Tiago Rebelo de Almeida",
+"Belas",
+7.0,
+15,
+"21"
+],
+[
+"António Pratas",
+"Aroeira",
+17.0,
+16,
+"19"
+],
+[
+"Guilherme Soares",
+"Xira Golfe",
+16.0,
+17,
+"19"
+],
+[
+"Marco Ferro",
+"Aroeira",
+21.0,
+18,
+"18"
+],
+[
+"António Rebelo Campos",
+"Aroeira",
+8.0,
+19,
+"18"
+],
+[
+"César Gomes",
+"Aroeira",
+20.0,
+20,
+"18"
+],
+[
+"Ana Paula Saúde",
+"Tróia",
+9.0,
+21,
+"18"
+],
+[
+"João Paulo Rosa",
+"Aroeira",
+16.0,
+22,
+"17"
+],
+[
+"Duarte Gouveia",
+"Aroeira",
+14.0,
+23,
+"17"
+],
+[
+"Pedro Damasceno de Almeida",
+"Aroeira",
+18.0,
+24,
+"16"
+],
+[
+"Nicholas Rudall",
+"Aroeira",
+15.0,
+25,
+"16"
+],
+[
+"Carlos Monteiro",
+"ACP Golfe",
+20.0,
+26,
+"16"
+],
+[
+"Gregório Cabo",
+"Aroeira",
+13.0,
+27,
+"16"
+],
+[
+"Salvador Paulo Rodrigues",
+"Quinta do Peru",
+16.0,
+28,
+"16"
+],
+[
+"Tianbiao Lin",
+"Aroeira",
+23.0,
+29,
+"16"
+],
+[
+"Ricardo Lúcio",
+"Aroeira",
+19.0,
+30,
+"15"
+],
+[
+"Vitor Mateus",
+"ACP Golfe",
+12.0,
+31,
+"15"
+],
+[
+"João Mascarenhas",
+"Aroeira",
+16.0,
+32,
+"15"
+],
+[
+"Anibal Graça",
+"Aroeira",
+17.0,
+33,
+"15"
+],
+[
+"Wujie Chen",
+"Aroeira",
+17.0,
+34,
+"14"
+],
+[
+"Pedro Daniel Ferreira",
+"Aroeira",
+13.0,
+35,
+"14"
+],
+[
+"Tiago Frazão",
+"Aroeira",
+18.0,
+36,
+"14"
+],
+[
+"Fernando Costa Marques",
+"Tróia",
+17.0,
+37,
+"13"
+],
+[
+"Nélson Afonso",
+"Aroeira",
+20.0,
+38,
+"13"
+],
+[
+"António Costa",
+"Aroeira",
+18.0,
+39,
+"12"
+],
+[
+"Bashir Vakil",
+"Millennium BCP",
+29.0,
+40,
+"11"
+],
+[
+"Joelle Santos",
+"Aroeira",
+20.0,
+41,
+"11"
+],
+[
+"José Freire",
+"Xira Golfe",
+21.0,
+42,
+"10"
+],
+[
+"José António Alves Rodrigues",
+"Aroeira",
+21.0,
+43,
+"10"
+],
+[
+"Teresa Dekoster",
+"Aroeira",
+17.0,
+44,
+"10"
+],
+[
+"Tiago Trigo Pereira",
+"Aroeira",
+20.0,
+45,
+"10"
+],
+[
+"Aelson Caldeira",
+"Aroeira",
+25.0,
+46,
+"9"
+],
+[
+"Arminda Gil Detering",
+"Engenheiros",
+27.0,
+47,
+"9"
+],
+[
+"Henrique Barata Mota",
+"Engenheiros",
+25.0,
+48,
+"8"
+],
+[
+"Wen Ta Chien",
+"Aroeira",
+26.0,
+49,
+"8"
+],
+[
+"Ruan Gaohua",
+"Aroeira",
+23.0,
+50,
+"8"
+],
+[
+"Fernando Silva Almeida",
+"Engenheiros",
+22.0,
+51,
+"7"
+],
+[
+"Jean Claude Dekoster",
+"Aroeira",
+31.0,
+52,
+"6"
+],
+[
+"Carlos Branquinho",
+"Economistas",
+21.0,
+53,
+"5"
+],
+[
+"Yan Tien Kie",
+"Aroeira",
+30.0,
+54,
+"5"
+],
+[
+"Tomás Monteiro",
+"ACP Golfe",
+25.0,
+55,
+"4"
+],
+[
+"Barbara Polzot",
+"Aroeira",
+22.0,
+56,
+"4"
+],
+[
+"Maria Gomes",
+"Aroeira",
+30.0,
+57,
+"4"
+],
+[
+"Maria de Lurdes Moita Pereira",
+"Aroeira",
+35.0,
+58,
+"4"
+],
+[
+"Manuel Pereira",
+"Aroeira",
+34.0,
+59,
+"4"
+],
+[
+"Man Ye",
+"Aroeira",
+32.0,
+60,
+"2"
+],
+[
+"Luis Martins dos Santos",
+"Aroeira",
+30.0,
+null,
+"ND"
+],
+[
+"Vasco Patrício",
+"Aroeira",
+5.0,
+null,
+"ND"
+],
+[
+"Carlos Braz Correia",
+"Aroeira",
+21.0,
+null,
+"ND"
+],
+[
+"Fernando Velasco",
+"Aroeira",
+19.0,
+null,
+"ND"
+],
+[
+"Vitor Manuel C. Saramago",
+"Aroeira",
+12.0,
+null,
+"ND"
+],
+[
+"Patrick Allen",
+"Aroeira",
+12.0,
+null,
+"ND"
+],
+[
+"David Carvalho Morais",
+"Aroeira",
+11.0,
+null,
+"ND"
+],
+[
+"David Cabral Fernandes",
+"Aroeira",
+23.0,
+null,
+"NS"
+],
+[
+"Jin Jiaqing",
+"Aroeira",
+37.0,
+null,
+"NS"
+]
+]
 }
 ],
 "atualizado": "2026-12-06",
-"versao": 4,
+"versao": 5,
 "provas": {
 "geral": {
 "nome": "Interclubes Nacional",

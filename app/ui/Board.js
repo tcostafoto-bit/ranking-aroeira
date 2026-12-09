@@ -2,7 +2,12 @@
 import { useState, Fragment } from 'react';
 import { CATS, hfmt } from '@/lib/ranking';
 
-const curto = (n) => n.replace(/^\d+[ºª]\s*(prova\s*)?/i, '').replace('Circuito ', '').replace('Torneio do ', '');
+const curto = (n) => {
+  const m = n.match(/^(\d+)[ºª]\s*(?:prova\s*)?(.*)$/i);
+  if (m && /ordem de m/i.test(m[2])) return 'OM ' + m[1];
+  if (m && /s[ée]nior aroeira|cca/i.test(m[2])) return 'Sén ' + m[1];
+  return n.replace(/^\d+[ºª]\s*(prova\s*)?/i, '').replace('Circuito ', '').replace('Torneio do ', '');
+};
 
 export function Equipa({ cv, equipa }) {
   if (!cv) return null;
