@@ -1,4 +1,5 @@
 import { CATS, FDS_FECHO, fechoDe } from '@/lib/ranking';
+import { Nav } from '@/app/ui/Epoca';
 import { ANO, GRUPOS, PROVAS, INCERTO, REGRAS, REGRAS_COMUNS } from '@/lib/calendario2027';
 
 export const metadata = { title: `Calendário FPG ${ANO} · Aroeira Equipas` };
@@ -22,10 +23,7 @@ export default function Calendario() {
 
   return (
     <>
-      <nav className="nav"><div className="wrap">
-        <b>Aroeira · Equipas</b>
-        <a href="/#ranking">Ranking</a><a href="/#torneios">Torneios</a><a href="/calendario" aria-current="page">Calendário {ANO}</a><a href="/#como">Como funciona</a><a href="/admin">Backoffice</a>
-      </div></nav>
+      <Nav atual="cal" />
       <header className="hero band"><div className="wrap">
         <h1>Calendário FPG {ANO}</h1>
         <p>As provas da Federação que interessam às equipas da Aroeira: as três provas de equipa, os circuitos que contam para o ranking e os campeonatos nacionais. Cada ranking fecha no fim do {FDS_FECHO}.º fim de semana antes da sua prova de equipa.</p>
@@ -126,7 +124,7 @@ export default function Calendario() {
       <section className="band"><div className="wrap">
         <h2>O que ainda está por confirmar</h2>
         <ul style={{ maxWidth: '75ch', paddingLeft: 20 }}>{INCERTO.map((t, i) => <li key={i} style={{ marginBottom: 8 }}>{t}</li>)}</ul>
-        <p className="note" style={{ padding: 0 }}>Fonte: calendário de competições da FPG (competicoes.fpg.pt), lido a 10/12/2026. Ficam de fora as provas de jovens, femininas, Drive e Pitch &amp; Putt. O ranking no site continua a simular a época 2026; as datas de 2027 entram quando forem mudadas no backoffice (Convocatórias).</p>
+        <p className="note" style={{ padding: 0 }}>Fonte: calendário de competições da FPG (competicoes.fpg.pt), lido a 10/12/2026. Ficam de fora as provas de jovens, femininas, Drive e Pitch &amp; Putt. O ranking no site já é o de 2027, com as datas destas provas nas Convocatórias.</p>
       </div></section>
     </>
   );

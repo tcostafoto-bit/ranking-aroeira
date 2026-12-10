@@ -459,6 +459,31 @@
 "lista": true
 }
 },
+"torneios": [],
+"atualizado": "2026-12-06",
+"versao": 13,
+"provas": {
+"geral": {
+"nome": "Nacional de Clubes Solverde 2027 (Oporto)",
+"data": "2027-09-08",
+"indisp": [],
+"wild": []
+},
+"mid": {
+"nome": "Nacional de Clubes Mid-Amateur 2027 (Penina)",
+"data": "2027-06-05",
+"indisp": [],
+"wild": []
+},
+"sen": {
+"nome": "Nacional de Clubes Seniores 2027 (Estela)",
+"data": "2027-04-24",
+"indisp": [],
+"wild": []
+}
+},
+"arquivo": {
+"2026": {
 "torneios": [
 {
 "id": "aqua",
@@ -13933,8 +13958,6 @@ null,
 ]
 }
 ],
-"atualizado": "2026-12-06",
-"versao": 12,
 "provas": {
 "geral": {
 "nome": "Nacional de Clubes 2026 (Pinhal)",
@@ -13955,4 +13978,7 @@ null,
 "wild": []
 }
 }
+}
+},
+"epoca": 2027
 }
