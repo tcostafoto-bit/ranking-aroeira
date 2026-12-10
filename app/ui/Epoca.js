@@ -27,6 +27,13 @@ export function Nav({ atual }) {
   );
 }
 
+// 3 torneios de exemplo: o field mais forte, um médio e o mais fraco
+const tres = (rr) => {
+  const o = [...rr.torneios].sort((a, b) => b.sof - a.sof);
+  const sel = o.length <= 3 ? o : [o[0], o[Math.floor(o.length / 2)], o[o.length - 1]];
+  return { ...rr, torneios: sel };
+};
+
 export default function Epoca({ data, arquivo, exemplo }) {
   const r = calcular(data);
   const conv = Object.fromEntries(Object.keys(CATS).map((c) => [c, convocatoria(data, r, c)]));
@@ -34,7 +41,7 @@ export default function Epoca({ data, arquivo, exemplo }) {
   const nJog = Object.values(r.rankings).reduce((s, R) => { for (const x of R.rows) s.add(x.k); return s; }, new Set()).size;
   const upd = new Date(data.atualizado || Date.now()).toLocaleDateString('pt-PT', { day: 'numeric', month: 'long', year: 'numeric' });
   const ano = data.epoca || 2027;
-  const rex = exemplo ? calcular(exemplo) : r;
+  const rex = exemplo ? tres(calcular(exemplo)) : r;
   return (
     <>
       <Nav atual={arquivo ? '2026' : 'home'} />
@@ -65,7 +72,7 @@ export default function Epoca({ data, arquivo, exemplo }) {
         </div></section>
       )}
       <section className="band" id="como"><div className="wrap">
-        {exemplo && <p className="note" style={{ padding: '0 0 10px' }}>Ainda não há torneios em {ano}: os exemplos abaixo usam os torneios de 2026.</p>}
+        {exemplo && <p className="note" style={{ padding: '0 0 10px' }}>Ainda não há torneios em {ano}: os exemplos abaixo usam três torneios de 2026: um field forte, um médio e um fraco.</p>}
         <Explicacao r={rex} params={data.params} />
       </div></section>
       <footer className="foot"><div className="wrap"><Marca /><span><b>Aroeira · Equipas</b> Dados das classificações e listas de inscritos da FPG. Atualizado a {upd}.</span></div></footer>
