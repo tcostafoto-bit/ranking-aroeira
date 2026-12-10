@@ -8,14 +8,8 @@ export const epoca2026 = (data) => {
   return a ? { ...data, torneios: a.torneios, provas: a.provas, epoca: 2026 } : null;
 };
 
-export function Marca() {
-  return (
-    <svg className="marca" viewBox="0 0 24 28" width="22" height="26" aria-hidden="true" focusable="false">
-      <path d="M5 2v24" stroke="currentColor" strokeWidth="2" strokeLinecap="square" fill="none" />
-      <path d="M5 3l14 5-14 5z" fill="var(--red)" />
-      <ellipse cx="5" cy="26" rx="4" ry="1.6" fill="var(--taupe)" />
-    </svg>
-  );
+export function Marca({ h = 36 }) {
+  return <img className="marca" src="/logo-pga-aroeira.png" alt="PGA Aroeira Lisboa" width={Math.round(h * 3.6)} height={h} />;
 }
 
 export function Nav({ atual }) {
@@ -24,7 +18,7 @@ export function Nav({ atual }) {
     <nav className="nav" aria-label="Principal"><div className="wrap">
       <a href="/" className="brand">
         <Marca />
-        <span><b>Aroeira</b><i>Equipas · Ranking</i></span>
+        <span><b>Equipas</b><i>Ranking de seleção</i></span>
       </a>
       <div className="links">
         {l('/#ranking', 'Ranking 2027', 'home')}{l('/calendario', 'Calendário 2027', 'cal')}{l('/epoca-2026', 'Época 2026', '2026')}{l('/#como', 'Como funciona')}{l('/admin', 'Backoffice', 'admin')}

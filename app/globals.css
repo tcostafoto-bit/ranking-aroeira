@@ -17,7 +17,8 @@ a{color:inherit}
 .nav{position:sticky;top:0;z-index:5;background:var(--night);color:#fff;border-bottom:3px solid var(--green)}
 .nav .wrap{display:flex;flex-wrap:wrap;gap:0 24px;align-items:center;justify-content:space-between;padding:0 max(5vw,16px)}
 .brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:#fff;min-height:56px}
-.brand span{display:flex;flex-direction:column;gap:3px}
+.brand .marca{display:block;height:36px;width:auto}
+.brand span{display:flex;flex-direction:column;gap:3px;padding-left:14px;border-left:1px solid #ffffff40}
 .brand b{font:800 18px/1 var(--f-text),sans-serif;font-stretch:125%;letter-spacing:.06em;text-transform:uppercase}
 .brand i{font:600 10px/1 var(--f-text),sans-serif;font-style:normal;font-stretch:125%;letter-spacing:.18em;text-transform:uppercase;color:var(--taupe)}
 .marca{flex:none;color:#fff}
@@ -155,7 +156,7 @@ textarea{width:100%;min-height:160px;font:13px/1.4 ui-monospace,monospace}
 .foot{background:var(--night);color:#a8a198;border-top:3px solid var(--green);padding:28px max(5vw,16px);font:600 11px/1.6 var(--f-text),sans-serif;letter-spacing:.08em;text-transform:uppercase}
 .foot .wrap{display:flex;gap:14px;align-items:center}
 .foot b{display:block;color:#fff;font-stretch:125%;font-weight:800;letter-spacing:.1em;margin-bottom:2px}
-.foot .marca{color:#fff}
+.foot .marca{display:block;height:30px;width:auto;flex:none}
 @media(max-width:600px){table{font-size:13px}td,th{padding-left:4px;padding-right:4px}td.pos{font-size:18px}}
 /* calendar */
 .tl{min-width:860px;padding:10px 14px 4px}
