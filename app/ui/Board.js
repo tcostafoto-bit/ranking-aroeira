@@ -73,7 +73,8 @@ export default function Board({ r, compare, conv }) {
           {' '}Equipa de {REGRAS[cat].equipa} ({R.qual} pelo ranking + {R.wild} wildcard){REGRAS[cat].idade !== 'sem limite de idade' ? `, ${REGRAS[cat].idade}` : ''}, índice máx. {R.hcpMax}. <a href="/calendario">Calendário 2027</a>
         </p>
       )}
-      <Equipa cv={conv?.[cat]} equipa={R.equipa} wild={R.wild} />
+      {R.rows.length > 0 ? <Equipa cv={conv?.[cat]} equipa={R.equipa} wild={R.wild} />
+        : <p className="note">Ainda sem pontos nesta época. A equipa de {R.equipa} sai daqui: {R.qual} pelo ranking + {R.wild} wildcard.</p>}
       <div className="scroll">
         <table>
           <thead><tr>
