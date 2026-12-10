@@ -79,7 +79,7 @@ export default function Board({ r, compare, conv }) {
         <table>
           <thead><tr>
             <th>Pos</th><th className="l">Jogador</th>
-            {ts.map((t) => <th key={t.id} title={t.nome}>{curto(t.nome)}</th>)}
+            <th className="l rcs">Resultados que contam</th><th className="jg">Jogados</th>
             <th>Pontos</th>{other && <th>Outro método</th>}
           </tr></thead>
           <tbody>
@@ -90,30 +90,31 @@ export default function Board({ r, compare, conv }) {
                   <tr className={(R.corte.includes(x.k) ? 'in' : '') + (i === ultimo ? ' cut' : '')} onClick={() => setOpen(open === x.k ? null : x.k)} style={{ cursor: 'pointer' }}>
                     <td className="pos">{x.rank}</td>
                     <td className="l nm">{x.nome}{x.hcpAlto && <span className="tag">índice &gt; {R.hcpMax}: não elegível</span>}{conv?.[cat]?.indisp.includes(x.k) && <span className="tag">indisponível</span>}{conv?.[cat]?.vagas.some((v) => v.tipo === 'wildcard' && v.k === x.k) && <span className="tag wc">wildcard</span>}</td>
-                    {x.res.map((s, j) => (
-                      <td key={j} className={s && s.pts > 0 && !s.conta ? 'off' : s && s.pts === 0 ? 'zero' : ''}>{s ? <>{s.pts > 0 ? s.pts.toFixed(0) : '0'}<small>{s.tied ? 'T' : ''}{s.pos}º{s.sen ? ' sén' : ''}</small></> : ''}</td>
-                    ))}
+                    <td className="l rcs">{x.res.map((s, j) => ({ s, t: ts[j] })).filter(({ s }) => s && s.pts > 0 && s.conta).sort((a, b) => b.s.pts - a.s.pts).map(({ s, t }) => (
+                      <span key={t.id} className="rc" title={t.nome}><b>{s.pts.toFixed(0)}</b>{curto(t.nome)} · {s.tied ? 'T' : ''}{s.pos}º{s.sen ? ' sén' : ''}</span>
+                    ))}</td>
+                    <td className="jg">{x.res.filter(Boolean).length}</td>
                     <td className="tot">{x.total.toFixed(0)}</td>
                     {other && <td style={{ color: d > 0 ? 'var(--green2)' : d < 0 ? 'var(--red)' : '' }}>{other[x.k] ? (d > 0 ? '▲' + d : d < 0 ? '▼' + -d : '=') : ''}</td>}
                   </tr>
                   {open === x.k && (
-                    <tr className="open-d"><td colSpan={ts.length + 3 + (other ? 1 : 0)} className="l" style={{ whiteSpace: 'normal', background: 'var(--tint)' }}>
+                    <tr className="open-d"><td colSpan={5 + (other ? 1 : 0)} className="l" style={{ whiteSpace: 'normal', background: 'var(--tint)' }}>
                       {x.res.map((s, j) => s && (
                         <div key={j}>{ts[j].nome}{s.sen ? ' (classificação sénior)' : ''}: {s.tied ? 'empatado em ' : ''}{s.pos}º lugar num field de força HCP {hfmt(s.sen ? ts[j].sen.heq : ts[j].heq)} → <b>{s.pts > 0 ? s.pts.toFixed(1) + ' pontos' : '0 pontos (abaixo dos lugares que pontuam)'}</b>{s.pts > 0 && !s.conta ? ' (não conta, fora dos melhores resultados)' : ''}</div>
                       ))}
                     </td></tr>
                   )}
                   {i === ultimo && R.rows.length > i + 1 && (
-                    <tr className="cutlbl"><td colSpan={ts.length + 3 + (other ? 1 : 0)}>Linha de corte: os {R.qual} primeiros qualificam-se; {R.wild ? `${R.wild} lugar${R.wild > 1 ? 'es' : ''} da equipa de ${R.equipa} fica${R.wild > 1 ? 'm' : ''} para wildcard` : `equipa de ${R.equipa}`}</td></tr>
+                    <tr className="cutlbl"><td colSpan={5 + (other ? 1 : 0)}>Linha de corte: os {R.qual} primeiros qualificam-se; {R.wild ? `${R.wild} lugar${R.wild > 1 ? 'es' : ''} da equipa de ${R.equipa} fica${R.wild > 1 ? 'm' : ''} para wildcard` : `equipa de ${R.equipa}`}</td></tr>
                   )}
                 </Fragment>
               );
             })}
-            {R.rows.length === 0 && <tr><td className="l" colSpan={4}>Ainda não há resultados nesta categoria.</td></tr>}
+            {R.rows.length === 0 && <tr><td className="l" colSpan={5}>Ainda não há resultados nesta categoria.</td></tr>}
           </tbody>
         </table>
       </div>
-      <p className="note">Os pontos dependem só do lugar em cada torneio e da força desse torneio; o handicap do jogador não dá nem tira pontos. Clica num jogador para ver de onde vêm os pontos. "T" = empatado (mesmo resultado reparte os pontos). Valores riscados ficam fora dos melhores resultados que contam.{other ? ' ▲ / ▼ = lugares que o jogador ganharia ou perderia com o outro método.' : ''}</p>
+      <p className="note">Os pontos dependem só do lugar em cada torneio e da força desse torneio; o handicap do jogador não dá nem tira pontos. Em cada jogador aparecem só os resultados que contam (os melhores da época); clica no nome para ver todos os torneios que jogou. "T" = empatado (mesmo resultado reparte os pontos).{other ? ' ▲ / ▼ = lugares que o jogador ganharia ou perderia com o outro método.' : ''}</p>
     </div>
   );
 }
