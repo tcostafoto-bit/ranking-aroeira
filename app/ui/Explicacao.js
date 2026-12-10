@@ -20,7 +20,7 @@ export default function Explicacao({ r, params: P }) {
     <>
       <p className="eyebrow dk">Método</p>
       <h2>Como funciona: a força do field (SOF)</h2>
-      <p style={{ maxWidth: '72ch', marginTop: 0 }}>SOF quer dizer «strength of field», a força do field. Não interessa só em que lugar ficaste, interessa contra quem jogaste: quanto mais baixos os handicaps do field, mais pontos vale cada lugar. Escolhe um torneio e vê o cálculo passo a passo.</p>
+      <p style={{ maxWidth: '72ch', marginTop: 0 }}>SOF é a força do field. Como num torneio do Tour, não conta só o lugar no leaderboard, conta contra quem o fizeste: um top 5 num field de handicaps baixos vale mais do que ganhar um torneio de clube, e quanto mais forte o field, mais lugares ficam acima do cut que dá pontos. Escolhe um torneio e vê o cálculo passo a passo.</p>
       <div className="ctl">
         <label htmlFor="exT" style={{ fontWeight: 600 }}>Torneio</label>
         <select id="exT" value={t.id} onChange={(e) => setId(e.target.value)}>
