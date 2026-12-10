@@ -1,6 +1,9 @@
 'use client';
 import { useState, Fragment } from 'react';
 import { CATS, hfmt, FDS_FECHO } from '@/lib/ranking';
+import { objetivo, REGRAS } from '@/lib/calendario2027';
+
+const dmy = (s) => s.split('-').reverse().join('/');
 
 const curto = (n) => {
   const m = n.match(/^(\d+)[ºª]\s*(?:prova\s*)?(.*)$/i);
@@ -11,14 +14,14 @@ const curto = (n) => {
   return n.replace(/^\d+[ºª]\s*(prova\s*)?/i, '').replace('Circuito ', '').replace('Torneio do ', '');
 };
 
-export function Equipa({ cv, equipa }) {
+export function Equipa({ cv, equipa, wild = 0 }) {
   if (!cv) return null;
   const abertas = cv.vagas.filter((v) => v.tipo === 'wildcard' && !v.k).length;
   return (
     <div className="equipa">
       <div className="eq-h">
         <h3>{cv.prova}{cv.data ? ' · ' + cv.data.split('-').reverse().join('/') : ''}</h3>
-        <span>{equipa} lugares · {cv.vagas.filter((v) => v.tipo === 'ranking').length} pelo ranking{cv.nWild ? ` · ${cv.nWild} wildcard` : ''}</span>
+        <span>{equipa} lugares: {cv.vagas.filter((v) => v.tipo === 'ranking').length} pelo ranking{cv.nWild ? ` + ${cv.nWild} wildcard` : ''}{wild ? ` (${wild} reservado${wild > 1 ? 's' : ''} à equipa técnica)` : ''}</span>
       </div>
       <div className="slots">
         {cv.vagas.map((v, i) => (
@@ -45,6 +48,7 @@ export default function Board({ r, compare, conv }) {
   const [cat, setCat] = useState('geral');
   const [open, setOpen] = useState(null);
   const R = r.rankings[cat];
+  const ultimo = R.rows.findLastIndex((x) => R.corte.includes(x.k));
   const ts = R.torneios.map((id) => r.torneios.find((t) => t.id === id));
   const other = compare ? Object.fromEntries(compare.rankings[cat].rows.map((x) => [x.k, x.rank])) : null;
   return (
@@ -63,7 +67,13 @@ export default function Board({ r, compare, conv }) {
           {R.depois?.length ? ` ${R.depois.length} torneio(s) posteriores ficam para a próxima prova.` : ''}
         </p>
       )}
-      <Equipa cv={conv?.[cat]} equipa={R.equipa} />
+      {objetivo(cat) && (
+        <p className="note obj">
+          <b>Objetivo 2027:</b> {objetivo(cat).nome} · {objetivo(cat).ini === objetivo(cat).fim ? dmy(objetivo(cat).ini) : `${objetivo(cat).ini.slice(8)}–${dmy(objetivo(cat).fim)}`} · {objetivo(cat).campo}.
+          {' '}Equipa de {REGRAS[cat].equipa} ({R.qual} pelo ranking + {R.wild} wildcard){REGRAS[cat].idade !== 'sem limite de idade' ? `, ${REGRAS[cat].idade}` : ''}, índice máx. {R.hcpMax}. <a href="/calendario">Calendário 2027</a>
+        </p>
+      )}
+      <Equipa cv={conv?.[cat]} equipa={R.equipa} wild={R.wild} />
       <div className="scroll">
         <table>
           <thead><tr>
@@ -76,9 +86,9 @@ export default function Board({ r, compare, conv }) {
               const d = other ? x.rank - (other[x.k] || 0) : 0;
               return (
                 <Fragment key={x.k}>
-                  <tr className={(x.rank <= R.equipa ? 'in' : '') + (i === R.equipa - 1 ? ' cut' : '')} onClick={() => setOpen(open === x.k ? null : x.k)} style={{ cursor: 'pointer' }}>
+                  <tr className={(R.corte.includes(x.k) ? 'in' : '') + (i === ultimo ? ' cut' : '')} onClick={() => setOpen(open === x.k ? null : x.k)} style={{ cursor: 'pointer' }}>
                     <td className="pos">{x.rank}</td>
-                    <td className="l nm">{x.nome}{conv?.[cat]?.indisp.includes(x.k) && <span className="tag">indisponível</span>}{conv?.[cat]?.vagas.some((v) => v.tipo === 'wildcard' && v.k === x.k) && <span className="tag wc">wildcard</span>}</td>
+                    <td className="l nm">{x.nome}{x.hcpAlto && <span className="tag">índice &gt; {R.hcpMax}: não elegível</span>}{conv?.[cat]?.indisp.includes(x.k) && <span className="tag">indisponível</span>}{conv?.[cat]?.vagas.some((v) => v.tipo === 'wildcard' && v.k === x.k) && <span className="tag wc">wildcard</span>}</td>
                     {x.res.map((s, j) => (
                       <td key={j} className={s && s.pts > 0 && !s.conta ? 'off' : s && s.pts === 0 ? 'zero' : ''}>{s ? <>{s.pts > 0 ? s.pts.toFixed(0) : '0'}<small>{s.tied ? 'T' : ''}{s.pos}º{s.sen ? ' sén' : ''}</small></> : ''}</td>
                     ))}
@@ -92,8 +102,8 @@ export default function Board({ r, compare, conv }) {
                       ))}
                     </td></tr>
                   )}
-                  {i === R.equipa - 1 && R.rows.length > R.equipa && (
-                    <tr className="cutlbl"><td colSpan={ts.length + 3 + (other ? 1 : 0)}>Linha de corte: os {R.equipa} primeiros formam a equipa</td></tr>
+                  {i === ultimo && R.rows.length > i + 1 && (
+                    <tr className="cutlbl"><td colSpan={ts.length + 3 + (other ? 1 : 0)}>Linha de corte: os {R.qual} primeiros qualificam-se; {R.wild ? `${R.wild} lugar${R.wild > 1 ? 'es' : ''} da equipa de ${R.equipa} fica${R.wild > 1 ? 'm' : ''} para wildcard` : `equipa de ${R.equipa}`}</td></tr>
                   )}
                 </Fragment>
               );

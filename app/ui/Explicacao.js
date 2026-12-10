@@ -69,7 +69,7 @@ export default function Explicacao({ r, params: P }) {
           <span className="n">4</span>
           <h3>Soma-se no ranking</h3>
           {ex ? <p><b>{ex.nome}</b> ficou em {ex.pos}º neste torneio e levou <b>{ex.pts.toFixed(0)} pontos</b>.{doClube.some((c) => c.pts === 0) ? ` ${doClube.filter((c) => c.pts === 0).length} jogadores da Aroeira ficaram abaixo do ${t.X.sof}º e não pontuaram.` : ''}</p> : <p>Nenhum jogador da Aroeira pontuou aqui.</p>}
-          <p>O handicap do próprio jogador não conta para os pontos: só o lugar que fez. Empates no resultado repartem os pontos (o desempate da federação não conta). Cada jogador soma os seus {P.best} melhores resultados da época. Os primeiros de cada categoria formam a equipa.</p>
+          <p>O handicap do próprio jogador não conta para os pontos: só o lugar que fez. Empates no resultado repartem os pontos (o desempate da federação não conta). Cada jogador soma os seus {P.best} melhores resultados da época. Os primeiros de cada categoria qualificam-se para a equipa, menos um lugar que fica sempre para wildcard escolhido pela equipa técnica (Interclubes e Mid-Amador: 5 + 1; Sénior: 3 + 1). Quem tem índice acima de 19,0 não pode jogar pelo regulamento FPG e não ocupa lugar de qualificado.</p>
           <p style={{ fontSize: 14, color: 'var(--mute)' }}>Assim, um 10º lugar num nacional forte pode valer mais do que ganhar uma prova de clube, e um 30º num torneio fraco não vale nada.</p>
         </div>
       </div>

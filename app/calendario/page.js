@@ -1,5 +1,5 @@
 import { CATS, FDS_FECHO, fechoDe } from '@/lib/ranking';
-import { ANO, GRUPOS, PROVAS, INCERTO } from '@/lib/calendario2027';
+import { ANO, GRUPOS, PROVAS, INCERTO, REGRAS, REGRAS_COMUNS } from '@/lib/calendario2027';
 
 export const metadata = { title: `Calendário FPG ${ANO} · Aroeira Equipas` };
 
@@ -35,6 +35,30 @@ export default function Calendario() {
           ))}
         </div>
       </div></header>
+
+      <section className="band alt" id="equipas"><div className="wrap">
+        <h2>As três provas de equipa</h2>
+        <p style={{ maxWidth: '75ch', marginTop: 0 }}>{REGRAS_COMUNS} A Aroeira reserva 1 lugar de cada equipa para wildcard da equipa técnica; os restantes vão para os primeiros do ranking.</p>
+        <div className="eq3">
+          {equipas.map((p) => {
+            const R = REGRAS[p.cat];
+            return (
+              <div className="panel eq3c" key={p.cat}>
+                <small>{CATS[p.cat]}</small>
+                <h3>{p.nome}</h3>
+                <div className="eq3d">{intervalo(p)}/{ANO} · {p.campo}</div>
+                <div className="eq3n"><b>{R.equipa - 1}</b><span>pelo ranking</span><b>+1</b><span>wildcard</span><b>= {R.equipa}</b><span>jogadores (+{R.suplente} suplente)</span></div>
+                <ul>
+                  <li>Idade: {R.idade}{R.mista ? '; equipas podem ser mistas' : ''}</li>
+                  <li>Formato: {R.formato}</li>
+                  <li>Ranking fecha a {dm(fechos[p.cat])}/{ANO}</li>
+                </ul>
+                <a href={R.url} className="note" style={{ padding: 0 }}>Regulamento FPG 2026 (PDF)</a>
+              </div>
+            );
+          })}
+        </div>
+      </div></section>
 
       <section className="band"><div className="wrap">
         <h2>O ano numa linha</h2>

@@ -84,7 +84,7 @@ function Convocatorias({ data, r, conv, upd }) {
         const lista = r.rankings[c].rows.slice(0, r.rankings[c].equipa + 4);
         return (
           <div className="panel" key={c} style={{ marginBottom: 20 }}>
-            <div className="bar"><h3>{nome}</h3><span className="note" style={{ padding: 0 }}>{r.rankings[c].equipa} lugares (muda em Parâmetros)</span></div>
+            <div className="bar"><h3>{nome}</h3><span className="note" style={{ padding: 0 }}>{r.rankings[c].equipa} lugares: {r.rankings[c].qual} pelo ranking + {r.rankings[c].wild} wildcard (muda em Parâmetros)</span></div>
             <div style={{ padding: 14 }}>
               <div className="form">
                 <div><label htmlFor={'pn' + c}>Nome da prova</label><input id={'pn' + c} type="text" value={P.nome ?? PROVAS[c]} onChange={(e) => pv(c, (x) => (x.nome = e.target.value))} /></div>
@@ -94,8 +94,8 @@ function Convocatorias({ data, r, conv, upd }) {
               <div className="scroll" style={{ marginTop: 12 }}><table>
                 <thead><tr><th>Pos</th><th className="l">Jogador</th><th>Pontos</th><th className="l">Pode jogar?</th></tr></thead>
                 <tbody>{lista.map((x, i) => (
-                  <tr key={x.k} className={i === r.rankings[c].equipa - 1 ? 'cut' : ''}>
-                    <td>{x.rank}</td><td className="l nm">{x.nome}</td><td>{x.total.toFixed(0)}</td>
+                  <tr key={x.k} className={x.k === r.rankings[c].corte.at(-1) ? 'cut' : ''}>
+                    <td>{x.rank}</td><td className="l nm">{x.nome}{x.hcpAlto && <span className="tag">índice &gt; {r.rankings[c].hcpMax}</span>}</td><td>{x.total.toFixed(0)}</td>
                     <td className="l"><label style={{ display: 'inline-flex', gap: 6, alignItems: 'center' }}>
                       <input type="checkbox" checked={!(P.indisp || []).includes(x.k)} onChange={(e) => pv(c, (p) => { p.indisp = (p.indisp || []).filter((k) => k !== x.k); if (!e.target.checked) p.indisp.push(x.k); })} />
                       {(P.indisp || []).includes(x.k) ? 'Indisponível' : 'Disponível'}</label></td>
@@ -116,7 +116,7 @@ function Convocatorias({ data, r, conv, upd }) {
                 </div>
               )}
             </div>
-            <Equipa cv={cv} equipa={r.rankings[c].equipa} />
+            <Equipa cv={cv} equipa={r.rankings[c].equipa} wild={r.rankings[c].wild} />
           </div>
         );
       })}
@@ -166,6 +166,10 @@ function Params({ P, upd }) {
         {Object.entries(CATS).map(([k, v]) => (
           <Num key={k} label={'Tamanho da equipa ' + v} value={P.equipa[k]} onChange={(x) => upd((d) => (d.params.equipa[k] = x))} min={1} max={30} />
         ))}
+        {Object.entries(CATS).map(([k, v]) => (
+          <Num key={'w' + k} label={'Wildcards reservados ' + v} value={P.wild?.[k] ?? 0} onChange={(x) => upd((d) => ((d.params.wild ||= {})[k] = x))} min={0} max={P.equipa[k]} />
+        ))}
+        <Num label="Índice WHS máximo (regulamento FPG)" step={0.1} value={P.hcpMax ?? 19} onChange={(x) => upd((d) => (d.params.hcpMax = x))} min={0} max={54} />
       </div>
     </div>
   );

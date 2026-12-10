@@ -133,3 +133,13 @@ td.zero{color:var(--mute)}
 .cal-d b{font:700 17px/1.1 var(--f-disp),sans-serif}
 .cal-tag{color:var(--green2)!important;font-weight:600}
 .cal-ev.eq .cal-tag{color:var(--red)!important}
+.note.obj{padding:6px 14px 8px;color:var(--ink)}
+.note.obj b{color:var(--red)}
+.eq3{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,18em),1fr));gap:14px;margin-top:14px}
+.eq3c{padding:14px 16px;border-top:4px solid var(--red)}
+.eq3c small{font-weight:600;color:var(--red);font-size:13px}
+.eq3d{color:var(--mute);font-size:14px;margin-top:4px}
+.eq3n{display:grid;grid-template-columns:auto 1fr;gap:0 8px;align-items:baseline;margin:10px 0}
+.eq3n b{font:700 26px/1.1 var(--f-disp),sans-serif;text-align:right}
+.eq3n span{font-size:14px;color:var(--mute)}
+.eq3c ul{margin:0 0 8px;padding-left:18px;font-size:14px}
