@@ -183,8 +183,8 @@ function Importar({ upd }) {
     <details style={{ padding: '0 14px 14px' }}>
       <summary style={{ cursor: 'pointer', fontWeight: 600, minHeight: 32 }}>Importar lista de jogadores (CSV com Nome;Federado;HCP;Escalao;Idade;Sexo)</summary>
       <textarea aria-label="Lista de jogadores" value={txt} onChange={(e) => { setTxt(e.target.value); setRes(null); }} placeholder={'"Nome";"Federado";"HCP";"Escalao";"Idade";"Sexo"\n"Tiago Costa";"5451";"0,4";"MidAmateur";"39";"M"'} />
-      <p className="note" style={{ padding: '6px 0' }}>{lista.length} jogadores lidos. O escalão é calculado pela idade: 50+ Sénior, 25+ Mid, abaixo Geral. O HCP da lista passa a ser o HCP mostrado.</p>
-      <button className="btn" disabled={!lista.length} onClick={() => { upd((d) => { d.jogadores ||= {}; for (const j of lista) d.jogadores[j.k] = { ...(d.jogadores[j.k] || {}), idade: j.idade, sexo: j.sexo, hcpAtual: j.hcpAtual, fed: j.fed, lista: true, ...(escPorIdade(j.idade) ? { esc: escPorIdade(j.idade) } : {}) }; }); setRes(lista.length); setTxt(''); }}>Aplicar lista</button>
+      <p className="note" style={{ padding: '6px 0' }}>{lista.length} jogadores lidos. O escalão é calculado pela idade a 31 de dezembro da época (regra FPG): 50+ Sénior, 25+ Mid, abaixo Geral. O HCP da lista passa a ser o HCP mostrado.</p>
+      <button className="btn" disabled={!lista.length} onClick={() => { upd((d) => { d.jogadores ||= {}; for (const j of lista) d.jogadores[j.k] = { ...(d.jogadores[j.k] || {}), idade: j.idade, idadeAno: new Date().getFullYear(), sexo: j.sexo, hcpAtual: j.hcpAtual, fed: j.fed, lista: true, ...(escPorIdade(j.idade) ? { esc: escPorIdade(j.idade) } : {}) }; }); setRes(lista.length); setTxt(''); }}>Aplicar lista</button>
       {res != null && <p className="msg">Lista aplicada a {res} jogadores. Carrega em "Gravar e publicar".</p>}
     </details>
   );
@@ -215,7 +215,7 @@ function Jogadores({ data, upd }) {
             <td className="l"><input type="number" aria-label={'Idade de ' + o.nome} style={{ width: '5.5em' }} value={data.jogadores?.[o.k]?.idade ?? ''} placeholder="idade"
               onChange={(e) => upd((d) => {
                 d.jogadores ||= {}; const idade = e.target.value ? +e.target.value : undefined; const cur = d.jogadores[o.k] || {};
-                d.jogadores[o.k] = { ...cur, idade, ...(idade && idade >= 10 && cur.esc !== 'fora' ? { esc: escPorIdade(idade) } : {}) };
+                d.jogadores[o.k] = { ...cur, idade, idadeAno: new Date().getFullYear(), ...(idade && idade >= 10 && cur.esc !== 'fora' ? { esc: escPorIdade(idade) } : {}) };
               })} /></td>
           </tr>))}</tbody>
       </table></div>
