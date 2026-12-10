@@ -17,7 +17,7 @@ export default async function Home() {
     <>
       <nav className="nav"><div className="wrap">
         <b>Aroeira · Equipas</b>
-        <a href="#ranking">Ranking</a><a href="#torneios">Torneios</a><a href="#como">Como funciona</a><a href="/admin">Backoffice</a>
+        <a href="#ranking">Ranking</a><a href="#torneios">Torneios</a><a href="/calendario">Calendário 2027</a><a href="#como">Como funciona</a><a href="/admin">Backoffice</a>
       </div></nav>
       <header className="hero band"><div className="wrap">
         <h1>Quem merece vestir a camisola da Aroeira</h1>
