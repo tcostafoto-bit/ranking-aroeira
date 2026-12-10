@@ -8,12 +8,27 @@ export const epoca2026 = (data) => {
   return a ? { ...data, torneios: a.torneios, provas: a.provas, epoca: 2026 } : null;
 };
 
+export function Marca() {
+  return (
+    <svg className="marca" viewBox="0 0 24 28" width="22" height="26" aria-hidden="true" focusable="false">
+      <path d="M5 2v24" stroke="currentColor" strokeWidth="2" strokeLinecap="square" fill="none" />
+      <path d="M5 3l14 5-14 5z" fill="var(--red)" />
+      <ellipse cx="5" cy="26" rx="4" ry="1.6" fill="var(--taupe)" />
+    </svg>
+  );
+}
+
 export function Nav({ atual }) {
   const l = (href, txt, k) => <a href={href} aria-current={atual === k ? 'page' : undefined}>{txt}</a>;
   return (
-    <nav className="nav"><div className="wrap">
-      <b>Aroeira · Equipas</b>
-      {l('/#ranking', 'Ranking 2027', 'home')}{l('/calendario', 'Calendário 2027', 'cal')}{l('/epoca-2026', 'Época 2026', '2026')}{l('/#como', 'Como funciona')}{l('/admin', 'Backoffice')}
+    <nav className="nav" aria-label="Principal"><div className="wrap">
+      <a href="/" className="brand">
+        <Marca />
+        <span><b>Aroeira</b><i>Equipas · Ranking</i></span>
+      </a>
+      <div className="links">
+        {l('/#ranking', 'Ranking 2027', 'home')}{l('/calendario', 'Calendário 2027', 'cal')}{l('/epoca-2026', 'Época 2026', '2026')}{l('/#como', 'Como funciona')}{l('/admin', 'Backoffice', 'admin')}
+      </div>
     </div></nav>
   );
 }
@@ -30,8 +45,9 @@ export default function Epoca({ data, arquivo, exemplo }) {
     <>
       <Nav atual={arquivo ? '2026' : 'home'} />
       <header className="hero band"><div className="wrap">
+        <p className="eyebrow">{arquivo ? `Arquivo · Época ${ano}` : `Época ${ano} · Interclubes · Mid-Amador · Sénior`}</p>
         <h1>{arquivo ? `Época ${ano} (arquivo)` : 'Quem merece vestir a camisola da Aroeira'}</h1>
-        <p>{arquivo
+        <p className="lead">{arquivo
           ? `Ranking final da época ${ano}, só para consulta. Os pontos foram repostos a zero para a época ${ano + 1}.`
           : `Ranking de seleção ${ano} para os Interclubes Nacional, Mid-Amador e Sénior. Cada torneio vale tanto quanto a força de quem lá jogou: ganhar contra handicaps baixos dá mais pontos do que ganhar contra um field fraco.`}</p>
         <div className="kpis">
@@ -39,14 +55,16 @@ export default function Epoca({ data, arquivo, exemplo }) {
           <div className="kpi"><b>{nJog}</b><span>jogadores da Aroeira com pontos</span></div>
           {ts.length > 0 && <div className="kpi"><b>HCP {hfmt(ts[0].heq)}</b><span>field mais forte ({ts[0].nome})</span></div>}
           {!arquivo && r.torneios.length === 0 && <div className="kpi"><b>janeiro</b><span>primeiros torneios: 9–10/01 (Mid&amp;Sénior e Portugal Golf)</span></div>}
-          <div className="kpi"><b>{upd}</b><span>última atualização</span></div>
+          <div className="kpi d"><b>{upd}</b><span>última atualização</span></div>
         </div>
       </div></header>
       <section className="band" id="ranking"><div className="wrap">
+        <p className="eyebrow dk">Leaderboard</p>
         <Board r={r} conv={conv} />
       </div></section>
       {r.torneios.length > 0 && (
         <section className="band alt" id="torneios"><div className="wrap">
+          <p className="eyebrow dk">Torneios</p>
           <h2>Quantos pontos dá cada torneio</h2>
           <p style={{ maxWidth: '70ch', marginTop: 0 }}>Cada torneio tem uma força (SOF), medida pelos handicaps de quem jogou e lida como um handicap médio. Essa força decide quantos pontos ganha o 1.º e até que lugar se pontua. Os lugares a vermelho são de jogadores da Aroeira.</p>
           <Torneios r={r} />
@@ -56,7 +74,7 @@ export default function Epoca({ data, arquivo, exemplo }) {
         {exemplo && <p className="note" style={{ padding: '0 0 10px' }}>Ainda não há torneios em {ano}: os exemplos abaixo usam os torneios de 2026.</p>}
         <Explicacao r={rex} params={data.params} />
       </div></section>
-      <footer className="band"><div className="wrap">Dados das classificações e listas de inscritos da FPG. Atualizado a {upd}.</div></footer>
+      <footer className="foot"><div className="wrap"><Marca /><span><b>Aroeira · Equipas</b> Dados das classificações e listas de inscritos da FPG. Atualizado a {upd}.</span></div></footer>
     </>
   );
 }

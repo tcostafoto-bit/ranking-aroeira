@@ -54,7 +54,7 @@ export default function Board({ r, compare, conv }) {
   return (
     <div className="panel">
       <div className="bar">
-        <h2 style={{ margin: 0, fontSize: 28 }}>Ranking {CATS[cat]}</h2>
+        <h2>Ranking {CATS[cat]}</h2>
         <div className="seg" role="group" aria-label="Categoria">
           {Object.entries(CATS).map(([k, v]) => (
             <button key={k} aria-pressed={cat === k} onClick={() => { setCat(k); setOpen(null); }}>{v}</button>
@@ -62,7 +62,7 @@ export default function Board({ r, compare, conv }) {
         </div>
       </div>
       {R.fecho && (
-        <p className="note" style={{ padding: '6px 0 0' }}>
+        <p className="note" style={{ padding: '10px 16px 4px' }}>
           Classificação fechada a {R.fecho.split('-').reverse().join('/')} ({FDS_FECHO} fins de semana antes da prova): só contam torneios até essa data.
           {R.depois?.length ? ` ${R.depois.length} torneio(s) posteriores ficam para a próxima prova.` : ''}
         </p>
@@ -97,7 +97,7 @@ export default function Board({ r, compare, conv }) {
                     {other && <td style={{ color: d > 0 ? 'var(--green2)' : d < 0 ? 'var(--red)' : '' }}>{other[x.k] ? (d > 0 ? '▲' + d : d < 0 ? '▼' + -d : '=') : ''}</td>}
                   </tr>
                   {open === x.k && (
-                    <tr><td colSpan={ts.length + 3 + (other ? 1 : 0)} className="l" style={{ whiteSpace: 'normal', background: 'var(--tint)' }}>
+                    <tr className="open-d"><td colSpan={ts.length + 3 + (other ? 1 : 0)} className="l" style={{ whiteSpace: 'normal', background: 'var(--tint)' }}>
                       {x.res.map((s, j) => s && (
                         <div key={j}>{ts[j].nome}{s.sen ? ' (classificação sénior)' : ''}: {s.tied ? 'empatado em ' : ''}{s.pos}º lugar num field de força HCP {hfmt(s.sen ? ts[j].sen.heq : ts[j].heq)} → <b>{s.pts > 0 ? s.pts.toFixed(1) + ' pontos' : '0 pontos (abaixo dos lugares que pontuam)'}</b>{s.pts > 0 && !s.conta ? ' (não conta, fora dos melhores resultados)' : ''}</div>
                       ))}

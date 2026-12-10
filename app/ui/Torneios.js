@@ -2,7 +2,7 @@ import { Fragment } from 'react';
 import { hfmt, TIPOS, CATS } from '@/lib/ranking';
 
 const pct = (heq) => Math.max(0, Math.min(100, ((20 - heq) / 22) * 100)); // escala de HCP 20 a +2
-const cor = (h) => (h < 5 ? 'var(--green)' : h < 12 ? 'var(--green2)' : h < 20 ? 'var(--sand)' : '#9aa59f');
+const cor = (h) => (h < 5 ? 'var(--green)' : h < 12 ? 'var(--green2)' : h < 20 ? 'var(--sand)' : 'var(--taupe)');
 const n0 = (v) => (v == null ? '–' : v.toFixed(0));
 const dec = (v) => v.toFixed(2).replace('.', ',');
 

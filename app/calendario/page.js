@@ -1,5 +1,5 @@
 import { CATS, FDS_FECHO, fechoDe } from '@/lib/ranking';
-import { Nav } from '@/app/ui/Epoca';
+import { Nav, Marca } from '@/app/ui/Epoca';
 import { ANO, GRUPOS, PROVAS, INCERTO, REGRAS, REGRAS_COMUNS } from '@/lib/calendario2027';
 
 export const metadata = { title: `Calendário FPG ${ANO} · Aroeira Equipas` };
@@ -25,8 +25,9 @@ export default function Calendario() {
     <>
       <Nav atual="cal" />
       <header className="hero band"><div className="wrap">
+        <p className="eyebrow">FPG · {ANO}</p>
         <h1>Calendário FPG {ANO}</h1>
-        <p>As provas da Federação que interessam às equipas da Aroeira: as três provas de equipa, os circuitos que contam para o ranking e os campeonatos nacionais. Cada ranking fecha no fim do {FDS_FECHO}.º fim de semana antes da sua prova de equipa.</p>
+        <p className="lead">As provas da Federação que interessam às equipas da Aroeira: as três provas de equipa, os circuitos que contam para o ranking e os campeonatos nacionais. Cada ranking fecha no fim do {FDS_FECHO}.º fim de semana antes da sua prova de equipa.</p>
         <div className="kpis">
           {equipas.map((p) => (
             <div className="kpi" key={p.cat}><b>{intervalo(p)}</b><span>{CATS[p.cat]}: {p.nome}, {p.campo}. Ranking fecha a {dm(fechos[p.cat])} ({nConta[p.cat]} provas FPG contam)</span></div>
@@ -35,6 +36,7 @@ export default function Calendario() {
       </div></header>
 
       <section className="band alt" id="equipas"><div className="wrap">
+        <p className="eyebrow dk">Convocatória</p>
         <h2>As três provas de equipa</h2>
         <p style={{ maxWidth: '75ch', marginTop: 0 }}>{REGRAS_COMUNS} A Aroeira reserva 1 lugar de cada equipa para wildcard da equipa técnica; os restantes vão para os primeiros do ranking.</p>
         <div className="eq3">
@@ -59,6 +61,7 @@ export default function Calendario() {
       </div></section>
 
       <section className="band"><div className="wrap">
+        <p className="eyebrow dk">Calendário</p>
         <h2>O ano numa linha</h2>
         <div className="leg">{Object.entries(GRUPOS).map(([k, g]) => <span key={k} style={{ '--c': g.cor }}>{g.nome}</span>)}</div>
         <div className="panel scroll" style={{ marginTop: 14 }}>
@@ -96,6 +99,7 @@ export default function Calendario() {
       </div></section>
 
       <section className="band alt"><div className="wrap">
+        <p className="eyebrow dk">Calendário</p>
         <h2>Mês a mês</h2>
         <div className="cal-meses">
           {porMes.map((ps, m) => (
@@ -122,10 +126,12 @@ export default function Calendario() {
       </div></section>
 
       <section className="band"><div className="wrap">
+        <p className="eyebrow dk">Em aberto</p>
         <h2>O que ainda está por confirmar</h2>
         <ul style={{ maxWidth: '75ch', paddingLeft: 20 }}>{INCERTO.map((t, i) => <li key={i} style={{ marginBottom: 8 }}>{t}</li>)}</ul>
         <p className="note" style={{ padding: 0 }}>Fonte: calendário de competições da FPG (competicoes.fpg.pt), lido a 10/12/2026. Ficam de fora as provas de jovens, femininas, Drive e Pitch &amp; Putt. O ranking no site já é o de 2027, com as datas destas provas nas Convocatórias.</p>
       </div></section>
+    <footer className="foot"><div className="wrap"><Marca /><span><b>Aroeira · Equipas</b> Calendário de competições da FPG.</span></div></footer>
     </>
   );
 }

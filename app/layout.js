@@ -1,8 +1,7 @@
 import './globals.css';
-import { Barlow, Barlow_Condensed } from 'next/font/google';
+import { Archivo } from 'next/font/google';
 
-const text = Barlow({ subsets: ['latin'], weight: ['400', '500', '600'], variable: '--f-text' });
-const disp = Barlow_Condensed({ subsets: ['latin'], weight: ['600', '700'], variable: '--f-disp' });
+const archivo = Archivo({ subsets: ['latin'], axes: ['wdth'], display: 'swap', variable: '--f-text' });
 
 export const metadata = {
   title: 'Ranking Aroeira Equipas',
@@ -11,7 +10,7 @@ export const metadata = {
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="pt" className={`${text.variable} ${disp.variable}`}>
+    <html lang="pt" className={archivo.variable}>
       <body>{children}</body>
     </html>
   );

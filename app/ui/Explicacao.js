@@ -18,6 +18,7 @@ export default function Explicacao({ r, params: P }) {
   const mx = Math.max(...bars, 1);
   return (
     <>
+      <p className="eyebrow dk">Método</p>
       <h2>Como funciona: a força do field (SOF)</h2>
       <p style={{ maxWidth: '72ch', marginTop: 0 }}>A ideia vem do iRacing. Não interessa só em que lugar ficaste, interessa contra quem jogaste. Escolhe um torneio e vê o cálculo passo a passo.</p>
       <div className="ctl">
